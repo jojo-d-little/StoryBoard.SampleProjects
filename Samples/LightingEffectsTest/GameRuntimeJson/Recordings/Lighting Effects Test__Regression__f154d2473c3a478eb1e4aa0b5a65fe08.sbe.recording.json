@@ -1,17 +1,17 @@
 {
   "recording": {
-    "recordingId": "e2e6ca87-baa2-45c4-8d62-956d93997c18",
+    "recordingId": "f154d247-3c3a-478e-b1e4-aa0b5a65fe08",
     "gameId": "24748888-b9af-0a54-7a04-eb870b41f6c6",
-    "sourceSessionId": "3a7007a4-fb00-481b-b378-f3176883fece",
+    "sourceSessionId": "7dd515f1-8421-48c0-b414-9de5b927fff4",
     "scope": "Saved",
-    "displayName": "RegressionWalk",
+    "displayName": "Regression",
     "artifactSchemaVersion": "4.0",
     "compatibility": "Compatible",
     "startKind": "FreshSession",
-    "stateToken": "5ca93078a9d94af3b98ef3617b2c2d05",
+    "stateToken": "95f8f09855a949d99cc2d14e01843ca4",
     "state": "Stopped",
-    "createdUtc": "2026-10-30T11:06:54.7375169+00:00",
-    "updatedUtc": "2026-10-30T11:09:05.6380219+00:00",
+    "createdUtc": "2026-10-31T23:22:14.2261337+00:00",
+    "updatedUtc": "2026-10-31T23:25:47.9664937+00:00",
     "stepCount": 68
   },
   "initialHostBaseline": {
@@ -716,12 +716,12 @@
     {
       "sequence": 1,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:07:08.9538724+00:00",
+      "occurredUtc": "2026-10-31T23:22:19.0104689+00:00",
       "command": {
         "sequence": 1,
-        "acceptedUtc": "2026-10-30T11:07:08.9538724+00:00",
+        "acceptedUtc": "2026-10-31T23:22:19.0104689+00:00",
         "deltaMsFromPrevious": 0,
-        "commandCorrelationId": "160199038",
+        "commandCorrelationId": "1335490110",
         "rawCommandText": "phase_spring_day",
         "clarificationAnswers": [],
         "success": true,
@@ -736,11 +736,11 @@
     {
       "sequence": 2,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:07:09.3179889+00:00",
+      "occurredUtc": "2026-10-31T23:22:19.639833+00:00",
       "deltaPoll": {
         "pollSequence": 1,
         "afterCommandSequence": 1,
-        "observedUtc": "2026-10-30T11:07:09.3179889+00:00",
+        "observedUtc": "2026-10-31T23:22:19.639833+00:00",
         "requestWatermark": "0",
         "responseWatermark": "1",
         "listenerRoomId": "0147c843-23d4-48cd-9b6b-2065ef48d572",
@@ -949,12 +949,12 @@
     {
       "sequence": 3,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:07:09.4706956+00:00",
+      "occurredUtc": "2026-10-31T23:22:19.7521573+00:00",
       "command": {
         "sequence": 2,
-        "acceptedUtc": "2026-10-30T11:07:09.4706956+00:00",
-        "deltaMsFromPrevious": 516,
-        "commandCorrelationId": "160199039",
+        "acceptedUtc": "2026-10-31T23:22:19.7521573+00:00",
+        "deltaMsFromPrevious": 741,
+        "commandCorrelationId": "1335490111",
         "rawCommandText": "weather_rain",
         "clarificationAnswers": [],
         "success": true,
@@ -969,11 +969,11 @@
     {
       "sequence": 4,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:07:10.0782521+00:00",
+      "occurredUtc": "2026-10-31T23:22:20.4004748+00:00",
       "deltaPoll": {
         "pollSequence": 2,
         "afterCommandSequence": 2,
-        "observedUtc": "2026-10-30T11:07:10.0782521+00:00",
+        "observedUtc": "2026-10-31T23:22:20.4004748+00:00",
         "requestWatermark": "1",
         "responseWatermark": "2",
         "listenerRoomId": "0147c843-23d4-48cd-9b6b-2065ef48d572",
@@ -1019,12 +1019,12 @@
     {
       "sequence": 5,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:07:10.196219+00:00",
+      "occurredUtc": "2026-10-31T23:22:20.5713977+00:00",
       "command": {
         "sequence": 3,
-        "acceptedUtc": "2026-10-30T11:07:10.196219+00:00",
-        "deltaMsFromPrevious": 725,
-        "commandCorrelationId": "160199040",
+        "acceptedUtc": "2026-10-31T23:22:20.5713977+00:00",
+        "deltaMsFromPrevious": 819,
+        "commandCorrelationId": "1335490112",
         "rawCommandText": "intensity_heavy",
         "clarificationAnswers": [],
         "success": true,
@@ -1039,11 +1039,11 @@
     {
       "sequence": 6,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:07:10.8339899+00:00",
+      "occurredUtc": "2026-10-31T23:22:21.1548108+00:00",
       "deltaPoll": {
         "pollSequence": 3,
         "afterCommandSequence": 3,
-        "observedUtc": "2026-10-30T11:07:10.8339899+00:00",
+        "observedUtc": "2026-10-31T23:22:21.1548108+00:00",
         "requestWatermark": "2",
         "responseWatermark": "3",
         "listenerRoomId": "0147c843-23d4-48cd-9b6b-2065ef48d572",
@@ -1090,7 +1090,7 @@
                     },
                     "WindSpeedPxPerSecond": {
                       "valueType": "Numeric",
-                      "numericValue": 40
+                      "numericValue": 80
                     },
                     "WindDirectionDegrees": {
                       "valueType": "Numeric",
@@ -1519,7 +1519,7 @@
                 },
                 "WindSpeedPxPerSecond": {
                   "valueType": "Numeric",
-                  "numericValue": 40
+                  "numericValue": 80
                 },
                 "WindDirectionDegrees": {
                   "valueType": "Numeric",
@@ -1919,12 +1919,12 @@
     {
       "sequence": 7,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:07:11.0114217+00:00",
+      "occurredUtc": "2026-10-31T23:22:21.2866948+00:00",
       "command": {
         "sequence": 4,
-        "acceptedUtc": "2026-10-30T11:07:11.0114217+00:00",
-        "deltaMsFromPrevious": 815,
-        "commandCorrelationId": "160199041",
+        "acceptedUtc": "2026-10-31T23:22:21.2866948+00:00",
+        "deltaMsFromPrevious": 715,
+        "commandCorrelationId": "1335490113",
         "rawCommandText": "wind_speed_windy",
         "clarificationAnswers": [],
         "success": true,
@@ -1939,11 +1939,11 @@
     {
       "sequence": 8,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:07:11.5898604+00:00",
+      "occurredUtc": "2026-10-31T23:22:21.9100222+00:00",
       "deltaPoll": {
         "pollSequence": 4,
         "afterCommandSequence": 4,
-        "observedUtc": "2026-10-30T11:07:11.5898604+00:00",
+        "observedUtc": "2026-10-31T23:22:21.9100222+00:00",
         "requestWatermark": "3",
         "responseWatermark": "4",
         "listenerRoomId": "0147c843-23d4-48cd-9b6b-2065ef48d572",
@@ -1990,7 +1990,7 @@
                     },
                     "WindSpeedPxPerSecond": {
                       "valueType": "Numeric",
-                      "numericValue": 100
+                      "numericValue": 200
                     },
                     "WindDirectionDegrees": {
                       "valueType": "Numeric",
@@ -2521,7 +2521,7 @@
                 },
                 "WindSpeedPxPerSecond": {
                   "valueType": "Numeric",
-                  "numericValue": 100
+                  "numericValue": 200
                 },
                 "WindDirectionDegrees": {
                   "valueType": "Numeric",
@@ -2932,12 +2932,12 @@
     {
       "sequence": 9,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:07:11.7231826+00:00",
+      "occurredUtc": "2026-10-31T23:22:22.1020328+00:00",
       "command": {
         "sequence": 5,
-        "acceptedUtc": "2026-10-30T11:07:11.7231826+00:00",
-        "deltaMsFromPrevious": 711,
-        "commandCorrelationId": "160199042",
+        "acceptedUtc": "2026-10-31T23:22:22.1020328+00:00",
+        "deltaMsFromPrevious": 815,
+        "commandCorrelationId": "1335490114",
         "rawCommandText": "wind_south",
         "clarificationAnswers": [],
         "success": true,
@@ -2952,11 +2952,11 @@
     {
       "sequence": 10,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:07:12.3484718+00:00",
+      "occurredUtc": "2026-10-31T23:22:22.6666065+00:00",
       "deltaPoll": {
         "pollSequence": 5,
         "afterCommandSequence": 5,
-        "observedUtc": "2026-10-30T11:07:12.3484718+00:00",
+        "observedUtc": "2026-10-31T23:22:22.6666065+00:00",
         "requestWatermark": "4",
         "responseWatermark": "5",
         "listenerRoomId": "0147c843-23d4-48cd-9b6b-2065ef48d572",
@@ -3003,7 +3003,7 @@
                     },
                     "WindSpeedPxPerSecond": {
                       "valueType": "Numeric",
-                      "numericValue": 100
+                      "numericValue": 200
                     },
                     "WindDirectionDegrees": {
                       "valueType": "Numeric",
@@ -3534,7 +3534,7 @@
                 },
                 "WindSpeedPxPerSecond": {
                   "valueType": "Numeric",
-                  "numericValue": 100
+                  "numericValue": 200
                 },
                 "WindDirectionDegrees": {
                   "valueType": "Numeric",
@@ -3945,12 +3945,12 @@
     {
       "sequence": 11,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:07:12.5410376+00:00",
+      "occurredUtc": "2026-10-31T23:22:22.8230303+00:00",
       "command": {
         "sequence": 6,
-        "acceptedUtc": "2026-10-30T11:07:12.5410376+00:00",
-        "deltaMsFromPrevious": 817,
-        "commandCorrelationId": "160199043",
+        "acceptedUtc": "2026-10-31T23:22:22.8230303+00:00",
+        "deltaMsFromPrevious": 720,
+        "commandCorrelationId": "1335490115",
         "rawCommandText": "go west",
         "clarificationAnswers": [],
         "success": true,
@@ -3965,11 +3965,11 @@
     {
       "sequence": 12,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:07:13.1064117+00:00",
+      "occurredUtc": "2026-10-31T23:22:23.4219893+00:00",
       "deltaPoll": {
         "pollSequence": 6,
         "afterCommandSequence": 6,
-        "observedUtc": "2026-10-30T11:07:13.1064117+00:00",
+        "observedUtc": "2026-10-31T23:22:23.4219893+00:00",
         "requestWatermark": "5",
         "responseWatermark": "7",
         "listenerRoomId": "8dbed822-e328-48ff-9350-904559de4595",
@@ -4082,7 +4082,7 @@
                     },
                     "WindSpeedPxPerSecond": {
                       "valueType": "Numeric",
-                      "numericValue": 100
+                      "numericValue": 200
                     },
                     "WindDirectionDegrees": {
                       "valueType": "Numeric",
@@ -4704,12 +4704,12 @@
     {
       "sequence": 13,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:07:14.4128916+00:00",
+      "occurredUtc": "2026-10-31T23:22:24.704495+00:00",
       "command": {
         "sequence": 7,
-        "acceptedUtc": "2026-10-30T11:07:14.4128916+00:00",
-        "deltaMsFromPrevious": 1871,
-        "commandCorrelationId": "160199044",
+        "acceptedUtc": "2026-10-31T23:22:24.704495+00:00",
+        "deltaMsFromPrevious": 1881,
+        "commandCorrelationId": "1335490116",
         "rawCommandText": "phase_winter_night",
         "clarificationAnswers": [],
         "success": true,
@@ -4724,11 +4724,11 @@
     {
       "sequence": 14,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:07:14.8687849+00:00",
+      "occurredUtc": "2026-10-31T23:22:25.4319796+00:00",
       "deltaPoll": {
         "pollSequence": 7,
         "afterCommandSequence": 7,
-        "observedUtc": "2026-10-30T11:07:14.8687849+00:00",
+        "observedUtc": "2026-10-31T23:22:25.4319796+00:00",
         "requestWatermark": "7",
         "responseWatermark": "8",
         "listenerRoomId": "8dbed822-e328-48ff-9350-904559de4595",
@@ -5644,12 +5644,12 @@
     {
       "sequence": 15,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:07:15.0597799+00:00",
+      "occurredUtc": "2026-10-31T23:22:25.6320627+00:00",
       "command": {
         "sequence": 8,
-        "acceptedUtc": "2026-10-30T11:07:15.0597799+00:00",
-        "deltaMsFromPrevious": 646,
-        "commandCorrelationId": "160199045",
+        "acceptedUtc": "2026-10-31T23:22:25.6320627+00:00",
+        "deltaMsFromPrevious": 927,
+        "commandCorrelationId": "1335490117",
         "rawCommandText": "phase_fall_evening",
         "clarificationAnswers": [],
         "success": true,
@@ -5664,11 +5664,11 @@
     {
       "sequence": 16,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:07:15.6232291+00:00",
+      "occurredUtc": "2026-10-31T23:22:26.1889139+00:00",
       "deltaPoll": {
         "pollSequence": 8,
         "afterCommandSequence": 8,
-        "observedUtc": "2026-10-30T11:07:15.6232291+00:00",
+        "observedUtc": "2026-10-31T23:22:26.1889139+00:00",
         "requestWatermark": "8",
         "responseWatermark": "9",
         "listenerRoomId": "8dbed822-e328-48ff-9350-904559de4595",
@@ -5720,7 +5720,7 @@
                     },
                     "WindSpeedPxPerSecond": {
                       "valueType": "Numeric",
-                      "numericValue": 60
+                      "numericValue": 30
                     },
                     "WindDirectionDegrees": {
                       "valueType": "Numeric",
@@ -6184,7 +6184,7 @@
                 },
                 "WindSpeedPxPerSecond": {
                   "valueType": "Numeric",
-                  "numericValue": 60
+                  "numericValue": 30
                 },
                 "WindDirectionDegrees": {
                   "valueType": "Numeric",
@@ -6584,12 +6584,12 @@
     {
       "sequence": 17,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:07:15.7879574+00:00",
+      "occurredUtc": "2026-10-31T23:22:26.3655457+00:00",
       "command": {
         "sequence": 9,
-        "acceptedUtc": "2026-10-30T11:07:15.7879574+00:00",
-        "deltaMsFromPrevious": 728,
-        "commandCorrelationId": "160199046",
+        "acceptedUtc": "2026-10-31T23:22:26.3655457+00:00",
+        "deltaMsFromPrevious": 733,
+        "commandCorrelationId": "1335490118",
         "rawCommandText": "go north",
         "clarificationAnswers": [],
         "success": true,
@@ -6604,11 +6604,11 @@
     {
       "sequence": 18,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:07:16.3778416+00:00",
+      "occurredUtc": "2026-10-31T23:22:26.9445955+00:00",
       "deltaPoll": {
         "pollSequence": 9,
         "afterCommandSequence": 9,
-        "observedUtc": "2026-10-30T11:07:16.3778416+00:00",
+        "observedUtc": "2026-10-31T23:22:26.9445955+00:00",
         "requestWatermark": "9",
         "responseWatermark": "11",
         "listenerRoomId": "c4b26e3b-f036-4e35-bafc-b37259b03231",
@@ -6721,7 +6721,7 @@
                     },
                     "WindSpeedPxPerSecond": {
                       "valueType": "Numeric",
-                      "numericValue": 60
+                      "numericValue": 30
                     },
                     "WindDirectionDegrees": {
                       "valueType": "Numeric",
@@ -7230,12 +7230,12 @@
     {
       "sequence": 19,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:07:17.6246681+00:00",
+      "occurredUtc": "2026-10-31T23:22:28.192375+00:00",
       "command": {
         "sequence": 10,
-        "acceptedUtc": "2026-10-30T11:07:17.6246681+00:00",
-        "deltaMsFromPrevious": 1836,
-        "commandCorrelationId": "160199047",
+        "acceptedUtc": "2026-10-31T23:22:28.192375+00:00",
+        "deltaMsFromPrevious": 1826,
+        "commandCorrelationId": "1335490119",
         "rawCommandText": "go north",
         "clarificationAnswers": [],
         "success": true,
@@ -7250,11 +7250,11 @@
     {
       "sequence": 20,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:07:18.1352832+00:00",
+      "occurredUtc": "2026-10-31T23:22:28.9534324+00:00",
       "deltaPoll": {
         "pollSequence": 10,
         "afterCommandSequence": 10,
-        "observedUtc": "2026-10-30T11:07:18.1352832+00:00",
+        "observedUtc": "2026-10-31T23:22:28.9534324+00:00",
         "requestWatermark": "11",
         "responseWatermark": "13",
         "listenerRoomId": "28559e14-d997-45b7-9215-2913e6367227",
@@ -7367,7 +7367,7 @@
                     },
                     "WindSpeedPxPerSecond": {
                       "valueType": "Numeric",
-                      "numericValue": 60
+                      "numericValue": 30
                     },
                     "WindDirectionDegrees": {
                       "valueType": "Numeric",
@@ -7867,12 +7867,12 @@
     {
       "sequence": 21,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:07:19.3514946+00:00",
+      "occurredUtc": "2026-10-31T23:22:30.2212398+00:00",
       "command": {
         "sequence": 11,
-        "acceptedUtc": "2026-10-30T11:07:19.3514946+00:00",
-        "deltaMsFromPrevious": 1726,
-        "commandCorrelationId": "160199048",
+        "acceptedUtc": "2026-10-31T23:22:30.2212398+00:00",
+        "deltaMsFromPrevious": 2028,
+        "commandCorrelationId": "1335490120",
         "rawCommandText": "scope_room_on",
         "clarificationAnswers": [],
         "success": true,
@@ -7887,11 +7887,11 @@
     {
       "sequence": 22,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:07:20.1414844+00:00",
+      "occurredUtc": "2026-10-31T23:22:30.7100908+00:00",
       "deltaPoll": {
         "pollSequence": 11,
         "afterCommandSequence": 11,
-        "observedUtc": "2026-10-30T11:07:20.1414844+00:00",
+        "observedUtc": "2026-10-31T23:22:30.7100908+00:00",
         "requestWatermark": "13",
         "responseWatermark": "14",
         "listenerRoomId": "28559e14-d997-45b7-9215-2913e6367227",
@@ -7938,7 +7938,7 @@
                     },
                     "WindSpeedPxPerSecond": {
                       "valueType": "Numeric",
-                      "numericValue": 60
+                      "numericValue": 30
                     },
                     "WindDirectionDegrees": {
                       "valueType": "Numeric",
@@ -8358,7 +8358,7 @@
                 },
                 "WindSpeedPxPerSecond": {
                   "valueType": "Numeric",
-                  "numericValue": 60
+                  "numericValue": 30
                 },
                 "WindDirectionDegrees": {
                   "valueType": "Numeric",
@@ -8749,12 +8749,12 @@
     {
       "sequence": 23,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:07:20.2613194+00:00",
+      "occurredUtc": "2026-10-31T23:22:30.8322577+00:00",
       "command": {
         "sequence": 12,
-        "acceptedUtc": "2026-10-30T11:07:20.2613194+00:00",
-        "deltaMsFromPrevious": 909,
-        "commandCorrelationId": "160199049",
+        "acceptedUtc": "2026-10-31T23:22:30.8322577+00:00",
+        "deltaMsFromPrevious": 611,
+        "commandCorrelationId": "1335490121",
         "rawCommandText": "scope_disabled_on",
         "clarificationAnswers": [],
         "success": true,
@@ -8769,11 +8769,11 @@
     {
       "sequence": 24,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:07:20.8968166+00:00",
+      "occurredUtc": "2026-10-31T23:22:31.4652864+00:00",
       "deltaPoll": {
         "pollSequence": 12,
         "afterCommandSequence": 12,
-        "observedUtc": "2026-10-30T11:07:20.8968166+00:00",
+        "observedUtc": "2026-10-31T23:22:31.4652864+00:00",
         "requestWatermark": "14",
         "responseWatermark": "15",
         "listenerRoomId": "28559e14-d997-45b7-9215-2913e6367227",
@@ -8819,12 +8819,12 @@
     {
       "sequence": 25,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:07:21.0732607+00:00",
+      "occurredUtc": "2026-10-31T23:22:31.6447033+00:00",
       "command": {
         "sequence": 13,
-        "acceptedUtc": "2026-10-30T11:07:21.0732607+00:00",
-        "deltaMsFromPrevious": 811,
-        "commandCorrelationId": "160199050",
+        "acceptedUtc": "2026-10-31T23:22:31.6447033+00:00",
+        "deltaMsFromPrevious": 812,
+        "commandCorrelationId": "1335490122",
         "rawCommandText": "scope_applicability_on",
         "clarificationAnswers": [],
         "success": true,
@@ -8839,11 +8839,11 @@
     {
       "sequence": 26,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:07:21.6516244+00:00",
+      "occurredUtc": "2026-10-31T23:22:32.2198012+00:00",
       "deltaPoll": {
         "pollSequence": 13,
         "afterCommandSequence": 13,
-        "observedUtc": "2026-10-30T11:07:21.6516244+00:00",
+        "observedUtc": "2026-10-31T23:22:32.2198012+00:00",
         "requestWatermark": "15",
         "responseWatermark": "16",
         "listenerRoomId": "28559e14-d997-45b7-9215-2913e6367227",
@@ -8890,7 +8890,7 @@
                     },
                     "WindSpeedPxPerSecond": {
                       "valueType": "Numeric",
-                      "numericValue": 60
+                      "numericValue": 30
                     },
                     "WindDirectionDegrees": {
                       "valueType": "Numeric",
@@ -9310,7 +9310,7 @@
                 },
                 "WindSpeedPxPerSecond": {
                   "valueType": "Numeric",
-                  "numericValue": 60
+                  "numericValue": 30
                 },
                 "WindDirectionDegrees": {
                   "valueType": "Numeric",
@@ -9701,12 +9701,12 @@
     {
       "sequence": 27,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:07:21.7863178+00:00",
+      "occurredUtc": "2026-10-31T23:22:32.3580366+00:00",
       "command": {
         "sequence": 14,
-        "acceptedUtc": "2026-10-30T11:07:21.7863178+00:00",
+        "acceptedUtc": "2026-10-31T23:22:32.3580366+00:00",
         "deltaMsFromPrevious": 713,
-        "commandCorrelationId": "160199051",
+        "commandCorrelationId": "1335490123",
         "rawCommandText": "go east",
         "clarificationAnswers": [],
         "success": true,
@@ -9721,11 +9721,11 @@
     {
       "sequence": 28,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:07:22.4070516+00:00",
+      "occurredUtc": "2026-10-31T23:22:32.9757668+00:00",
       "deltaPoll": {
         "pollSequence": 14,
         "afterCommandSequence": 14,
-        "observedUtc": "2026-10-30T11:07:22.4070516+00:00",
+        "observedUtc": "2026-10-31T23:22:32.9757668+00:00",
         "requestWatermark": "16",
         "responseWatermark": "18",
         "listenerRoomId": "ab9d5513-615b-4195-8a02-a4b217a6eceb",
@@ -9978,7 +9978,7 @@
                     },
                     "WindSpeedPxPerSecond": {
                       "valueType": "Numeric",
-                      "numericValue": 60
+                      "numericValue": 30
                     },
                     "WindDirectionDegrees": {
                       "valueType": "Numeric",
@@ -10487,12 +10487,12 @@
     {
       "sequence": 29,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:07:23.7133129+00:00",
+      "occurredUtc": "2026-10-31T23:22:34.1920069+00:00",
       "command": {
         "sequence": 15,
-        "acceptedUtc": "2026-10-30T11:07:23.7133129+00:00",
-        "deltaMsFromPrevious": 1926,
-        "commandCorrelationId": "160199052",
+        "acceptedUtc": "2026-10-31T23:22:34.1920069+00:00",
+        "deltaMsFromPrevious": 1833,
+        "commandCorrelationId": "1335490124",
         "rawCommandText": "go south",
         "clarificationAnswers": [],
         "success": true,
@@ -10507,11 +10507,11 @@
     {
       "sequence": 30,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:07:24.1661294+00:00",
+      "occurredUtc": "2026-10-31T23:22:34.7358012+00:00",
       "deltaPoll": {
         "pollSequence": 15,
         "afterCommandSequence": 15,
-        "observedUtc": "2026-10-30T11:07:24.1661294+00:00",
+        "observedUtc": "2026-10-31T23:22:34.7358012+00:00",
         "requestWatermark": "18",
         "responseWatermark": "20",
         "listenerRoomId": "a0361dc6-c6f0-4e14-b9bd-7bd812f7bbb4",
@@ -10674,65 +10674,6 @@
                   }
                 },
                 {
-                  "objectId": "2b3b964a-287d-4756-b3b0-3f10ee26737b",
-                  "name": "Room Coordinate Motes",
-                  "renderableImage": {
-                    "imagePath": "assets/images/_shared/79ab4012207fd41a20085de8d4e3c7df45d87c8d101e76ca9551a737fa8d519d__BlueCrate.png",
-                    "anchorX": 520,
-                    "anchorY": 400,
-                    "iconOffsetX": 0,
-                    "iconOffsetY": 0,
-                    "x": 520,
-                    "y": 400,
-                    "rotationDegrees": 0,
-                    "scale": 0.12,
-                    "additionalSituationalScale": 1
-                  },
-                  "renderZOrder": 11004,
-                  "imageTransparency": 0,
-                  "pointLight": {
-                    "x": 540,
-                    "y": 420,
-                    "radiusPx": 135,
-                    "intensityScale": 1,
-                    "color": "#74C8FF",
-                    "outerColor": "#74C8FF",
-                    "gradientExponent": 2,
-                    "lightHeightCells": 5,
-                    "motionMode": "static",
-                    "swayAmountPx": 10,
-                    "swayHz": 0.8,
-                    "swayDirectionDeg": 0,
-                    "flickerAmount": 0.35,
-                    "flickerHz": 7,
-                    "flickerStyle": "flame"
-                  },
-                  "spatialFootprint": {
-                    "cellX": 13,
-                    "cellY": 10,
-                    "footprintCenterXpx": 540,
-                    "footprintCenterYpx": 420,
-                    "sizeXCells": 1,
-                    "sizeYCells": 1,
-                    "cornerStyle": "rounded",
-                    "elevationCells": 1
-                  },
-                  "activePresentationCues": [],
-                  "activeSoundCues": [],
-                  "particleEffect": {
-                    "effectKey": "particle.magic-aura",
-                    "x": 540,
-                    "y": 420,
-                    "isProducing": true,
-                    "targetControls": {
-                      "SizeMultiplier": {
-                        "valueType": "Numeric",
-                        "numericValue": 0.65
-                      }
-                    }
-                  }
-                },
-                {
                   "objectId": "6b8b1462-0e3a-41b7-8a5e-c780a1995b79",
                   "name": "Relative Green Beacon",
                   "renderableImage": {
@@ -10870,6 +10811,65 @@
                     "isProducing": true,
                     "targetControls": {}
                   }
+                },
+                {
+                  "objectId": "2b3b964a-287d-4756-b3b0-3f10ee26737b",
+                  "name": "Room Coordinate Motes",
+                  "renderableImage": {
+                    "imagePath": "assets/images/_shared/79ab4012207fd41a20085de8d4e3c7df45d87c8d101e76ca9551a737fa8d519d__BlueCrate.png",
+                    "anchorX": 520,
+                    "anchorY": 400,
+                    "iconOffsetX": 0,
+                    "iconOffsetY": 0,
+                    "x": 520,
+                    "y": 400,
+                    "rotationDegrees": 0,
+                    "scale": 0.12,
+                    "additionalSituationalScale": 1
+                  },
+                  "renderZOrder": 10001,
+                  "imageTransparency": 0,
+                  "pointLight": {
+                    "x": 540,
+                    "y": 420,
+                    "radiusPx": 135,
+                    "intensityScale": 1,
+                    "color": "#74C8FF",
+                    "outerColor": "#74C8FF",
+                    "gradientExponent": 2,
+                    "lightHeightCells": 5,
+                    "motionMode": "static",
+                    "swayAmountPx": 10,
+                    "swayHz": 0.8,
+                    "swayDirectionDeg": 0,
+                    "flickerAmount": 0.35,
+                    "flickerHz": 7,
+                    "flickerStyle": "flame"
+                  },
+                  "spatialFootprint": {
+                    "cellX": 13,
+                    "cellY": 10,
+                    "footprintCenterXpx": 540,
+                    "footprintCenterYpx": 420,
+                    "sizeXCells": 1,
+                    "sizeYCells": 1,
+                    "cornerStyle": "rounded",
+                    "elevationCells": 1
+                  },
+                  "activePresentationCues": [],
+                  "activeSoundCues": [],
+                  "particleEffect": {
+                    "effectKey": "particle.magic-aura",
+                    "x": 540,
+                    "y": 420,
+                    "isProducing": true,
+                    "targetControls": {
+                      "SizeMultiplier": {
+                        "valueType": "Numeric",
+                        "numericValue": 0.65
+                      }
+                    }
+                  }
                 }
               ],
               "environmentalParticleEffects": [
@@ -10893,7 +10893,7 @@
                     },
                     "WindSpeedPxPerSecond": {
                       "valueType": "Numeric",
-                      "numericValue": 60
+                      "numericValue": 30
                     },
                     "WindDirectionDegrees": {
                       "valueType": "Numeric",
@@ -11307,7 +11307,7 @@
                   "scale": 0.12,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11004,
+                "renderZOrder": 10001,
                 "imageTransparency": 0,
                 "pointLight": {
                   "x": 540,
@@ -11667,12 +11667,12 @@
     {
       "sequence": 31,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:07:25.4475902+00:00",
+      "occurredUtc": "2026-10-31T23:22:36.0256449+00:00",
       "command": {
         "sequence": 16,
-        "acceptedUtc": "2026-10-30T11:07:25.4475902+00:00",
-        "deltaMsFromPrevious": 1734,
-        "commandCorrelationId": "160199053",
+        "acceptedUtc": "2026-10-31T23:22:36.0256449+00:00",
+        "deltaMsFromPrevious": 1833,
+        "commandCorrelationId": "1335490125",
         "rawCommandText": "parts_hide",
         "clarificationAnswers": [],
         "success": true,
@@ -11687,11 +11687,11 @@
     {
       "sequence": 32,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:07:26.1818597+00:00",
+      "occurredUtc": "2026-10-31T23:22:36.7513851+00:00",
       "deltaPoll": {
         "pollSequence": 16,
         "afterCommandSequence": 16,
-        "observedUtc": "2026-10-30T11:07:26.1818597+00:00",
+        "observedUtc": "2026-10-31T23:22:36.7513851+00:00",
         "requestWatermark": "20",
         "responseWatermark": "21",
         "listenerRoomId": "a0361dc6-c6f0-4e14-b9bd-7bd812f7bbb4",
@@ -11734,7 +11734,7 @@
                   "scale": 0.12,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11004,
+                "renderZOrder": 10001,
                 "imageTransparency": 0,
                 "pointLight": {
                   "x": 540,
@@ -12005,12 +12005,12 @@
     {
       "sequence": 33,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:07:26.3678213+00:00",
+      "occurredUtc": "2026-10-31T23:22:36.9452453+00:00",
       "command": {
         "sequence": 17,
-        "acceptedUtc": "2026-10-30T11:07:26.3678213+00:00",
-        "deltaMsFromPrevious": 920,
-        "commandCorrelationId": "160199054",
+        "acceptedUtc": "2026-10-31T23:22:36.9452453+00:00",
+        "deltaMsFromPrevious": 919,
+        "commandCorrelationId": "1335490126",
         "rawCommandText": "inherit_show",
         "clarificationAnswers": [],
         "success": true,
@@ -12025,11 +12025,11 @@
     {
       "sequence": 34,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:07:26.9388495+00:00",
+      "occurredUtc": "2026-10-31T23:22:37.5085723+00:00",
       "deltaPoll": {
         "pollSequence": 17,
         "afterCommandSequence": 17,
-        "observedUtc": "2026-10-30T11:07:26.9388495+00:00",
+        "observedUtc": "2026-10-31T23:22:37.5085723+00:00",
         "requestWatermark": "21",
         "responseWatermark": "22",
         "listenerRoomId": "a0361dc6-c6f0-4e14-b9bd-7bd812f7bbb4",
@@ -12084,7 +12084,7 @@
                   "scale": 0.24,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11006,
+                "renderZOrder": 11004,
                 "imageTransparency": 0,
                 "pointLight": {
                   "x": 640,
@@ -12508,12 +12508,12 @@
     {
       "sequence": 35,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:07:27.0862698+00:00",
+      "occurredUtc": "2026-10-31T23:22:37.6603197+00:00",
       "command": {
         "sequence": 18,
-        "acceptedUtc": "2026-10-30T11:07:27.0862698+00:00",
-        "deltaMsFromPrevious": 718,
-        "commandCorrelationId": "160199055",
+        "acceptedUtc": "2026-10-31T23:22:37.6603197+00:00",
+        "deltaMsFromPrevious": 715,
+        "commandCorrelationId": "1335490127",
         "rawCommandText": "inherit_scale",
         "clarificationAnswers": [],
         "success": true,
@@ -12530,11 +12530,11 @@
     {
       "sequence": 36,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:07:27.6975746+00:00",
+      "occurredUtc": "2026-10-31T23:22:38.2646074+00:00",
       "deltaPoll": {
         "pollSequence": 18,
         "afterCommandSequence": 18,
-        "observedUtc": "2026-10-30T11:07:27.6975746+00:00",
+        "observedUtc": "2026-10-31T23:22:38.2646074+00:00",
         "requestWatermark": "22",
         "responseWatermark": "23",
         "listenerRoomId": "a0361dc6-c6f0-4e14-b9bd-7bd812f7bbb4",
@@ -12593,7 +12593,7 @@
                   {
                     "category": "Scale",
                     "effectKey": "scale.grow.slow.deep",
-                    "activationId": "ecae0993-00a5-41e3-9674-4ddc332c9fe0"
+                    "activationId": "4c9bc2a7-ce15-4ec2-a776-4f94684ca149"
                   }
                 ],
                 "activeSoundCues": []
@@ -12683,7 +12683,7 @@
                   {
                     "category": "Scale",
                     "effectKey": "scale.grow.slow.deep",
-                    "activationId": "ecae0993-00a5-41e3-9674-4ddc332c9fe0"
+                    "activationId": "4c9bc2a7-ce15-4ec2-a776-4f94684ca149"
                   }
                 ],
                 "activeSoundCues": [],
@@ -12832,7 +12832,7 @@
                   {
                     "category": "Scale",
                     "effectKey": "scale.grow.slow.deep",
-                    "activationId": "ecae0993-00a5-41e3-9674-4ddc332c9fe0"
+                    "activationId": "4c9bc2a7-ce15-4ec2-a776-4f94684ca149"
                   }
                 ],
                 "activeSoundCues": [],
@@ -12946,7 +12946,7 @@
               {
                 "category": "Scale",
                 "effectKey": "scale.grow.slow.deep",
-                "activationId": "ecae0993-00a5-41e3-9674-4ddc332c9fe0"
+                "activationId": "4c9bc2a7-ce15-4ec2-a776-4f94684ca149"
               }
             ],
             "activeSoundCues": []
@@ -12961,7 +12961,7 @@
               {
                 "category": "Scale",
                 "effectKey": "scale.grow.slow.deep",
-                "activationId": "ecae0993-00a5-41e3-9674-4ddc332c9fe0"
+                "activationId": "4c9bc2a7-ce15-4ec2-a776-4f94684ca149"
               }
             ],
             "activeSoundCues": []
@@ -12976,7 +12976,7 @@
               {
                 "category": "Scale",
                 "effectKey": "scale.grow.slow.deep",
-                "activationId": "ecae0993-00a5-41e3-9674-4ddc332c9fe0"
+                "activationId": "4c9bc2a7-ce15-4ec2-a776-4f94684ca149"
               }
             ],
             "activeSoundCues": []
@@ -12991,12 +12991,12 @@
     {
       "sequence": 37,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:07:27.9056456+00:00",
+      "occurredUtc": "2026-10-31T23:22:38.3877101+00:00",
       "command": {
         "sequence": 19,
-        "acceptedUtc": "2026-10-30T11:07:27.9056456+00:00",
-        "deltaMsFromPrevious": 819,
-        "commandCorrelationId": "160199056",
+        "acceptedUtc": "2026-10-31T23:22:38.3877101+00:00",
+        "deltaMsFromPrevious": 727,
+        "commandCorrelationId": "1335490128",
         "rawCommandText": "inherit_shake",
         "clarificationAnswers": [],
         "success": true,
@@ -13013,11 +13013,11 @@
     {
       "sequence": 38,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:07:28.4558115+00:00",
+      "occurredUtc": "2026-10-31T23:22:39.0208189+00:00",
       "deltaPoll": {
         "pollSequence": 19,
         "afterCommandSequence": 19,
-        "observedUtc": "2026-10-30T11:07:28.4558115+00:00",
+        "observedUtc": "2026-10-31T23:22:39.0208189+00:00",
         "requestWatermark": "23",
         "responseWatermark": "24",
         "listenerRoomId": "a0361dc6-c6f0-4e14-b9bd-7bd812f7bbb4",
@@ -13076,12 +13076,12 @@
                   {
                     "category": "Scale",
                     "effectKey": "scale.grow.slow.deep",
-                    "activationId": "ecae0993-00a5-41e3-9674-4ddc332c9fe0"
+                    "activationId": "4c9bc2a7-ce15-4ec2-a776-4f94684ca149"
                   },
                   {
                     "category": "Shake",
                     "effectKey": "shake.large.slow",
-                    "activationId": "89c0f31b-64be-42ba-9847-ab0b0d23a137"
+                    "activationId": "ea858ab8-fd16-43d8-b4b9-771f6b025d1b"
                   }
                 ],
                 "activeSoundCues": []
@@ -13117,7 +13117,7 @@
                   {
                     "category": "Scale",
                     "effectKey": "scale.grow.slow.deep",
-                    "activationId": "ecae0993-00a5-41e3-9674-4ddc332c9fe0"
+                    "activationId": "4c9bc2a7-ce15-4ec2-a776-4f94684ca149"
                   }
                 ],
                 "activeSoundCues": []
@@ -13177,12 +13177,12 @@
                   {
                     "category": "Scale",
                     "effectKey": "scale.grow.slow.deep",
-                    "activationId": "ecae0993-00a5-41e3-9674-4ddc332c9fe0"
+                    "activationId": "4c9bc2a7-ce15-4ec2-a776-4f94684ca149"
                   },
                   {
                     "category": "Shake",
                     "effectKey": "shake.large.slow",
-                    "activationId": "89c0f31b-64be-42ba-9847-ab0b0d23a137"
+                    "activationId": "ea858ab8-fd16-43d8-b4b9-771f6b025d1b"
                   }
                 ],
                 "activeSoundCues": [],
@@ -13253,7 +13253,7 @@
                   {
                     "category": "Scale",
                     "effectKey": "scale.grow.slow.deep",
-                    "activationId": "ecae0993-00a5-41e3-9674-4ddc332c9fe0"
+                    "activationId": "4c9bc2a7-ce15-4ec2-a776-4f94684ca149"
                   }
                 ],
                 "activeSoundCues": [],
@@ -13302,12 +13302,12 @@
               {
                 "category": "Scale",
                 "effectKey": "scale.grow.slow.deep",
-                "activationId": "ecae0993-00a5-41e3-9674-4ddc332c9fe0"
+                "activationId": "4c9bc2a7-ce15-4ec2-a776-4f94684ca149"
               },
               {
                 "category": "Shake",
                 "effectKey": "shake.large.slow",
-                "activationId": "89c0f31b-64be-42ba-9847-ab0b0d23a137"
+                "activationId": "ea858ab8-fd16-43d8-b4b9-771f6b025d1b"
               }
             ],
             "activeSoundCues": []
@@ -13322,12 +13322,12 @@
               {
                 "category": "Scale",
                 "effectKey": "scale.grow.slow.deep",
-                "activationId": "ecae0993-00a5-41e3-9674-4ddc332c9fe0"
+                "activationId": "4c9bc2a7-ce15-4ec2-a776-4f94684ca149"
               },
               {
                 "category": "Shake",
                 "effectKey": "shake.large.slow",
-                "activationId": "89c0f31b-64be-42ba-9847-ab0b0d23a137"
+                "activationId": "ea858ab8-fd16-43d8-b4b9-771f6b025d1b"
               }
             ],
             "activeSoundCues": []
@@ -13342,12 +13342,12 @@
     {
       "sequence": 39,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:07:28.6212372+00:00",
+      "occurredUtc": "2026-10-31T23:22:39.2101737+00:00",
       "command": {
         "sequence": 20,
-        "acceptedUtc": "2026-10-30T11:07:28.6212372+00:00",
-        "deltaMsFromPrevious": 715,
-        "commandCorrelationId": "160199057",
+        "acceptedUtc": "2026-10-31T23:22:39.2101737+00:00",
+        "deltaMsFromPrevious": 822,
+        "commandCorrelationId": "1335490129",
         "rawCommandText": "inherit_highlight",
         "clarificationAnswers": [],
         "success": true,
@@ -13364,11 +13364,11 @@
     {
       "sequence": 40,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:07:29.2125588+00:00",
+      "occurredUtc": "2026-10-31T23:22:39.7770592+00:00",
       "deltaPoll": {
         "pollSequence": 20,
         "afterCommandSequence": 20,
-        "observedUtc": "2026-10-30T11:07:29.2125588+00:00",
+        "observedUtc": "2026-10-31T23:22:39.7770592+00:00",
         "requestWatermark": "24",
         "responseWatermark": "25",
         "listenerRoomId": "a0361dc6-c6f0-4e14-b9bd-7bd812f7bbb4",
@@ -13427,17 +13427,17 @@
                   {
                     "category": "Scale",
                     "effectKey": "scale.grow.slow.deep",
-                    "activationId": "ecae0993-00a5-41e3-9674-4ddc332c9fe0"
+                    "activationId": "4c9bc2a7-ce15-4ec2-a776-4f94684ca149"
                   },
                   {
                     "category": "Shake",
                     "effectKey": "shake.large.slow",
-                    "activationId": "89c0f31b-64be-42ba-9847-ab0b0d23a137"
+                    "activationId": "ea858ab8-fd16-43d8-b4b9-771f6b025d1b"
                   },
                   {
                     "category": "Highlight",
                     "effectKey": "appearance.selection.outline.cyan",
-                    "activationId": "c8e570a6-ef52-489d-9749-fa79adc761cf"
+                    "activationId": "6c19abb7-8f5f-4a79-8a67-b2c55ff733c4"
                   }
                 ],
                 "activeSoundCues": []
@@ -13473,12 +13473,12 @@
                   {
                     "category": "Scale",
                     "effectKey": "scale.grow.slow.deep",
-                    "activationId": "ecae0993-00a5-41e3-9674-4ddc332c9fe0"
+                    "activationId": "4c9bc2a7-ce15-4ec2-a776-4f94684ca149"
                   },
                   {
                     "category": "Shake",
                     "effectKey": "shake.large.slow",
-                    "activationId": "89c0f31b-64be-42ba-9847-ab0b0d23a137"
+                    "activationId": "ea858ab8-fd16-43d8-b4b9-771f6b025d1b"
                   }
                 ],
                 "activeSoundCues": []
@@ -13521,7 +13521,7 @@
                   {
                     "category": "Highlight",
                     "effectKey": "appearance.selection.outline.cyan",
-                    "activationId": "c8e570a6-ef52-489d-9749-fa79adc761cf"
+                    "activationId": "6c19abb7-8f5f-4a79-8a67-b2c55ff733c4"
                   }
                 ],
                 "activeSoundCues": []
@@ -13613,17 +13613,17 @@
                   {
                     "category": "Scale",
                     "effectKey": "scale.grow.slow.deep",
-                    "activationId": "ecae0993-00a5-41e3-9674-4ddc332c9fe0"
+                    "activationId": "4c9bc2a7-ce15-4ec2-a776-4f94684ca149"
                   },
                   {
                     "category": "Shake",
                     "effectKey": "shake.large.slow",
-                    "activationId": "89c0f31b-64be-42ba-9847-ab0b0d23a137"
+                    "activationId": "ea858ab8-fd16-43d8-b4b9-771f6b025d1b"
                   },
                   {
                     "category": "Highlight",
                     "effectKey": "appearance.selection.outline.cyan",
-                    "activationId": "c8e570a6-ef52-489d-9749-fa79adc761cf"
+                    "activationId": "6c19abb7-8f5f-4a79-8a67-b2c55ff733c4"
                   }
                 ],
                 "activeSoundCues": [],
@@ -13694,12 +13694,12 @@
                   {
                     "category": "Scale",
                     "effectKey": "scale.grow.slow.deep",
-                    "activationId": "ecae0993-00a5-41e3-9674-4ddc332c9fe0"
+                    "activationId": "4c9bc2a7-ce15-4ec2-a776-4f94684ca149"
                   },
                   {
                     "category": "Shake",
                     "effectKey": "shake.large.slow",
-                    "activationId": "89c0f31b-64be-42ba-9847-ab0b0d23a137"
+                    "activationId": "ea858ab8-fd16-43d8-b4b9-771f6b025d1b"
                   }
                 ],
                 "activeSoundCues": [],
@@ -13748,17 +13748,17 @@
               {
                 "category": "Scale",
                 "effectKey": "scale.grow.slow.deep",
-                "activationId": "ecae0993-00a5-41e3-9674-4ddc332c9fe0"
+                "activationId": "4c9bc2a7-ce15-4ec2-a776-4f94684ca149"
               },
               {
                 "category": "Shake",
                 "effectKey": "shake.large.slow",
-                "activationId": "89c0f31b-64be-42ba-9847-ab0b0d23a137"
+                "activationId": "ea858ab8-fd16-43d8-b4b9-771f6b025d1b"
               },
               {
                 "category": "Highlight",
                 "effectKey": "appearance.selection.outline.cyan",
-                "activationId": "c8e570a6-ef52-489d-9749-fa79adc761cf"
+                "activationId": "6c19abb7-8f5f-4a79-8a67-b2c55ff733c4"
               }
             ],
             "activeSoundCues": []
@@ -13773,7 +13773,7 @@
               {
                 "category": "Highlight",
                 "effectKey": "appearance.selection.outline.cyan",
-                "activationId": "c8e570a6-ef52-489d-9749-fa79adc761cf"
+                "activationId": "6c19abb7-8f5f-4a79-8a67-b2c55ff733c4"
               }
             ],
             "activeSoundCues": []
@@ -13788,17 +13788,17 @@
               {
                 "category": "Scale",
                 "effectKey": "scale.grow.slow.deep",
-                "activationId": "ecae0993-00a5-41e3-9674-4ddc332c9fe0"
+                "activationId": "4c9bc2a7-ce15-4ec2-a776-4f94684ca149"
               },
               {
                 "category": "Shake",
                 "effectKey": "shake.large.slow",
-                "activationId": "89c0f31b-64be-42ba-9847-ab0b0d23a137"
+                "activationId": "ea858ab8-fd16-43d8-b4b9-771f6b025d1b"
               },
               {
                 "category": "Highlight",
                 "effectKey": "appearance.selection.outline.cyan",
-                "activationId": "c8e570a6-ef52-489d-9749-fa79adc761cf"
+                "activationId": "6c19abb7-8f5f-4a79-8a67-b2c55ff733c4"
               }
             ],
             "activeSoundCues": []
@@ -13813,12 +13813,12 @@
     {
       "sequence": 41,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:07:29.3401515+00:00",
+      "occurredUtc": "2026-10-31T23:22:39.9247764+00:00",
       "command": {
         "sequence": 21,
-        "acceptedUtc": "2026-10-30T11:07:29.3401515+00:00",
-        "deltaMsFromPrevious": 718,
-        "commandCorrelationId": "160199058",
+        "acceptedUtc": "2026-10-31T23:22:39.9247764+00:00",
+        "deltaMsFromPrevious": 714,
+        "commandCorrelationId": "1335490130",
         "rawCommandText": "inherit_color",
         "clarificationAnswers": [],
         "success": true,
@@ -13835,11 +13835,11 @@
     {
       "sequence": 42,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:07:29.9702578+00:00",
+      "occurredUtc": "2026-10-31T23:22:40.5330024+00:00",
       "deltaPoll": {
         "pollSequence": 21,
         "afterCommandSequence": 21,
-        "observedUtc": "2026-10-30T11:07:29.9702578+00:00",
+        "observedUtc": "2026-10-31T23:22:40.5330024+00:00",
         "requestWatermark": "25",
         "responseWatermark": "26",
         "listenerRoomId": "a0361dc6-c6f0-4e14-b9bd-7bd812f7bbb4",
@@ -13898,22 +13898,22 @@
                   {
                     "category": "Scale",
                     "effectKey": "scale.grow.slow.deep",
-                    "activationId": "ecae0993-00a5-41e3-9674-4ddc332c9fe0"
+                    "activationId": "4c9bc2a7-ce15-4ec2-a776-4f94684ca149"
                   },
                   {
                     "category": "Shake",
                     "effectKey": "shake.large.slow",
-                    "activationId": "89c0f31b-64be-42ba-9847-ab0b0d23a137"
+                    "activationId": "ea858ab8-fd16-43d8-b4b9-771f6b025d1b"
                   },
                   {
                     "category": "Highlight",
                     "effectKey": "appearance.selection.outline.cyan",
-                    "activationId": "c8e570a6-ef52-489d-9749-fa79adc761cf"
+                    "activationId": "6c19abb7-8f5f-4a79-8a67-b2c55ff733c4"
                   },
                   {
                     "category": "ColorOverlay",
                     "effectKey": "appearance.overlay.lightning",
-                    "activationId": "22e52d2c-0f55-4173-8250-6990fb150d5d"
+                    "activationId": "c2c63fe1-4f1f-49bc-b214-e620fd14f23f"
                   }
                 ],
                 "activeSoundCues": []
@@ -13949,17 +13949,17 @@
                   {
                     "category": "Scale",
                     "effectKey": "scale.grow.slow.deep",
-                    "activationId": "ecae0993-00a5-41e3-9674-4ddc332c9fe0"
+                    "activationId": "4c9bc2a7-ce15-4ec2-a776-4f94684ca149"
                   },
                   {
                     "category": "Shake",
                     "effectKey": "shake.large.slow",
-                    "activationId": "89c0f31b-64be-42ba-9847-ab0b0d23a137"
+                    "activationId": "ea858ab8-fd16-43d8-b4b9-771f6b025d1b"
                   },
                   {
                     "category": "Highlight",
                     "effectKey": "appearance.selection.outline.cyan",
-                    "activationId": "c8e570a6-ef52-489d-9749-fa79adc761cf"
+                    "activationId": "6c19abb7-8f5f-4a79-8a67-b2c55ff733c4"
                   }
                 ],
                 "activeSoundCues": []
@@ -14002,12 +14002,12 @@
                   {
                     "category": "Highlight",
                     "effectKey": "appearance.selection.outline.cyan",
-                    "activationId": "c8e570a6-ef52-489d-9749-fa79adc761cf"
+                    "activationId": "6c19abb7-8f5f-4a79-8a67-b2c55ff733c4"
                   },
                   {
                     "category": "ColorOverlay",
                     "effectKey": "appearance.overlay.lightning",
-                    "activationId": "22e52d2c-0f55-4173-8250-6990fb150d5d"
+                    "activationId": "c2c63fe1-4f1f-49bc-b214-e620fd14f23f"
                   }
                 ],
                 "activeSoundCues": []
@@ -14045,7 +14045,7 @@
                   {
                     "category": "Highlight",
                     "effectKey": "appearance.selection.outline.cyan",
-                    "activationId": "c8e570a6-ef52-489d-9749-fa79adc761cf"
+                    "activationId": "6c19abb7-8f5f-4a79-8a67-b2c55ff733c4"
                   }
                 ],
                 "activeSoundCues": []
@@ -14105,22 +14105,22 @@
                   {
                     "category": "Scale",
                     "effectKey": "scale.grow.slow.deep",
-                    "activationId": "ecae0993-00a5-41e3-9674-4ddc332c9fe0"
+                    "activationId": "4c9bc2a7-ce15-4ec2-a776-4f94684ca149"
                   },
                   {
                     "category": "Shake",
                     "effectKey": "shake.large.slow",
-                    "activationId": "89c0f31b-64be-42ba-9847-ab0b0d23a137"
+                    "activationId": "ea858ab8-fd16-43d8-b4b9-771f6b025d1b"
                   },
                   {
                     "category": "Highlight",
                     "effectKey": "appearance.selection.outline.cyan",
-                    "activationId": "c8e570a6-ef52-489d-9749-fa79adc761cf"
+                    "activationId": "6c19abb7-8f5f-4a79-8a67-b2c55ff733c4"
                   },
                   {
                     "category": "ColorOverlay",
                     "effectKey": "appearance.overlay.lightning",
-                    "activationId": "22e52d2c-0f55-4173-8250-6990fb150d5d"
+                    "activationId": "c2c63fe1-4f1f-49bc-b214-e620fd14f23f"
                   }
                 ],
                 "activeSoundCues": [],
@@ -14191,17 +14191,17 @@
                   {
                     "category": "Scale",
                     "effectKey": "scale.grow.slow.deep",
-                    "activationId": "ecae0993-00a5-41e3-9674-4ddc332c9fe0"
+                    "activationId": "4c9bc2a7-ce15-4ec2-a776-4f94684ca149"
                   },
                   {
                     "category": "Shake",
                     "effectKey": "shake.large.slow",
-                    "activationId": "89c0f31b-64be-42ba-9847-ab0b0d23a137"
+                    "activationId": "ea858ab8-fd16-43d8-b4b9-771f6b025d1b"
                   },
                   {
                     "category": "Highlight",
                     "effectKey": "appearance.selection.outline.cyan",
-                    "activationId": "c8e570a6-ef52-489d-9749-fa79adc761cf"
+                    "activationId": "6c19abb7-8f5f-4a79-8a67-b2c55ff733c4"
                   }
                 ],
                 "activeSoundCues": [],
@@ -14250,22 +14250,22 @@
               {
                 "category": "Scale",
                 "effectKey": "scale.grow.slow.deep",
-                "activationId": "ecae0993-00a5-41e3-9674-4ddc332c9fe0"
+                "activationId": "4c9bc2a7-ce15-4ec2-a776-4f94684ca149"
               },
               {
                 "category": "Shake",
                 "effectKey": "shake.large.slow",
-                "activationId": "89c0f31b-64be-42ba-9847-ab0b0d23a137"
+                "activationId": "ea858ab8-fd16-43d8-b4b9-771f6b025d1b"
               },
               {
                 "category": "Highlight",
                 "effectKey": "appearance.selection.outline.cyan",
-                "activationId": "c8e570a6-ef52-489d-9749-fa79adc761cf"
+                "activationId": "6c19abb7-8f5f-4a79-8a67-b2c55ff733c4"
               },
               {
                 "category": "ColorOverlay",
                 "effectKey": "appearance.overlay.lightning",
-                "activationId": "22e52d2c-0f55-4173-8250-6990fb150d5d"
+                "activationId": "c2c63fe1-4f1f-49bc-b214-e620fd14f23f"
               }
             ],
             "activeSoundCues": []
@@ -14280,12 +14280,12 @@
               {
                 "category": "Highlight",
                 "effectKey": "appearance.selection.outline.cyan",
-                "activationId": "c8e570a6-ef52-489d-9749-fa79adc761cf"
+                "activationId": "6c19abb7-8f5f-4a79-8a67-b2c55ff733c4"
               },
               {
                 "category": "ColorOverlay",
                 "effectKey": "appearance.overlay.lightning",
-                "activationId": "22e52d2c-0f55-4173-8250-6990fb150d5d"
+                "activationId": "c2c63fe1-4f1f-49bc-b214-e620fd14f23f"
               }
             ],
             "activeSoundCues": []
@@ -14300,22 +14300,22 @@
               {
                 "category": "Scale",
                 "effectKey": "scale.grow.slow.deep",
-                "activationId": "ecae0993-00a5-41e3-9674-4ddc332c9fe0"
+                "activationId": "4c9bc2a7-ce15-4ec2-a776-4f94684ca149"
               },
               {
                 "category": "Shake",
                 "effectKey": "shake.large.slow",
-                "activationId": "89c0f31b-64be-42ba-9847-ab0b0d23a137"
+                "activationId": "ea858ab8-fd16-43d8-b4b9-771f6b025d1b"
               },
               {
                 "category": "Highlight",
                 "effectKey": "appearance.selection.outline.cyan",
-                "activationId": "c8e570a6-ef52-489d-9749-fa79adc761cf"
+                "activationId": "6c19abb7-8f5f-4a79-8a67-b2c55ff733c4"
               },
               {
                 "category": "ColorOverlay",
                 "effectKey": "appearance.overlay.lightning",
-                "activationId": "22e52d2c-0f55-4173-8250-6990fb150d5d"
+                "activationId": "c2c63fe1-4f1f-49bc-b214-e620fd14f23f"
               }
             ],
             "activeSoundCues": []
@@ -14330,12 +14330,12 @@
     {
       "sequence": 43,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:07:30.1596376+00:00",
+      "occurredUtc": "2026-10-31T23:22:40.6469258+00:00",
       "command": {
         "sequence": 22,
-        "acceptedUtc": "2026-10-30T11:07:30.1596376+00:00",
-        "deltaMsFromPrevious": 819,
-        "commandCorrelationId": "160199059",
+        "acceptedUtc": "2026-10-31T23:22:40.6469258+00:00",
+        "deltaMsFromPrevious": 722,
+        "commandCorrelationId": "1335490131",
         "rawCommandText": "inherit_local_on",
         "clarificationAnswers": [],
         "success": true,
@@ -14352,11 +14352,11 @@
     {
       "sequence": 44,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:07:30.7277134+00:00",
+      "occurredUtc": "2026-10-31T23:22:41.2900745+00:00",
       "deltaPoll": {
         "pollSequence": 22,
         "afterCommandSequence": 22,
-        "observedUtc": "2026-10-30T11:07:30.7277134+00:00",
+        "observedUtc": "2026-10-31T23:22:41.2900745+00:00",
         "requestWatermark": "26",
         "responseWatermark": "27",
         "listenerRoomId": "a0361dc6-c6f0-4e14-b9bd-7bd812f7bbb4",
@@ -14417,17 +14417,17 @@
                   {
                     "category": "Highlight",
                     "effectKey": "appearance.selection.outline.danger",
-                    "activationId": "463090c5-36c5-469f-8b70-886a446c6756"
+                    "activationId": "20052848-5202-4ef8-945f-724b3f4d4c6b"
                   },
                   {
                     "category": "Highlight",
                     "effectKey": "appearance.selection.outline.cyan",
-                    "activationId": "c8e570a6-ef52-489d-9749-fa79adc761cf"
+                    "activationId": "6c19abb7-8f5f-4a79-8a67-b2c55ff733c4"
                   },
                   {
                     "category": "ColorOverlay",
                     "effectKey": "appearance.overlay.lightning",
-                    "activationId": "22e52d2c-0f55-4173-8250-6990fb150d5d"
+                    "activationId": "c2c63fe1-4f1f-49bc-b214-e620fd14f23f"
                   }
                 ],
                 "activeSoundCues": []
@@ -14465,12 +14465,12 @@
                   {
                     "category": "Highlight",
                     "effectKey": "appearance.selection.outline.cyan",
-                    "activationId": "c8e570a6-ef52-489d-9749-fa79adc761cf"
+                    "activationId": "6c19abb7-8f5f-4a79-8a67-b2c55ff733c4"
                   },
                   {
                     "category": "ColorOverlay",
                     "effectKey": "appearance.overlay.lightning",
-                    "activationId": "22e52d2c-0f55-4173-8250-6990fb150d5d"
+                    "activationId": "c2c63fe1-4f1f-49bc-b214-e620fd14f23f"
                   }
                 ],
                 "activeSoundCues": []
@@ -14503,17 +14503,17 @@
               {
                 "category": "Highlight",
                 "effectKey": "appearance.selection.outline.danger",
-                "activationId": "463090c5-36c5-469f-8b70-886a446c6756"
+                "activationId": "20052848-5202-4ef8-945f-724b3f4d4c6b"
               },
               {
                 "category": "Highlight",
                 "effectKey": "appearance.selection.outline.cyan",
-                "activationId": "c8e570a6-ef52-489d-9749-fa79adc761cf"
+                "activationId": "6c19abb7-8f5f-4a79-8a67-b2c55ff733c4"
               },
               {
                 "category": "ColorOverlay",
                 "effectKey": "appearance.overlay.lightning",
-                "activationId": "22e52d2c-0f55-4173-8250-6990fb150d5d"
+                "activationId": "c2c63fe1-4f1f-49bc-b214-e620fd14f23f"
               }
             ],
             "activeSoundCues": []
@@ -14528,12 +14528,12 @@
     {
       "sequence": 45,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:07:30.8770497+00:00",
+      "occurredUtc": "2026-10-31T23:22:41.4606986+00:00",
       "command": {
         "sequence": 23,
-        "acceptedUtc": "2026-10-30T11:07:30.8770497+00:00",
-        "deltaMsFromPrevious": 717,
-        "commandCorrelationId": "160199060",
+        "acceptedUtc": "2026-10-31T23:22:41.4606986+00:00",
+        "deltaMsFromPrevious": 813,
+        "commandCorrelationId": "1335490132",
         "rawCommandText": "inherit_east",
         "clarificationAnswers": [],
         "success": true,
@@ -14574,11 +14574,11 @@
     {
       "sequence": 46,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:07:31.4845328+00:00",
+      "occurredUtc": "2026-10-31T23:22:42.0462825+00:00",
       "deltaPoll": {
         "pollSequence": 23,
         "afterCommandSequence": 23,
-        "observedUtc": "2026-10-30T11:07:31.4845328+00:00",
+        "observedUtc": "2026-10-31T23:22:42.0462825+00:00",
         "requestWatermark": "27",
         "responseWatermark": "28",
         "listenerRoomId": "a0361dc6-c6f0-4e14-b9bd-7bd812f7bbb4",
@@ -14637,27 +14637,27 @@
                   {
                     "category": "Scale",
                     "effectKey": "scale.grow.slow.deep",
-                    "activationId": "ecae0993-00a5-41e3-9674-4ddc332c9fe0"
+                    "activationId": "4c9bc2a7-ce15-4ec2-a776-4f94684ca149"
                   },
                   {
                     "category": "Shake",
                     "effectKey": "shake.large.slow",
-                    "activationId": "89c0f31b-64be-42ba-9847-ab0b0d23a137"
+                    "activationId": "ea858ab8-fd16-43d8-b4b9-771f6b025d1b"
                   },
                   {
                     "category": "Highlight",
                     "effectKey": "appearance.selection.outline.cyan",
-                    "activationId": "c8e570a6-ef52-489d-9749-fa79adc761cf"
+                    "activationId": "6c19abb7-8f5f-4a79-8a67-b2c55ff733c4"
                   },
                   {
                     "category": "ColorOverlay",
                     "effectKey": "appearance.overlay.lightning",
-                    "activationId": "22e52d2c-0f55-4173-8250-6990fb150d5d"
+                    "activationId": "c2c63fe1-4f1f-49bc-b214-e620fd14f23f"
                   },
                   {
                     "category": "Movement",
                     "effectKey": "movement.speed.slow",
-                    "activationId": "55d427c8-2d43-4b65-a8f4-e1dcc7f5b765",
+                    "activationId": "5f10aaff-58e8-4016-bcb0-d80fd3fe0168",
                     "movement": {
                       "moveDirection": "East",
                       "movementDurationMs": 5000,
@@ -14698,22 +14698,22 @@
                   {
                     "category": "Scale",
                     "effectKey": "scale.grow.slow.deep",
-                    "activationId": "ecae0993-00a5-41e3-9674-4ddc332c9fe0"
+                    "activationId": "4c9bc2a7-ce15-4ec2-a776-4f94684ca149"
                   },
                   {
                     "category": "Shake",
                     "effectKey": "shake.large.slow",
-                    "activationId": "89c0f31b-64be-42ba-9847-ab0b0d23a137"
+                    "activationId": "ea858ab8-fd16-43d8-b4b9-771f6b025d1b"
                   },
                   {
                     "category": "Highlight",
                     "effectKey": "appearance.selection.outline.cyan",
-                    "activationId": "c8e570a6-ef52-489d-9749-fa79adc761cf"
+                    "activationId": "6c19abb7-8f5f-4a79-8a67-b2c55ff733c4"
                   },
                   {
                     "category": "ColorOverlay",
                     "effectKey": "appearance.overlay.lightning",
-                    "activationId": "22e52d2c-0f55-4173-8250-6990fb150d5d"
+                    "activationId": "c2c63fe1-4f1f-49bc-b214-e620fd14f23f"
                   }
                 ],
                 "activeSoundCues": []
@@ -14773,22 +14773,22 @@
                   {
                     "category": "Highlight",
                     "effectKey": "appearance.selection.outline.danger",
-                    "activationId": "463090c5-36c5-469f-8b70-886a446c6756"
+                    "activationId": "20052848-5202-4ef8-945f-724b3f4d4c6b"
                   },
                   {
                     "category": "Highlight",
                     "effectKey": "appearance.selection.outline.cyan",
-                    "activationId": "c8e570a6-ef52-489d-9749-fa79adc761cf"
+                    "activationId": "6c19abb7-8f5f-4a79-8a67-b2c55ff733c4"
                   },
                   {
                     "category": "ColorOverlay",
                     "effectKey": "appearance.overlay.lightning",
-                    "activationId": "22e52d2c-0f55-4173-8250-6990fb150d5d"
+                    "activationId": "c2c63fe1-4f1f-49bc-b214-e620fd14f23f"
                   },
                   {
                     "category": "Movement",
                     "effectKey": "movement.speed.slow",
-                    "activationId": "55d427c8-2d43-4b65-a8f4-e1dcc7f5b765",
+                    "activationId": "5f10aaff-58e8-4016-bcb0-d80fd3fe0168",
                     "movement": {
                       "moveDirection": "East",
                       "movementDurationMs": 5000,
@@ -14831,17 +14831,17 @@
                   {
                     "category": "Highlight",
                     "effectKey": "appearance.selection.outline.danger",
-                    "activationId": "463090c5-36c5-469f-8b70-886a446c6756"
+                    "activationId": "20052848-5202-4ef8-945f-724b3f4d4c6b"
                   },
                   {
                     "category": "Highlight",
                     "effectKey": "appearance.selection.outline.cyan",
-                    "activationId": "c8e570a6-ef52-489d-9749-fa79adc761cf"
+                    "activationId": "6c19abb7-8f5f-4a79-8a67-b2c55ff733c4"
                   },
                   {
                     "category": "ColorOverlay",
                     "effectKey": "appearance.overlay.lightning",
-                    "activationId": "22e52d2c-0f55-4173-8250-6990fb150d5d"
+                    "activationId": "c2c63fe1-4f1f-49bc-b214-e620fd14f23f"
                   }
                 ],
                 "activeSoundCues": []
@@ -15070,12 +15070,12 @@
                   {
                     "category": "Scale",
                     "effectKey": "scale.grow.slow.deep",
-                    "activationId": "ecae0993-00a5-41e3-9674-4ddc332c9fe0"
+                    "activationId": "4c9bc2a7-ce15-4ec2-a776-4f94684ca149"
                   },
                   {
                     "category": "Movement",
                     "effectKey": "movement.speed.slow",
-                    "activationId": "55d427c8-2d43-4b65-a8f4-e1dcc7f5b765",
+                    "activationId": "5f10aaff-58e8-4016-bcb0-d80fd3fe0168",
                     "movement": {
                       "moveDirection": "East",
                       "movementDurationMs": 5000,
@@ -15155,7 +15155,7 @@
                   {
                     "category": "Scale",
                     "effectKey": "scale.grow.slow.deep",
-                    "activationId": "ecae0993-00a5-41e3-9674-4ddc332c9fe0"
+                    "activationId": "4c9bc2a7-ce15-4ec2-a776-4f94684ca149"
                   }
                 ],
                 "activeSoundCues": [],
@@ -15252,27 +15252,27 @@
                   {
                     "category": "Scale",
                     "effectKey": "scale.grow.slow.deep",
-                    "activationId": "ecae0993-00a5-41e3-9674-4ddc332c9fe0"
+                    "activationId": "4c9bc2a7-ce15-4ec2-a776-4f94684ca149"
                   },
                   {
                     "category": "Shake",
                     "effectKey": "shake.large.slow",
-                    "activationId": "89c0f31b-64be-42ba-9847-ab0b0d23a137"
+                    "activationId": "ea858ab8-fd16-43d8-b4b9-771f6b025d1b"
                   },
                   {
                     "category": "Highlight",
                     "effectKey": "appearance.selection.outline.cyan",
-                    "activationId": "c8e570a6-ef52-489d-9749-fa79adc761cf"
+                    "activationId": "6c19abb7-8f5f-4a79-8a67-b2c55ff733c4"
                   },
                   {
                     "category": "ColorOverlay",
                     "effectKey": "appearance.overlay.lightning",
-                    "activationId": "22e52d2c-0f55-4173-8250-6990fb150d5d"
+                    "activationId": "c2c63fe1-4f1f-49bc-b214-e620fd14f23f"
                   },
                   {
                     "category": "Movement",
                     "effectKey": "movement.speed.slow",
-                    "activationId": "55d427c8-2d43-4b65-a8f4-e1dcc7f5b765",
+                    "activationId": "5f10aaff-58e8-4016-bcb0-d80fd3fe0168",
                     "movement": {
                       "moveDirection": "East",
                       "movementDurationMs": 5000,
@@ -15348,22 +15348,22 @@
                   {
                     "category": "Scale",
                     "effectKey": "scale.grow.slow.deep",
-                    "activationId": "ecae0993-00a5-41e3-9674-4ddc332c9fe0"
+                    "activationId": "4c9bc2a7-ce15-4ec2-a776-4f94684ca149"
                   },
                   {
                     "category": "Shake",
                     "effectKey": "shake.large.slow",
-                    "activationId": "89c0f31b-64be-42ba-9847-ab0b0d23a137"
+                    "activationId": "ea858ab8-fd16-43d8-b4b9-771f6b025d1b"
                   },
                   {
                     "category": "Highlight",
                     "effectKey": "appearance.selection.outline.cyan",
-                    "activationId": "c8e570a6-ef52-489d-9749-fa79adc761cf"
+                    "activationId": "6c19abb7-8f5f-4a79-8a67-b2c55ff733c4"
                   },
                   {
                     "category": "ColorOverlay",
                     "effectKey": "appearance.overlay.lightning",
-                    "activationId": "22e52d2c-0f55-4173-8250-6990fb150d5d"
+                    "activationId": "c2c63fe1-4f1f-49bc-b214-e620fd14f23f"
                   }
                 ],
                 "activeSoundCues": [],
@@ -15437,27 +15437,27 @@
               {
                 "category": "Scale",
                 "effectKey": "scale.grow.slow.deep",
-                "activationId": "ecae0993-00a5-41e3-9674-4ddc332c9fe0"
+                "activationId": "4c9bc2a7-ce15-4ec2-a776-4f94684ca149"
               },
               {
                 "category": "Shake",
                 "effectKey": "shake.large.slow",
-                "activationId": "89c0f31b-64be-42ba-9847-ab0b0d23a137"
+                "activationId": "ea858ab8-fd16-43d8-b4b9-771f6b025d1b"
               },
               {
                 "category": "Highlight",
                 "effectKey": "appearance.selection.outline.cyan",
-                "activationId": "c8e570a6-ef52-489d-9749-fa79adc761cf"
+                "activationId": "6c19abb7-8f5f-4a79-8a67-b2c55ff733c4"
               },
               {
                 "category": "ColorOverlay",
                 "effectKey": "appearance.overlay.lightning",
-                "activationId": "22e52d2c-0f55-4173-8250-6990fb150d5d"
+                "activationId": "c2c63fe1-4f1f-49bc-b214-e620fd14f23f"
               },
               {
                 "category": "Movement",
                 "effectKey": "movement.speed.slow",
-                "activationId": "55d427c8-2d43-4b65-a8f4-e1dcc7f5b765"
+                "activationId": "5f10aaff-58e8-4016-bcb0-d80fd3fe0168"
               }
             ],
             "activeSoundCues": []
@@ -15472,22 +15472,22 @@
               {
                 "category": "Highlight",
                 "effectKey": "appearance.selection.outline.danger",
-                "activationId": "463090c5-36c5-469f-8b70-886a446c6756"
+                "activationId": "20052848-5202-4ef8-945f-724b3f4d4c6b"
               },
               {
                 "category": "Highlight",
                 "effectKey": "appearance.selection.outline.cyan",
-                "activationId": "c8e570a6-ef52-489d-9749-fa79adc761cf"
+                "activationId": "6c19abb7-8f5f-4a79-8a67-b2c55ff733c4"
               },
               {
                 "category": "ColorOverlay",
                 "effectKey": "appearance.overlay.lightning",
-                "activationId": "22e52d2c-0f55-4173-8250-6990fb150d5d"
+                "activationId": "c2c63fe1-4f1f-49bc-b214-e620fd14f23f"
               },
               {
                 "category": "Movement",
                 "effectKey": "movement.speed.slow",
-                "activationId": "55d427c8-2d43-4b65-a8f4-e1dcc7f5b765"
+                "activationId": "5f10aaff-58e8-4016-bcb0-d80fd3fe0168"
               }
             ],
             "activeSoundCues": []
@@ -15511,12 +15511,12 @@
               {
                 "category": "Scale",
                 "effectKey": "scale.grow.slow.deep",
-                "activationId": "ecae0993-00a5-41e3-9674-4ddc332c9fe0"
+                "activationId": "4c9bc2a7-ce15-4ec2-a776-4f94684ca149"
               },
               {
                 "category": "Movement",
                 "effectKey": "movement.speed.slow",
-                "activationId": "55d427c8-2d43-4b65-a8f4-e1dcc7f5b765"
+                "activationId": "5f10aaff-58e8-4016-bcb0-d80fd3fe0168"
               }
             ],
             "activeSoundCues": []
@@ -15531,27 +15531,27 @@
               {
                 "category": "Scale",
                 "effectKey": "scale.grow.slow.deep",
-                "activationId": "ecae0993-00a5-41e3-9674-4ddc332c9fe0"
+                "activationId": "4c9bc2a7-ce15-4ec2-a776-4f94684ca149"
               },
               {
                 "category": "Shake",
                 "effectKey": "shake.large.slow",
-                "activationId": "89c0f31b-64be-42ba-9847-ab0b0d23a137"
+                "activationId": "ea858ab8-fd16-43d8-b4b9-771f6b025d1b"
               },
               {
                 "category": "Highlight",
                 "effectKey": "appearance.selection.outline.cyan",
-                "activationId": "c8e570a6-ef52-489d-9749-fa79adc761cf"
+                "activationId": "6c19abb7-8f5f-4a79-8a67-b2c55ff733c4"
               },
               {
                 "category": "ColorOverlay",
                 "effectKey": "appearance.overlay.lightning",
-                "activationId": "22e52d2c-0f55-4173-8250-6990fb150d5d"
+                "activationId": "c2c63fe1-4f1f-49bc-b214-e620fd14f23f"
               },
               {
                 "category": "Movement",
                 "effectKey": "movement.speed.slow",
-                "activationId": "55d427c8-2d43-4b65-a8f4-e1dcc7f5b765"
+                "activationId": "5f10aaff-58e8-4016-bcb0-d80fd3fe0168"
               }
             ],
             "activeSoundCues": []
@@ -15566,11 +15566,11 @@
     {
       "sequence": 47,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:07:36.0183791+00:00",
+      "occurredUtc": "2026-10-31T23:22:46.6253178+00:00",
       "deltaPoll": {
         "pollSequence": 24,
         "afterCommandSequence": 23,
-        "observedUtc": "2026-10-30T11:07:36.0183791+00:00",
+        "observedUtc": "2026-10-31T23:22:46.6253178+00:00",
         "requestWatermark": "28",
         "responseWatermark": "29",
         "listenerRoomId": "a0361dc6-c6f0-4e14-b9bd-7bd812f7bbb4",
@@ -15629,22 +15629,22 @@
                   {
                     "category": "Scale",
                     "effectKey": "scale.grow.slow.deep",
-                    "activationId": "ecae0993-00a5-41e3-9674-4ddc332c9fe0"
+                    "activationId": "4c9bc2a7-ce15-4ec2-a776-4f94684ca149"
                   },
                   {
                     "category": "Shake",
                     "effectKey": "shake.large.slow",
-                    "activationId": "89c0f31b-64be-42ba-9847-ab0b0d23a137"
+                    "activationId": "ea858ab8-fd16-43d8-b4b9-771f6b025d1b"
                   },
                   {
                     "category": "Highlight",
                     "effectKey": "appearance.selection.outline.cyan",
-                    "activationId": "c8e570a6-ef52-489d-9749-fa79adc761cf"
+                    "activationId": "6c19abb7-8f5f-4a79-8a67-b2c55ff733c4"
                   },
                   {
                     "category": "ColorOverlay",
                     "effectKey": "appearance.overlay.lightning",
-                    "activationId": "22e52d2c-0f55-4173-8250-6990fb150d5d"
+                    "activationId": "c2c63fe1-4f1f-49bc-b214-e620fd14f23f"
                   }
                 ],
                 "activeSoundCues": []
@@ -15680,27 +15680,27 @@
                   {
                     "category": "Scale",
                     "effectKey": "scale.grow.slow.deep",
-                    "activationId": "ecae0993-00a5-41e3-9674-4ddc332c9fe0"
+                    "activationId": "4c9bc2a7-ce15-4ec2-a776-4f94684ca149"
                   },
                   {
                     "category": "Shake",
                     "effectKey": "shake.large.slow",
-                    "activationId": "89c0f31b-64be-42ba-9847-ab0b0d23a137"
+                    "activationId": "ea858ab8-fd16-43d8-b4b9-771f6b025d1b"
                   },
                   {
                     "category": "Highlight",
                     "effectKey": "appearance.selection.outline.cyan",
-                    "activationId": "c8e570a6-ef52-489d-9749-fa79adc761cf"
+                    "activationId": "6c19abb7-8f5f-4a79-8a67-b2c55ff733c4"
                   },
                   {
                     "category": "ColorOverlay",
                     "effectKey": "appearance.overlay.lightning",
-                    "activationId": "22e52d2c-0f55-4173-8250-6990fb150d5d"
+                    "activationId": "c2c63fe1-4f1f-49bc-b214-e620fd14f23f"
                   },
                   {
                     "category": "Movement",
                     "effectKey": "movement.speed.slow",
-                    "activationId": "55d427c8-2d43-4b65-a8f4-e1dcc7f5b765",
+                    "activationId": "5f10aaff-58e8-4016-bcb0-d80fd3fe0168",
                     "movement": {
                       "moveDirection": "East",
                       "movementDurationMs": 5000,
@@ -15748,17 +15748,17 @@
                   {
                     "category": "Highlight",
                     "effectKey": "appearance.selection.outline.danger",
-                    "activationId": "463090c5-36c5-469f-8b70-886a446c6756"
+                    "activationId": "20052848-5202-4ef8-945f-724b3f4d4c6b"
                   },
                   {
                     "category": "Highlight",
                     "effectKey": "appearance.selection.outline.cyan",
-                    "activationId": "c8e570a6-ef52-489d-9749-fa79adc761cf"
+                    "activationId": "6c19abb7-8f5f-4a79-8a67-b2c55ff733c4"
                   },
                   {
                     "category": "ColorOverlay",
                     "effectKey": "appearance.overlay.lightning",
-                    "activationId": "22e52d2c-0f55-4173-8250-6990fb150d5d"
+                    "activationId": "c2c63fe1-4f1f-49bc-b214-e620fd14f23f"
                   }
                 ],
                 "activeSoundCues": []
@@ -15796,22 +15796,22 @@
                   {
                     "category": "Highlight",
                     "effectKey": "appearance.selection.outline.danger",
-                    "activationId": "463090c5-36c5-469f-8b70-886a446c6756"
+                    "activationId": "20052848-5202-4ef8-945f-724b3f4d4c6b"
                   },
                   {
                     "category": "Highlight",
                     "effectKey": "appearance.selection.outline.cyan",
-                    "activationId": "c8e570a6-ef52-489d-9749-fa79adc761cf"
+                    "activationId": "6c19abb7-8f5f-4a79-8a67-b2c55ff733c4"
                   },
                   {
                     "category": "ColorOverlay",
                     "effectKey": "appearance.overlay.lightning",
-                    "activationId": "22e52d2c-0f55-4173-8250-6990fb150d5d"
+                    "activationId": "c2c63fe1-4f1f-49bc-b214-e620fd14f23f"
                   },
                   {
                     "category": "Movement",
                     "effectKey": "movement.speed.slow",
-                    "activationId": "55d427c8-2d43-4b65-a8f4-e1dcc7f5b765",
+                    "activationId": "5f10aaff-58e8-4016-bcb0-d80fd3fe0168",
                     "movement": {
                       "moveDirection": "East",
                       "movementDurationMs": 5000,
@@ -15876,7 +15876,7 @@
                   {
                     "category": "Scale",
                     "effectKey": "scale.grow.slow.deep",
-                    "activationId": "ecae0993-00a5-41e3-9674-4ddc332c9fe0"
+                    "activationId": "4c9bc2a7-ce15-4ec2-a776-4f94684ca149"
                   }
                 ],
                 "activeSoundCues": [],
@@ -15951,12 +15951,12 @@
                   {
                     "category": "Scale",
                     "effectKey": "scale.grow.slow.deep",
-                    "activationId": "ecae0993-00a5-41e3-9674-4ddc332c9fe0"
+                    "activationId": "4c9bc2a7-ce15-4ec2-a776-4f94684ca149"
                   },
                   {
                     "category": "Movement",
                     "effectKey": "movement.speed.slow",
-                    "activationId": "55d427c8-2d43-4b65-a8f4-e1dcc7f5b765",
+                    "activationId": "5f10aaff-58e8-4016-bcb0-d80fd3fe0168",
                     "movement": {
                       "moveDirection": "East",
                       "movementDurationMs": 5000,
@@ -16041,22 +16041,22 @@
                   {
                     "category": "Scale",
                     "effectKey": "scale.grow.slow.deep",
-                    "activationId": "ecae0993-00a5-41e3-9674-4ddc332c9fe0"
+                    "activationId": "4c9bc2a7-ce15-4ec2-a776-4f94684ca149"
                   },
                   {
                     "category": "Shake",
                     "effectKey": "shake.large.slow",
-                    "activationId": "89c0f31b-64be-42ba-9847-ab0b0d23a137"
+                    "activationId": "ea858ab8-fd16-43d8-b4b9-771f6b025d1b"
                   },
                   {
                     "category": "Highlight",
                     "effectKey": "appearance.selection.outline.cyan",
-                    "activationId": "c8e570a6-ef52-489d-9749-fa79adc761cf"
+                    "activationId": "6c19abb7-8f5f-4a79-8a67-b2c55ff733c4"
                   },
                   {
                     "category": "ColorOverlay",
                     "effectKey": "appearance.overlay.lightning",
-                    "activationId": "22e52d2c-0f55-4173-8250-6990fb150d5d"
+                    "activationId": "c2c63fe1-4f1f-49bc-b214-e620fd14f23f"
                   }
                 ],
                 "activeSoundCues": [],
@@ -16127,27 +16127,27 @@
                   {
                     "category": "Scale",
                     "effectKey": "scale.grow.slow.deep",
-                    "activationId": "ecae0993-00a5-41e3-9674-4ddc332c9fe0"
+                    "activationId": "4c9bc2a7-ce15-4ec2-a776-4f94684ca149"
                   },
                   {
                     "category": "Shake",
                     "effectKey": "shake.large.slow",
-                    "activationId": "89c0f31b-64be-42ba-9847-ab0b0d23a137"
+                    "activationId": "ea858ab8-fd16-43d8-b4b9-771f6b025d1b"
                   },
                   {
                     "category": "Highlight",
                     "effectKey": "appearance.selection.outline.cyan",
-                    "activationId": "c8e570a6-ef52-489d-9749-fa79adc761cf"
+                    "activationId": "6c19abb7-8f5f-4a79-8a67-b2c55ff733c4"
                   },
                   {
                     "category": "ColorOverlay",
                     "effectKey": "appearance.overlay.lightning",
-                    "activationId": "22e52d2c-0f55-4173-8250-6990fb150d5d"
+                    "activationId": "c2c63fe1-4f1f-49bc-b214-e620fd14f23f"
                   },
                   {
                     "category": "Movement",
                     "effectKey": "movement.speed.slow",
-                    "activationId": "55d427c8-2d43-4b65-a8f4-e1dcc7f5b765",
+                    "activationId": "5f10aaff-58e8-4016-bcb0-d80fd3fe0168",
                     "movement": {
                       "moveDirection": "East",
                       "movementDurationMs": 5000,
@@ -16197,22 +16197,22 @@
               {
                 "category": "Scale",
                 "effectKey": "scale.grow.slow.deep",
-                "activationId": "ecae0993-00a5-41e3-9674-4ddc332c9fe0"
+                "activationId": "4c9bc2a7-ce15-4ec2-a776-4f94684ca149"
               },
               {
                 "category": "Shake",
                 "effectKey": "shake.large.slow",
-                "activationId": "89c0f31b-64be-42ba-9847-ab0b0d23a137"
+                "activationId": "ea858ab8-fd16-43d8-b4b9-771f6b025d1b"
               },
               {
                 "category": "Highlight",
                 "effectKey": "appearance.selection.outline.cyan",
-                "activationId": "c8e570a6-ef52-489d-9749-fa79adc761cf"
+                "activationId": "6c19abb7-8f5f-4a79-8a67-b2c55ff733c4"
               },
               {
                 "category": "ColorOverlay",
                 "effectKey": "appearance.overlay.lightning",
-                "activationId": "22e52d2c-0f55-4173-8250-6990fb150d5d"
+                "activationId": "c2c63fe1-4f1f-49bc-b214-e620fd14f23f"
               }
             ],
             "activeSoundCues": []
@@ -16227,17 +16227,17 @@
               {
                 "category": "Highlight",
                 "effectKey": "appearance.selection.outline.danger",
-                "activationId": "463090c5-36c5-469f-8b70-886a446c6756"
+                "activationId": "20052848-5202-4ef8-945f-724b3f4d4c6b"
               },
               {
                 "category": "Highlight",
                 "effectKey": "appearance.selection.outline.cyan",
-                "activationId": "c8e570a6-ef52-489d-9749-fa79adc761cf"
+                "activationId": "6c19abb7-8f5f-4a79-8a67-b2c55ff733c4"
               },
               {
                 "category": "ColorOverlay",
                 "effectKey": "appearance.overlay.lightning",
-                "activationId": "22e52d2c-0f55-4173-8250-6990fb150d5d"
+                "activationId": "c2c63fe1-4f1f-49bc-b214-e620fd14f23f"
               }
             ],
             "activeSoundCues": []
@@ -16252,7 +16252,7 @@
               {
                 "category": "Scale",
                 "effectKey": "scale.grow.slow.deep",
-                "activationId": "ecae0993-00a5-41e3-9674-4ddc332c9fe0"
+                "activationId": "4c9bc2a7-ce15-4ec2-a776-4f94684ca149"
               }
             ],
             "activeSoundCues": []
@@ -16267,22 +16267,22 @@
               {
                 "category": "Scale",
                 "effectKey": "scale.grow.slow.deep",
-                "activationId": "ecae0993-00a5-41e3-9674-4ddc332c9fe0"
+                "activationId": "4c9bc2a7-ce15-4ec2-a776-4f94684ca149"
               },
               {
                 "category": "Shake",
                 "effectKey": "shake.large.slow",
-                "activationId": "89c0f31b-64be-42ba-9847-ab0b0d23a137"
+                "activationId": "ea858ab8-fd16-43d8-b4b9-771f6b025d1b"
               },
               {
                 "category": "Highlight",
                 "effectKey": "appearance.selection.outline.cyan",
-                "activationId": "c8e570a6-ef52-489d-9749-fa79adc761cf"
+                "activationId": "6c19abb7-8f5f-4a79-8a67-b2c55ff733c4"
               },
               {
                 "category": "ColorOverlay",
                 "effectKey": "appearance.overlay.lightning",
-                "activationId": "22e52d2c-0f55-4173-8250-6990fb150d5d"
+                "activationId": "c2c63fe1-4f1f-49bc-b214-e620fd14f23f"
               }
             ],
             "activeSoundCues": []
@@ -16294,12 +16294,12 @@
     {
       "sequence": 48,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:07:36.7346136+00:00",
+      "occurredUtc": "2026-10-31T23:22:47.3272887+00:00",
       "command": {
         "sequence": 24,
-        "acceptedUtc": "2026-10-30T11:07:36.7346136+00:00",
-        "deltaMsFromPrevious": 5857,
-        "commandCorrelationId": "160199061",
+        "acceptedUtc": "2026-10-31T23:22:47.3272887+00:00",
+        "deltaMsFromPrevious": 5866,
+        "commandCorrelationId": "1335490133",
         "rawCommandText": "inherit_highlight_off",
         "clarificationAnswers": [],
         "success": true,
@@ -16316,11 +16316,11 @@
     {
       "sequence": 49,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:07:36.7745373+00:00",
+      "occurredUtc": "2026-10-31T23:22:47.3808864+00:00",
       "deltaPoll": {
         "pollSequence": 25,
         "afterCommandSequence": 24,
-        "observedUtc": "2026-10-30T11:07:36.7745373+00:00",
+        "observedUtc": "2026-10-31T23:22:47.3808864+00:00",
         "requestWatermark": "29",
         "responseWatermark": "30",
         "listenerRoomId": "a0361dc6-c6f0-4e14-b9bd-7bd812f7bbb4",
@@ -16379,17 +16379,17 @@
                   {
                     "category": "Scale",
                     "effectKey": "scale.grow.slow.deep",
-                    "activationId": "ecae0993-00a5-41e3-9674-4ddc332c9fe0"
+                    "activationId": "4c9bc2a7-ce15-4ec2-a776-4f94684ca149"
                   },
                   {
                     "category": "Shake",
                     "effectKey": "shake.large.slow",
-                    "activationId": "89c0f31b-64be-42ba-9847-ab0b0d23a137"
+                    "activationId": "ea858ab8-fd16-43d8-b4b9-771f6b025d1b"
                   },
                   {
                     "category": "ColorOverlay",
                     "effectKey": "appearance.overlay.lightning",
-                    "activationId": "22e52d2c-0f55-4173-8250-6990fb150d5d"
+                    "activationId": "c2c63fe1-4f1f-49bc-b214-e620fd14f23f"
                   }
                 ],
                 "activeSoundCues": []
@@ -16425,22 +16425,22 @@
                   {
                     "category": "Scale",
                     "effectKey": "scale.grow.slow.deep",
-                    "activationId": "ecae0993-00a5-41e3-9674-4ddc332c9fe0"
+                    "activationId": "4c9bc2a7-ce15-4ec2-a776-4f94684ca149"
                   },
                   {
                     "category": "Shake",
                     "effectKey": "shake.large.slow",
-                    "activationId": "89c0f31b-64be-42ba-9847-ab0b0d23a137"
+                    "activationId": "ea858ab8-fd16-43d8-b4b9-771f6b025d1b"
                   },
                   {
                     "category": "Highlight",
                     "effectKey": "appearance.selection.outline.cyan",
-                    "activationId": "c8e570a6-ef52-489d-9749-fa79adc761cf"
+                    "activationId": "6c19abb7-8f5f-4a79-8a67-b2c55ff733c4"
                   },
                   {
                     "category": "ColorOverlay",
                     "effectKey": "appearance.overlay.lightning",
-                    "activationId": "22e52d2c-0f55-4173-8250-6990fb150d5d"
+                    "activationId": "c2c63fe1-4f1f-49bc-b214-e620fd14f23f"
                   }
                 ],
                 "activeSoundCues": []
@@ -16483,12 +16483,12 @@
                   {
                     "category": "Highlight",
                     "effectKey": "appearance.selection.outline.danger",
-                    "activationId": "463090c5-36c5-469f-8b70-886a446c6756"
+                    "activationId": "20052848-5202-4ef8-945f-724b3f4d4c6b"
                   },
                   {
                     "category": "ColorOverlay",
                     "effectKey": "appearance.overlay.lightning",
-                    "activationId": "22e52d2c-0f55-4173-8250-6990fb150d5d"
+                    "activationId": "c2c63fe1-4f1f-49bc-b214-e620fd14f23f"
                   }
                 ],
                 "activeSoundCues": []
@@ -16526,17 +16526,17 @@
                   {
                     "category": "Highlight",
                     "effectKey": "appearance.selection.outline.danger",
-                    "activationId": "463090c5-36c5-469f-8b70-886a446c6756"
+                    "activationId": "20052848-5202-4ef8-945f-724b3f4d4c6b"
                   },
                   {
                     "category": "Highlight",
                     "effectKey": "appearance.selection.outline.cyan",
-                    "activationId": "c8e570a6-ef52-489d-9749-fa79adc761cf"
+                    "activationId": "6c19abb7-8f5f-4a79-8a67-b2c55ff733c4"
                   },
                   {
                     "category": "ColorOverlay",
                     "effectKey": "appearance.overlay.lightning",
-                    "activationId": "22e52d2c-0f55-4173-8250-6990fb150d5d"
+                    "activationId": "c2c63fe1-4f1f-49bc-b214-e620fd14f23f"
                   }
                 ],
                 "activeSoundCues": []
@@ -16596,17 +16596,17 @@
                   {
                     "category": "Scale",
                     "effectKey": "scale.grow.slow.deep",
-                    "activationId": "ecae0993-00a5-41e3-9674-4ddc332c9fe0"
+                    "activationId": "4c9bc2a7-ce15-4ec2-a776-4f94684ca149"
                   },
                   {
                     "category": "Shake",
                     "effectKey": "shake.large.slow",
-                    "activationId": "89c0f31b-64be-42ba-9847-ab0b0d23a137"
+                    "activationId": "ea858ab8-fd16-43d8-b4b9-771f6b025d1b"
                   },
                   {
                     "category": "ColorOverlay",
                     "effectKey": "appearance.overlay.lightning",
-                    "activationId": "22e52d2c-0f55-4173-8250-6990fb150d5d"
+                    "activationId": "c2c63fe1-4f1f-49bc-b214-e620fd14f23f"
                   }
                 ],
                 "activeSoundCues": [],
@@ -16677,22 +16677,22 @@
                   {
                     "category": "Scale",
                     "effectKey": "scale.grow.slow.deep",
-                    "activationId": "ecae0993-00a5-41e3-9674-4ddc332c9fe0"
+                    "activationId": "4c9bc2a7-ce15-4ec2-a776-4f94684ca149"
                   },
                   {
                     "category": "Shake",
                     "effectKey": "shake.large.slow",
-                    "activationId": "89c0f31b-64be-42ba-9847-ab0b0d23a137"
+                    "activationId": "ea858ab8-fd16-43d8-b4b9-771f6b025d1b"
                   },
                   {
                     "category": "Highlight",
                     "effectKey": "appearance.selection.outline.cyan",
-                    "activationId": "c8e570a6-ef52-489d-9749-fa79adc761cf"
+                    "activationId": "6c19abb7-8f5f-4a79-8a67-b2c55ff733c4"
                   },
                   {
                     "category": "ColorOverlay",
                     "effectKey": "appearance.overlay.lightning",
-                    "activationId": "22e52d2c-0f55-4173-8250-6990fb150d5d"
+                    "activationId": "c2c63fe1-4f1f-49bc-b214-e620fd14f23f"
                   }
                 ],
                 "activeSoundCues": [],
@@ -16741,17 +16741,17 @@
               {
                 "category": "Scale",
                 "effectKey": "scale.grow.slow.deep",
-                "activationId": "ecae0993-00a5-41e3-9674-4ddc332c9fe0"
+                "activationId": "4c9bc2a7-ce15-4ec2-a776-4f94684ca149"
               },
               {
                 "category": "Shake",
                 "effectKey": "shake.large.slow",
-                "activationId": "89c0f31b-64be-42ba-9847-ab0b0d23a137"
+                "activationId": "ea858ab8-fd16-43d8-b4b9-771f6b025d1b"
               },
               {
                 "category": "ColorOverlay",
                 "effectKey": "appearance.overlay.lightning",
-                "activationId": "22e52d2c-0f55-4173-8250-6990fb150d5d"
+                "activationId": "c2c63fe1-4f1f-49bc-b214-e620fd14f23f"
               }
             ],
             "activeSoundCues": []
@@ -16766,12 +16766,12 @@
               {
                 "category": "Highlight",
                 "effectKey": "appearance.selection.outline.danger",
-                "activationId": "463090c5-36c5-469f-8b70-886a446c6756"
+                "activationId": "20052848-5202-4ef8-945f-724b3f4d4c6b"
               },
               {
                 "category": "ColorOverlay",
                 "effectKey": "appearance.overlay.lightning",
-                "activationId": "22e52d2c-0f55-4173-8250-6990fb150d5d"
+                "activationId": "c2c63fe1-4f1f-49bc-b214-e620fd14f23f"
               }
             ],
             "activeSoundCues": []
@@ -16786,17 +16786,17 @@
               {
                 "category": "Scale",
                 "effectKey": "scale.grow.slow.deep",
-                "activationId": "ecae0993-00a5-41e3-9674-4ddc332c9fe0"
+                "activationId": "4c9bc2a7-ce15-4ec2-a776-4f94684ca149"
               },
               {
                 "category": "Shake",
                 "effectKey": "shake.large.slow",
-                "activationId": "89c0f31b-64be-42ba-9847-ab0b0d23a137"
+                "activationId": "ea858ab8-fd16-43d8-b4b9-771f6b025d1b"
               },
               {
                 "category": "ColorOverlay",
                 "effectKey": "appearance.overlay.lightning",
-                "activationId": "22e52d2c-0f55-4173-8250-6990fb150d5d"
+                "activationId": "c2c63fe1-4f1f-49bc-b214-e620fd14f23f"
               }
             ],
             "activeSoundCues": []
@@ -16811,12 +16811,12 @@
     {
       "sequence": 50,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:07:36.9511857+00:00",
+      "occurredUtc": "2026-10-31T23:22:47.5417812+00:00",
       "command": {
         "sequence": 25,
-        "acceptedUtc": "2026-10-30T11:07:36.9511857+00:00",
-        "deltaMsFromPrevious": 216,
-        "commandCorrelationId": "160199062",
+        "acceptedUtc": "2026-10-31T23:22:47.5417812+00:00",
+        "deltaMsFromPrevious": 214,
+        "commandCorrelationId": "1335490134",
         "rawCommandText": "inherit_clear",
         "clarificationAnswers": [],
         "success": true,
@@ -16833,11 +16833,11 @@
     {
       "sequence": 51,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:07:37.5312+00:00",
+      "occurredUtc": "2026-10-31T23:22:48.1366597+00:00",
       "deltaPoll": {
         "pollSequence": 26,
         "afterCommandSequence": 25,
-        "observedUtc": "2026-10-30T11:07:37.5312+00:00",
+        "observedUtc": "2026-10-31T23:22:48.1366597+00:00",
         "requestWatermark": "30",
         "responseWatermark": "31",
         "listenerRoomId": "a0361dc6-c6f0-4e14-b9bd-7bd812f7bbb4",
@@ -16926,17 +16926,17 @@
                   {
                     "category": "Scale",
                     "effectKey": "scale.grow.slow.deep",
-                    "activationId": "ecae0993-00a5-41e3-9674-4ddc332c9fe0"
+                    "activationId": "4c9bc2a7-ce15-4ec2-a776-4f94684ca149"
                   },
                   {
                     "category": "Shake",
                     "effectKey": "shake.large.slow",
-                    "activationId": "89c0f31b-64be-42ba-9847-ab0b0d23a137"
+                    "activationId": "ea858ab8-fd16-43d8-b4b9-771f6b025d1b"
                   },
                   {
                     "category": "ColorOverlay",
                     "effectKey": "appearance.overlay.lightning",
-                    "activationId": "22e52d2c-0f55-4173-8250-6990fb150d5d"
+                    "activationId": "c2c63fe1-4f1f-49bc-b214-e620fd14f23f"
                   }
                 ],
                 "activeSoundCues": []
@@ -16979,7 +16979,7 @@
                   {
                     "category": "Highlight",
                     "effectKey": "appearance.selection.outline.danger",
-                    "activationId": "463090c5-36c5-469f-8b70-886a446c6756"
+                    "activationId": "20052848-5202-4ef8-945f-724b3f4d4c6b"
                   }
                 ],
                 "activeSoundCues": []
@@ -17017,12 +17017,12 @@
                   {
                     "category": "Highlight",
                     "effectKey": "appearance.selection.outline.danger",
-                    "activationId": "463090c5-36c5-469f-8b70-886a446c6756"
+                    "activationId": "20052848-5202-4ef8-945f-724b3f4d4c6b"
                   },
                   {
                     "category": "ColorOverlay",
                     "effectKey": "appearance.overlay.lightning",
-                    "activationId": "22e52d2c-0f55-4173-8250-6990fb150d5d"
+                    "activationId": "c2c63fe1-4f1f-49bc-b214-e620fd14f23f"
                   }
                 ],
                 "activeSoundCues": []
@@ -17151,7 +17151,7 @@
                   {
                     "category": "Scale",
                     "effectKey": "scale.grow.slow.deep",
-                    "activationId": "ecae0993-00a5-41e3-9674-4ddc332c9fe0"
+                    "activationId": "4c9bc2a7-ce15-4ec2-a776-4f94684ca149"
                   }
                 ],
                 "activeSoundCues": [],
@@ -17296,17 +17296,17 @@
                   {
                     "category": "Scale",
                     "effectKey": "scale.grow.slow.deep",
-                    "activationId": "ecae0993-00a5-41e3-9674-4ddc332c9fe0"
+                    "activationId": "4c9bc2a7-ce15-4ec2-a776-4f94684ca149"
                   },
                   {
                     "category": "Shake",
                     "effectKey": "shake.large.slow",
-                    "activationId": "89c0f31b-64be-42ba-9847-ab0b0d23a137"
+                    "activationId": "ea858ab8-fd16-43d8-b4b9-771f6b025d1b"
                   },
                   {
                     "category": "ColorOverlay",
                     "effectKey": "appearance.overlay.lightning",
-                    "activationId": "22e52d2c-0f55-4173-8250-6990fb150d5d"
+                    "activationId": "c2c63fe1-4f1f-49bc-b214-e620fd14f23f"
                   }
                 ],
                 "activeSoundCues": [],
@@ -17364,7 +17364,7 @@
               {
                 "category": "Highlight",
                 "effectKey": "appearance.selection.outline.danger",
-                "activationId": "463090c5-36c5-469f-8b70-886a446c6756"
+                "activationId": "20052848-5202-4ef8-945f-724b3f4d4c6b"
               }
             ],
             "activeSoundCues": []
@@ -17397,12 +17397,12 @@
     {
       "sequence": 52,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:07:37.6722384+00:00",
+      "occurredUtc": "2026-10-31T23:22:48.2566773+00:00",
       "command": {
         "sequence": 26,
-        "acceptedUtc": "2026-10-30T11:07:37.6722384+00:00",
-        "deltaMsFromPrevious": 721,
-        "commandCorrelationId": "160199063",
+        "acceptedUtc": "2026-10-31T23:22:48.2566773+00:00",
+        "deltaMsFromPrevious": 714,
+        "commandCorrelationId": "1335490135",
         "rawCommandText": "inherit_local_off",
         "clarificationAnswers": [],
         "success": true,
@@ -17419,11 +17419,11 @@
     {
       "sequence": 53,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:07:38.2886465+00:00",
+      "occurredUtc": "2026-10-31T23:22:48.8924949+00:00",
       "deltaPoll": {
         "pollSequence": 27,
         "afterCommandSequence": 26,
-        "observedUtc": "2026-10-30T11:07:38.2886465+00:00",
+        "observedUtc": "2026-10-31T23:22:48.8924949+00:00",
         "requestWatermark": "31",
         "responseWatermark": "32",
         "listenerRoomId": "a0361dc6-c6f0-4e14-b9bd-7bd812f7bbb4",
@@ -17516,7 +17516,7 @@
                   {
                     "category": "Highlight",
                     "effectKey": "appearance.selection.outline.danger",
-                    "activationId": "463090c5-36c5-469f-8b70-886a446c6756"
+                    "activationId": "20052848-5202-4ef8-945f-724b3f4d4c6b"
                   }
                 ],
                 "activeSoundCues": []
@@ -17558,12 +17558,12 @@
     {
       "sequence": 54,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:07:38.4924162+00:00",
+      "occurredUtc": "2026-10-31T23:22:49.0706278+00:00",
       "command": {
         "sequence": 27,
-        "acceptedUtc": "2026-10-30T11:07:38.4924162+00:00",
-        "deltaMsFromPrevious": 820,
-        "commandCorrelationId": "160199064",
+        "acceptedUtc": "2026-10-31T23:22:49.0706278+00:00",
+        "deltaMsFromPrevious": 813,
+        "commandCorrelationId": "1335490136",
         "rawCommandText": "go east",
         "clarificationAnswers": [],
         "success": true,
@@ -17578,11 +17578,11 @@
     {
       "sequence": 55,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:07:39.0446128+00:00",
+      "occurredUtc": "2026-10-31T23:22:49.6479687+00:00",
       "deltaPoll": {
         "pollSequence": 28,
         "afterCommandSequence": 27,
-        "observedUtc": "2026-10-30T11:07:39.0446128+00:00",
+        "observedUtc": "2026-10-31T23:22:49.6479687+00:00",
         "requestWatermark": "32",
         "responseWatermark": "34",
         "listenerRoomId": "2f99bac9-b24a-43e5-a065-f855b3e858da",
@@ -18096,7 +18096,7 @@
                     },
                     "WindSpeedPxPerSecond": {
                       "valueType": "Numeric",
-                      "numericValue": 60
+                      "numericValue": 30
                     },
                     "WindDirectionDegrees": {
                       "valueType": "Numeric",
@@ -18236,7 +18236,7 @@
                     },
                     "WindSpeedPxPerSecond": {
                       "valueType": "Numeric",
-                      "numericValue": 60
+                      "numericValue": 30
                     },
                     "WindDirectionDegrees": {
                       "valueType": "Numeric",
@@ -18538,7 +18538,7 @@
                   "scale": 0.24,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11006,
+                "renderZOrder": 11004,
                 "imageTransparency": 0,
                 "pointLight": {
                   "x": 640,
@@ -19468,12 +19468,12 @@
     {
       "sequence": 56,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:07:40.3370704+00:00",
+      "occurredUtc": "2026-10-31T23:22:50.9114967+00:00",
       "command": {
         "sequence": 28,
-        "acceptedUtc": "2026-10-30T11:07:40.3370704+00:00",
-        "deltaMsFromPrevious": 1844,
-        "commandCorrelationId": "160199065",
+        "acceptedUtc": "2026-10-31T23:22:50.9114967+00:00",
+        "deltaMsFromPrevious": 1840,
+        "commandCorrelationId": "1335490137",
         "rawCommandText": "tune_rate_zero",
         "clarificationAnswers": [],
         "success": true,
@@ -19488,11 +19488,11 @@
     {
       "sequence": 57,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:07:40.803808+00:00",
+      "occurredUtc": "2026-10-31T23:22:51.4055364+00:00",
       "deltaPoll": {
         "pollSequence": 29,
         "afterCommandSequence": 28,
-        "observedUtc": "2026-10-30T11:07:40.803808+00:00",
+        "observedUtc": "2026-10-31T23:22:51.4055364+00:00",
         "requestWatermark": "34",
         "responseWatermark": "35",
         "listenerRoomId": "2f99bac9-b24a-43e5-a065-f855b3e858da",
@@ -19671,12 +19671,12 @@
     {
       "sequence": 58,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:07:40.9555382+00:00",
+      "occurredUtc": "2026-10-31T23:22:51.5290551+00:00",
       "command": {
         "sequence": 29,
-        "acceptedUtc": "2026-10-30T11:07:40.9555382+00:00",
-        "deltaMsFromPrevious": 618,
-        "commandCorrelationId": "160199066",
+        "acceptedUtc": "2026-10-31T23:22:51.5290551+00:00",
+        "deltaMsFromPrevious": 617,
+        "commandCorrelationId": "1335490138",
         "rawCommandText": "tune_primary_blue",
         "clarificationAnswers": [],
         "success": true,
@@ -19691,11 +19691,11 @@
     {
       "sequence": 59,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:07:41.5593113+00:00",
+      "occurredUtc": "2026-10-31T23:22:52.1612056+00:00",
       "deltaPoll": {
         "pollSequence": 30,
         "afterCommandSequence": 29,
-        "observedUtc": "2026-10-30T11:07:41.5593113+00:00",
+        "observedUtc": "2026-10-31T23:22:52.1612056+00:00",
         "requestWatermark": "35",
         "responseWatermark": "36",
         "listenerRoomId": "2f99bac9-b24a-43e5-a065-f855b3e858da",
@@ -19874,12 +19874,12 @@
     {
       "sequence": 60,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:07:41.6729558+00:00",
+      "occurredUtc": "2026-10-31T23:22:52.3433688+00:00",
       "command": {
         "sequence": 30,
-        "acceptedUtc": "2026-10-30T11:07:41.6729558+00:00",
-        "deltaMsFromPrevious": 717,
-        "commandCorrelationId": "160199067",
+        "acceptedUtc": "2026-10-31T23:22:52.3433688+00:00",
+        "deltaMsFromPrevious": 814,
+        "commandCorrelationId": "1335490139",
         "rawCommandText": "shared_peer_large",
         "clarificationAnswers": [],
         "success": true,
@@ -19894,11 +19894,11 @@
     {
       "sequence": 61,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:07:42.3149098+00:00",
+      "occurredUtc": "2026-10-31T23:22:52.916133+00:00",
       "deltaPoll": {
         "pollSequence": 31,
         "afterCommandSequence": 30,
-        "observedUtc": "2026-10-30T11:07:42.3149098+00:00",
+        "observedUtc": "2026-10-31T23:22:52.916133+00:00",
         "requestWatermark": "36",
         "responseWatermark": "37",
         "listenerRoomId": "2f99bac9-b24a-43e5-a065-f855b3e858da",
@@ -20045,12 +20045,12 @@
     {
       "sequence": 62,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:07:42.4905527+00:00",
+      "occurredUtc": "2026-10-31T23:22:53.0566968+00:00",
       "command": {
         "sequence": 31,
-        "acceptedUtc": "2026-10-30T11:07:42.4905527+00:00",
-        "deltaMsFromPrevious": 817,
-        "commandCorrelationId": "160199068",
+        "acceptedUtc": "2026-10-31T23:22:53.0566968+00:00",
+        "deltaMsFromPrevious": 713,
+        "commandCorrelationId": "1335490140",
         "rawCommandText": "computed_boost_on",
         "clarificationAnswers": [],
         "success": true,
@@ -20065,11 +20065,11 @@
     {
       "sequence": 63,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:07:43.0712657+00:00",
+      "occurredUtc": "2026-10-31T23:22:53.6718542+00:00",
       "deltaPoll": {
         "pollSequence": 32,
         "afterCommandSequence": 31,
-        "observedUtc": "2026-10-30T11:07:43.0712657+00:00",
+        "observedUtc": "2026-10-31T23:22:53.6718542+00:00",
         "requestWatermark": "37",
         "responseWatermark": "38",
         "listenerRoomId": "2f99bac9-b24a-43e5-a065-f855b3e858da",
@@ -20232,12 +20232,12 @@
     {
       "sequence": 64,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:07:43.209143+00:00",
+      "occurredUtc": "2026-10-31T23:22:53.8751401+00:00",
       "command": {
         "sequence": 32,
-        "acceptedUtc": "2026-10-30T11:07:43.209143+00:00",
-        "deltaMsFromPrevious": 718,
-        "commandCorrelationId": "160199069",
+        "acceptedUtc": "2026-10-31T23:22:53.8751401+00:00",
+        "deltaMsFromPrevious": 818,
+        "commandCorrelationId": "1335490141",
         "rawCommandText": "phase_spring_day",
         "clarificationAnswers": [],
         "success": true,
@@ -20252,11 +20252,11 @@
     {
       "sequence": 65,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:07:43.8266476+00:00",
+      "occurredUtc": "2026-10-31T23:22:54.4280279+00:00",
       "deltaPoll": {
         "pollSequence": 33,
         "afterCommandSequence": 32,
-        "observedUtc": "2026-10-30T11:07:43.8266476+00:00",
+        "observedUtc": "2026-10-31T23:22:54.4280279+00:00",
         "requestWatermark": "38",
         "responseWatermark": "39",
         "listenerRoomId": "2f99bac9-b24a-43e5-a065-f855b3e858da",
@@ -21357,12 +21357,12 @@
     {
       "sequence": 66,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:07:43.959546+00:00",
+      "occurredUtc": "2026-10-31T23:22:54.6213405+00:00",
       "command": {
         "sequence": 33,
-        "acceptedUtc": "2026-10-30T11:07:43.959546+00:00",
-        "deltaMsFromPrevious": 750,
-        "commandCorrelationId": "160199070",
+        "acceptedUtc": "2026-10-31T23:22:54.6213405+00:00",
+        "deltaMsFromPrevious": 746,
+        "commandCorrelationId": "1335490142",
         "rawCommandText": "phase_spring_night",
         "clarificationAnswers": [],
         "success": true,
@@ -21377,11 +21377,11 @@
     {
       "sequence": 67,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:07:44.5839437+00:00",
+      "occurredUtc": "2026-10-31T23:22:55.1839691+00:00",
       "deltaPoll": {
         "pollSequence": 34,
         "afterCommandSequence": 33,
-        "observedUtc": "2026-10-30T11:07:44.5839437+00:00",
+        "observedUtc": "2026-10-31T23:22:55.1839691+00:00",
         "requestWatermark": "39",
         "responseWatermark": "40",
         "listenerRoomId": "2f99bac9-b24a-43e5-a065-f855b3e858da",
@@ -22482,12 +22482,12 @@
     {
       "sequence": 68,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:07:44.786809+00:00",
+      "occurredUtc": "2026-10-31T23:22:55.3533288+00:00",
       "command": {
         "sequence": 34,
-        "acceptedUtc": "2026-10-30T11:07:44.786809+00:00",
-        "deltaMsFromPrevious": 827,
-        "commandCorrelationId": "160199071",
+        "acceptedUtc": "2026-10-31T23:22:55.3533288+00:00",
+        "deltaMsFromPrevious": 731,
+        "commandCorrelationId": "1335490143",
         "rawCommandText": "go east",
         "clarificationAnswers": [],
         "success": true,
@@ -22502,11 +22502,11 @@
     {
       "sequence": 69,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:07:45.3397922+00:00",
+      "occurredUtc": "2026-10-31T23:22:55.9425837+00:00",
       "deltaPoll": {
         "pollSequence": 35,
         "afterCommandSequence": 34,
-        "observedUtc": "2026-10-30T11:07:45.3397922+00:00",
+        "observedUtc": "2026-10-31T23:22:55.9425837+00:00",
         "requestWatermark": "40",
         "responseWatermark": "42",
         "listenerRoomId": "538b254d-2271-4368-9064-56f327d01dfa",
@@ -24473,12 +24473,12 @@
     {
       "sequence": 70,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:07:46.6245575+00:00",
+      "occurredUtc": "2026-10-31T23:22:57.1912592+00:00",
       "command": {
         "sequence": 35,
-        "acceptedUtc": "2026-10-30T11:07:46.6245575+00:00",
+        "acceptedUtc": "2026-10-31T23:22:57.1912592+00:00",
         "deltaMsFromPrevious": 1837,
-        "commandCorrelationId": "160199072",
+        "commandCorrelationId": "1335490144",
         "rawCommandText": "fire_east",
         "clarificationAnswers": [],
         "success": true,
@@ -24519,11 +24519,11 @@
     {
       "sequence": 71,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:07:47.1040043+00:00",
+      "occurredUtc": "2026-10-31T23:22:57.7007973+00:00",
       "deltaPoll": {
         "pollSequence": 36,
         "afterCommandSequence": 35,
-        "observedUtc": "2026-10-30T11:07:47.1040043+00:00",
+        "observedUtc": "2026-10-31T23:22:57.7007973+00:00",
         "requestWatermark": "42",
         "responseWatermark": "43",
         "listenerRoomId": "538b254d-2271-4368-9064-56f327d01dfa",
@@ -24602,7 +24602,7 @@
                   {
                     "category": "Movement",
                     "effectKey": "movement.speed.slow",
-                    "activationId": "fabe0a15-a293-42a4-ab3e-fa19605a4d09",
+                    "activationId": "ef03a214-0435-497b-9093-7b4152da31c2",
                     "movement": {
                       "moveDirection": "East",
                       "movementDurationMs": 5000,
@@ -24765,7 +24765,7 @@
                   {
                     "category": "Movement",
                     "effectKey": "movement.speed.slow",
-                    "activationId": "fabe0a15-a293-42a4-ab3e-fa19605a4d09",
+                    "activationId": "ef03a214-0435-497b-9093-7b4152da31c2",
                     "movement": {
                       "moveDirection": "East",
                       "movementDurationMs": 5000,
@@ -24892,7 +24892,7 @@
               {
                 "category": "Movement",
                 "effectKey": "movement.speed.slow",
-                "activationId": "fabe0a15-a293-42a4-ab3e-fa19605a4d09"
+                "activationId": "ef03a214-0435-497b-9093-7b4152da31c2"
               }
             ],
             "activeSoundCues": []
@@ -24907,7 +24907,7 @@
               {
                 "category": "Movement",
                 "effectKey": "movement.speed.slow",
-                "activationId": "fabe0a15-a293-42a4-ab3e-fa19605a4d09"
+                "activationId": "ef03a214-0435-497b-9093-7b4152da31c2"
               }
             ],
             "activeSoundCues": []
@@ -24922,12 +24922,12 @@
     {
       "sequence": 72,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:07:52.3524229+00:00",
+      "occurredUtc": "2026-10-31T23:23:02.9122013+00:00",
       "command": {
         "sequence": 36,
-        "acceptedUtc": "2026-10-30T11:07:52.3524229+00:00",
-        "deltaMsFromPrevious": 5727,
-        "commandCorrelationId": "160199073",
+        "acceptedUtc": "2026-10-31T23:23:02.9122013+00:00",
+        "deltaMsFromPrevious": 5720,
+        "commandCorrelationId": "1335490145",
         "rawCommandText": "go east",
         "clarificationAnswers": [],
         "success": true,
@@ -24942,11 +24942,11 @@
     {
       "sequence": 73,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:07:52.3833399+00:00",
+      "occurredUtc": "2026-10-31T23:23:02.9731478+00:00",
       "deltaPoll": {
         "pollSequence": 37,
         "afterCommandSequence": 36,
-        "observedUtc": "2026-10-30T11:07:52.3833399+00:00",
+        "observedUtc": "2026-10-31T23:23:02.9731478+00:00",
         "requestWatermark": "43",
         "responseWatermark": "46",
         "listenerRoomId": "666be998-ff61-4d00-9b55-e13a0d626932",
@@ -26038,12 +26038,12 @@
     {
       "sequence": 74,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:07:53.6870714+00:00",
+      "occurredUtc": "2026-10-31T23:23:04.2358504+00:00",
       "command": {
         "sequence": 37,
-        "acceptedUtc": "2026-10-30T11:07:53.6870714+00:00",
-        "deltaMsFromPrevious": 1334,
-        "commandCorrelationId": "160199074",
+        "acceptedUtc": "2026-10-31T23:23:04.2358504+00:00",
+        "deltaMsFromPrevious": 1323,
+        "commandCorrelationId": "1335490146",
         "rawCommandText": "weather_rain",
         "clarificationAnswers": [],
         "success": true,
@@ -26058,11 +26058,11 @@
     {
       "sequence": 75,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:07:54.1421833+00:00",
+      "occurredUtc": "2026-10-31T23:23:04.730649+00:00",
       "deltaPoll": {
         "pollSequence": 38,
         "afterCommandSequence": 37,
-        "observedUtc": "2026-10-30T11:07:54.1421833+00:00",
+        "observedUtc": "2026-10-31T23:23:04.730649+00:00",
         "requestWatermark": "46",
         "responseWatermark": "47",
         "listenerRoomId": "666be998-ff61-4d00-9b55-e13a0d626932",
@@ -26108,12 +26108,12 @@
     {
       "sequence": 76,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:07:54.3021281+00:00",
+      "occurredUtc": "2026-10-31T23:23:04.8487931+00:00",
       "command": {
         "sequence": 38,
-        "acceptedUtc": "2026-10-30T11:07:54.3021281+00:00",
-        "deltaMsFromPrevious": 615,
-        "commandCorrelationId": "160199075",
+        "acceptedUtc": "2026-10-31T23:23:04.8487931+00:00",
+        "deltaMsFromPrevious": 612,
+        "commandCorrelationId": "1335490147",
         "rawCommandText": "intensity_light",
         "clarificationAnswers": [],
         "success": true,
@@ -26128,11 +26128,11 @@
     {
       "sequence": 77,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:07:54.8977918+00:00",
+      "occurredUtc": "2026-10-31T23:23:05.4852051+00:00",
       "deltaPoll": {
         "pollSequence": 39,
         "afterCommandSequence": 38,
-        "observedUtc": "2026-10-30T11:07:54.8977918+00:00",
+        "observedUtc": "2026-10-31T23:23:05.4852051+00:00",
         "requestWatermark": "47",
         "responseWatermark": "48",
         "listenerRoomId": "666be998-ff61-4d00-9b55-e13a0d626932",
@@ -26179,7 +26179,7 @@
                     },
                     "WindSpeedPxPerSecond": {
                       "valueType": "Numeric",
-                      "numericValue": 40
+                      "numericValue": 20
                     },
                     "WindDirectionDegrees": {
                       "valueType": "Numeric",
@@ -26600,7 +26600,7 @@
                 },
                 "WindSpeedPxPerSecond": {
                   "valueType": "Numeric",
-                  "numericValue": 40
+                  "numericValue": 20
                 },
                 "WindDirectionDegrees": {
                   "valueType": "Numeric",
@@ -26992,12 +26992,12 @@
     {
       "sequence": 78,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:07:55.0173302+00:00",
+      "occurredUtc": "2026-10-31T23:23:05.6652185+00:00",
       "command": {
         "sequence": 39,
-        "acceptedUtc": "2026-10-30T11:07:55.0173302+00:00",
-        "deltaMsFromPrevious": 715,
-        "commandCorrelationId": "160199076",
+        "acceptedUtc": "2026-10-31T23:23:05.6652185+00:00",
+        "deltaMsFromPrevious": 816,
+        "commandCorrelationId": "1335490148",
         "rawCommandText": "intensity_heavy",
         "clarificationAnswers": [],
         "success": true,
@@ -27012,11 +27012,11 @@
     {
       "sequence": 79,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:07:55.65438+00:00",
+      "occurredUtc": "2026-10-31T23:23:06.2414057+00:00",
       "deltaPoll": {
         "pollSequence": 40,
         "afterCommandSequence": 39,
-        "observedUtc": "2026-10-30T11:07:55.65438+00:00",
+        "observedUtc": "2026-10-31T23:23:06.2414057+00:00",
         "requestWatermark": "48",
         "responseWatermark": "49",
         "listenerRoomId": "666be998-ff61-4d00-9b55-e13a0d626932",
@@ -27063,7 +27063,7 @@
                     },
                     "WindSpeedPxPerSecond": {
                       "valueType": "Numeric",
-                      "numericValue": 40
+                      "numericValue": 80
                     },
                     "WindDirectionDegrees": {
                       "valueType": "Numeric",
@@ -27484,7 +27484,7 @@
                 },
                 "WindSpeedPxPerSecond": {
                   "valueType": "Numeric",
-                  "numericValue": 40
+                  "numericValue": 80
                 },
                 "WindDirectionDegrees": {
                   "valueType": "Numeric",
@@ -27876,12 +27876,12 @@
     {
       "sequence": 80,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:07:55.8347858+00:00",
+      "occurredUtc": "2026-10-31T23:23:06.377363+00:00",
       "command": {
         "sequence": 40,
-        "acceptedUtc": "2026-10-30T11:07:55.8347858+00:00",
-        "deltaMsFromPrevious": 817,
-        "commandCorrelationId": "160199077",
+        "acceptedUtc": "2026-10-31T23:23:06.377363+00:00",
+        "deltaMsFromPrevious": 712,
+        "commandCorrelationId": "1335490149",
         "rawCommandText": "go north",
         "clarificationAnswers": [],
         "success": true,
@@ -27896,11 +27896,11 @@
     {
       "sequence": 81,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:07:56.4098336+00:00",
+      "occurredUtc": "2026-10-31T23:23:06.9963058+00:00",
       "deltaPoll": {
         "pollSequence": 41,
         "afterCommandSequence": 40,
-        "observedUtc": "2026-10-30T11:07:56.4098336+00:00",
+        "observedUtc": "2026-10-31T23:23:06.9963058+00:00",
         "requestWatermark": "49",
         "responseWatermark": "51",
         "listenerRoomId": "9dde01fb-6df1-49b7-90db-d2652107e951",
@@ -28200,7 +28200,7 @@
                     },
                     "WindSpeedPxPerSecond": {
                       "valueType": "Numeric",
-                      "numericValue": 40
+                      "numericValue": 80
                     },
                     "WindDirectionDegrees": {
                       "valueType": "Numeric",
@@ -28952,12 +28952,12 @@
     {
       "sequence": 82,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:07:57.6710668+00:00",
+      "occurredUtc": "2026-10-31T23:23:08.2122717+00:00",
       "command": {
         "sequence": 41,
-        "acceptedUtc": "2026-10-30T11:07:57.6710668+00:00",
-        "deltaMsFromPrevious": 1836,
-        "commandCorrelationId": "160199078",
+        "acceptedUtc": "2026-10-31T23:23:08.2122717+00:00",
+        "deltaMsFromPrevious": 1834,
+        "commandCorrelationId": "1335490150",
         "rawCommandText": "go north",
         "clarificationAnswers": [],
         "success": true,
@@ -28972,11 +28972,11 @@
     {
       "sequence": 83,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:07:58.1698964+00:00",
+      "occurredUtc": "2026-10-31T23:23:08.7539054+00:00",
       "deltaPoll": {
         "pollSequence": 42,
         "afterCommandSequence": 41,
-        "observedUtc": "2026-10-30T11:07:58.1698964+00:00",
+        "observedUtc": "2026-10-31T23:23:08.7539054+00:00",
         "requestWatermark": "51",
         "responseWatermark": "53",
         "listenerRoomId": "bb7faaeb-bf11-49c3-8945-0447091215d2",
@@ -29274,7 +29274,7 @@
                     },
                     "WindSpeedPxPerSecond": {
                       "valueType": "Numeric",
-                      "numericValue": 40
+                      "numericValue": 80
                     },
                     "WindDirectionDegrees": {
                       "valueType": "Numeric",
@@ -30281,12 +30281,12 @@
     {
       "sequence": 84,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:07:59.4049778+00:00",
+      "occurredUtc": "2026-10-31T23:23:10.0393714+00:00",
       "command": {
         "sequence": 42,
-        "acceptedUtc": "2026-10-30T11:07:59.4049778+00:00",
-        "deltaMsFromPrevious": 1733,
-        "commandCorrelationId": "160199079",
+        "acceptedUtc": "2026-10-31T23:23:10.0393714+00:00",
+        "deltaMsFromPrevious": 1827,
+        "commandCorrelationId": "1335490151",
         "rawCommandText": "burst_sparks_a_half",
         "clarificationAnswers": [],
         "success": true,
@@ -30303,11 +30303,11 @@
     {
       "sequence": 85,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:07:59.9295055+00:00",
+      "occurredUtc": "2026-10-31T23:23:10.5101853+00:00",
       "deltaPoll": {
         "pollSequence": 43,
         "afterCommandSequence": 42,
-        "observedUtc": "2026-10-30T11:07:59.9295055+00:00",
+        "observedUtc": "2026-10-31T23:23:10.5101853+00:00",
         "requestWatermark": "53",
         "responseWatermark": "54",
         "listenerRoomId": "bb7faaeb-bf11-49c3-8945-0447091215d2",
@@ -30338,7 +30338,7 @@
           "soundCues": [],
           "particleEffectBursts": [
             {
-              "burstId": "3eda0986-42df-4675-aec1-74c6874745b2",
+              "burstId": "9e560fbf-4b2f-41b0-aa9d-f90fb8cdb533",
               "sourceObjectId": "5156af3d-9903-497d-9451-0d1681045ed8",
               "effectKey": "particle.electrical-sparks",
               "x": 180,
@@ -30365,12 +30365,12 @@
     {
       "sequence": 86,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:08:00.1260359+00:00",
+      "occurredUtc": "2026-10-31T23:23:10.6570919+00:00",
       "command": {
         "sequence": 43,
-        "acceptedUtc": "2026-10-30T11:08:00.1260359+00:00",
-        "deltaMsFromPrevious": 721,
-        "commandCorrelationId": "160199080",
+        "acceptedUtc": "2026-10-31T23:23:10.6570919+00:00",
+        "deltaMsFromPrevious": 617,
+        "commandCorrelationId": "1335490152",
         "rawCommandText": "burst_sparks_a_double",
         "clarificationAnswers": [],
         "success": true,
@@ -30387,11 +30387,11 @@
     {
       "sequence": 87,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:08:00.6879668+00:00",
+      "occurredUtc": "2026-10-31T23:23:11.2660877+00:00",
       "deltaPoll": {
         "pollSequence": 44,
         "afterCommandSequence": 43,
-        "observedUtc": "2026-10-30T11:08:00.6879668+00:00",
+        "observedUtc": "2026-10-31T23:23:11.2660877+00:00",
         "requestWatermark": "54",
         "responseWatermark": "55",
         "listenerRoomId": "bb7faaeb-bf11-49c3-8945-0447091215d2",
@@ -30422,7 +30422,7 @@
           "soundCues": [],
           "particleEffectBursts": [
             {
-              "burstId": "aa410818-e267-4ce6-b727-a7bbe470ecc6",
+              "burstId": "4d57717c-6460-4d55-8a40-80ec916c1936",
               "sourceObjectId": "5156af3d-9903-497d-9451-0d1681045ed8",
               "effectKey": "particle.electrical-sparks",
               "x": 180,
@@ -30449,12 +30449,12 @@
     {
       "sequence": 88,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:08:00.8390242+00:00",
+      "occurredUtc": "2026-10-31T23:23:11.4700696+00:00",
       "command": {
         "sequence": 44,
-        "acceptedUtc": "2026-10-30T11:08:00.8390242+00:00",
-        "deltaMsFromPrevious": 712,
-        "commandCorrelationId": "160199081",
+        "acceptedUtc": "2026-10-31T23:23:11.4700696+00:00",
+        "deltaMsFromPrevious": 812,
+        "commandCorrelationId": "1335490153",
         "rawCommandText": "burst_sparks_a_zero",
         "clarificationAnswers": [],
         "success": true,
@@ -30471,11 +30471,11 @@
     {
       "sequence": 89,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:08:01.4439619+00:00",
+      "occurredUtc": "2026-10-31T23:23:12.0206724+00:00",
       "deltaPoll": {
         "pollSequence": 45,
         "afterCommandSequence": 44,
-        "observedUtc": "2026-10-30T11:08:01.4439619+00:00",
+        "observedUtc": "2026-10-31T23:23:12.0206724+00:00",
         "requestWatermark": "55",
         "responseWatermark": "56",
         "listenerRoomId": "bb7faaeb-bf11-49c3-8945-0447091215d2",
@@ -30523,12 +30523,12 @@
     {
       "sequence": 90,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:08:01.5541588+00:00",
+      "occurredUtc": "2026-10-31T23:23:12.1859578+00:00",
       "command": {
         "sequence": 45,
-        "acceptedUtc": "2026-10-30T11:08:01.5541588+00:00",
+        "acceptedUtc": "2026-10-31T23:23:12.1859578+00:00",
         "deltaMsFromPrevious": 715,
-        "commandCorrelationId": "160199082",
+        "commandCorrelationId": "1335490154",
         "rawCommandText": "burst_snapshot_pair",
         "clarificationAnswers": [],
         "success": true,
@@ -30551,11 +30551,11 @@
     {
       "sequence": 91,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:08:02.1996833+00:00",
+      "occurredUtc": "2026-10-31T23:23:12.7756237+00:00",
       "deltaPoll": {
         "pollSequence": 46,
         "afterCommandSequence": 45,
-        "observedUtc": "2026-10-30T11:08:02.1996833+00:00",
+        "observedUtc": "2026-10-31T23:23:12.7756237+00:00",
         "requestWatermark": "56",
         "responseWatermark": "57",
         "listenerRoomId": "bb7faaeb-bf11-49c3-8945-0447091215d2",
@@ -30586,7 +30586,7 @@
           "soundCues": [],
           "particleEffectBursts": [
             {
-              "burstId": "110b95c5-0f4d-4327-aeb9-966655df7c39",
+              "burstId": "f27b6a33-b783-4ea2-b86e-1c70131c8034",
               "sourceObjectId": "5156af3d-9903-497d-9451-0d1681045ed8",
               "effectKey": "particle.electrical-sparks",
               "x": 180,
@@ -30595,7 +30595,7 @@
               "targetControls": {}
             },
             {
-              "burstId": "d7ffb5f1-3527-4e5d-a341-0bc3c448a8d7",
+              "burstId": "4e1c7ee6-3c80-4c02-8355-2faa33ae3696",
               "sourceObjectId": "5156af3d-9903-497d-9451-0d1681045ed8",
               "effectKey": "particle.electrical-sparks",
               "x": 180,
@@ -30633,12 +30633,12 @@
     {
       "sequence": 92,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:08:02.3781018+00:00",
+      "occurredUtc": "2026-10-31T23:23:12.9105211+00:00",
       "command": {
         "sequence": 46,
-        "acceptedUtc": "2026-10-30T11:08:02.3781018+00:00",
-        "deltaMsFromPrevious": 823,
-        "commandCorrelationId": "160199083",
+        "acceptedUtc": "2026-10-31T23:23:12.9105211+00:00",
+        "deltaMsFromPrevious": 724,
+        "commandCorrelationId": "1335490155",
         "rawCommandText": "burst_pair",
         "clarificationAnswers": [],
         "success": true,
@@ -30658,11 +30658,11 @@
     {
       "sequence": 93,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:08:02.9543814+00:00",
+      "occurredUtc": "2026-10-31T23:23:13.5307607+00:00",
       "deltaPoll": {
         "pollSequence": 47,
         "afterCommandSequence": 46,
-        "observedUtc": "2026-10-30T11:08:02.9543814+00:00",
+        "observedUtc": "2026-10-31T23:23:13.5307607+00:00",
         "requestWatermark": "57",
         "responseWatermark": "58",
         "listenerRoomId": "bb7faaeb-bf11-49c3-8945-0447091215d2",
@@ -30693,7 +30693,7 @@
           "soundCues": [],
           "particleEffectBursts": [
             {
-              "burstId": "898447ba-f600-4a14-b004-a3b9107a5d49",
+              "burstId": "ca529eca-9eff-4342-8cbb-9d342689dae4",
               "sourceObjectId": "5156af3d-9903-497d-9451-0d1681045ed8",
               "effectKey": "particle.electrical-sparks",
               "x": 180,
@@ -30702,7 +30702,7 @@
               "targetControls": {}
             },
             {
-              "burstId": "805f6447-98a0-4e7a-80b2-5e077195f49d",
+              "burstId": "5aba23cc-95d3-41a1-9aff-9485ca30e159",
               "sourceObjectId": "34f62e77-afd2-45b1-b8f7-8bac875617ab",
               "effectKey": "particle.electrical-sparks",
               "x": 500,
@@ -30734,12 +30734,12 @@
     {
       "sequence": 94,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:08:03.0964161+00:00",
+      "occurredUtc": "2026-10-31T23:23:13.7248143+00:00",
       "command": {
         "sequence": 47,
-        "acceptedUtc": "2026-10-30T11:08:03.0964161+00:00",
-        "deltaMsFromPrevious": 718,
-        "commandCorrelationId": "160199084",
+        "acceptedUtc": "2026-10-31T23:23:13.7248143+00:00",
+        "deltaMsFromPrevious": 814,
+        "commandCorrelationId": "1335490156",
         "rawCommandText": "burst_source_east",
         "clarificationAnswers": [],
         "success": true,
@@ -30780,11 +30780,11 @@
     {
       "sequence": 95,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:08:03.7095243+00:00",
+      "occurredUtc": "2026-10-31T23:23:14.2848493+00:00",
       "deltaPoll": {
         "pollSequence": 48,
         "afterCommandSequence": 47,
-        "observedUtc": "2026-10-30T11:08:03.7095243+00:00",
+        "observedUtc": "2026-10-31T23:23:14.2848493+00:00",
         "requestWatermark": "58",
         "responseWatermark": "59",
         "listenerRoomId": "bb7faaeb-bf11-49c3-8945-0447091215d2",
@@ -30843,7 +30843,7 @@
                   {
                     "category": "Movement",
                     "effectKey": "movement.speed.slow",
-                    "activationId": "f18db771-4ea4-4326-b2e4-af1ab9251bb9",
+                    "activationId": "756c9e59-594c-406a-b875-3fb76db7ada5",
                     "movement": {
                       "moveDirection": "East",
                       "movementDurationMs": 5000,
@@ -30950,7 +30950,7 @@
               {
                 "category": "Movement",
                 "effectKey": "movement.speed.slow",
-                "activationId": "f18db771-4ea4-4326-b2e4-af1ab9251bb9"
+                "activationId": "756c9e59-594c-406a-b875-3fb76db7ada5"
               }
             ],
             "activeSoundCues": []
@@ -30965,11 +30965,11 @@
     {
       "sequence": 96,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:08:08.2335158+00:00",
+      "occurredUtc": "2026-10-31T23:23:18.8030319+00:00",
       "deltaPoll": {
         "pollSequence": 49,
         "afterCommandSequence": 47,
-        "observedUtc": "2026-10-30T11:08:08.2335158+00:00",
+        "observedUtc": "2026-10-31T23:23:18.8030319+00:00",
         "requestWatermark": "59",
         "responseWatermark": "60",
         "listenerRoomId": "bb7faaeb-bf11-49c3-8945-0447091215d2",
@@ -31065,7 +31065,7 @@
                   {
                     "category": "Movement",
                     "effectKey": "movement.speed.slow",
-                    "activationId": "f18db771-4ea4-4326-b2e4-af1ab9251bb9",
+                    "activationId": "756c9e59-594c-406a-b875-3fb76db7ada5",
                     "movement": {
                       "moveDirection": "East",
                       "movementDurationMs": 5000,
@@ -31112,12 +31112,12 @@
     {
       "sequence": 97,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:08:08.9190369+00:00",
+      "occurredUtc": "2026-10-31T23:23:19.5408355+00:00",
       "command": {
         "sequence": 48,
-        "acceptedUtc": "2026-10-30T11:08:08.9190369+00:00",
-        "deltaMsFromPrevious": 5822,
-        "commandCorrelationId": "160199085",
+        "acceptedUtc": "2026-10-31T23:23:19.5408355+00:00",
+        "deltaMsFromPrevious": 5816,
+        "commandCorrelationId": "1335490157",
         "rawCommandText": "burst_water",
         "clarificationAnswers": [],
         "success": true,
@@ -31134,11 +31134,11 @@
     {
       "sequence": 98,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:08:08.9903013+00:00",
+      "occurredUtc": "2026-10-31T23:23:19.5593078+00:00",
       "deltaPoll": {
         "pollSequence": 50,
         "afterCommandSequence": 48,
-        "observedUtc": "2026-10-30T11:08:08.9903013+00:00",
+        "observedUtc": "2026-10-31T23:23:19.5593078+00:00",
         "requestWatermark": "60",
         "responseWatermark": "61",
         "listenerRoomId": "bb7faaeb-bf11-49c3-8945-0447091215d2",
@@ -31169,7 +31169,7 @@
           "soundCues": [],
           "particleEffectBursts": [
             {
-              "burstId": "e8e9616f-870f-4fdd-a463-c751adf8ec3a",
+              "burstId": "afa1d4fb-664d-46a4-8ad5-4a392bd3bee0",
               "sourceObjectId": "daf894df-24d7-482b-84bb-a5aaba7cb53d",
               "effectKey": "particle.water-spatter",
               "x": 180,
@@ -31196,12 +31196,12 @@
     {
       "sequence": 99,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:08:09.1299674+00:00",
+      "occurredUtc": "2026-10-31T23:23:19.7583057+00:00",
       "command": {
         "sequence": 49,
-        "acceptedUtc": "2026-10-30T11:08:09.1299674+00:00",
-        "deltaMsFromPrevious": 210,
-        "commandCorrelationId": "160199086",
+        "acceptedUtc": "2026-10-31T23:23:19.7583057+00:00",
+        "deltaMsFromPrevious": 217,
+        "commandCorrelationId": "1335490158",
         "rawCommandText": "burst_sparks_a",
         "clarificationAnswers": [],
         "success": true,
@@ -31218,11 +31218,11 @@
     {
       "sequence": 100,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:08:09.7458456+00:00",
+      "occurredUtc": "2026-10-31T23:23:20.3138931+00:00",
       "deltaPoll": {
         "pollSequence": 51,
         "afterCommandSequence": 49,
-        "observedUtc": "2026-10-30T11:08:09.7458456+00:00",
+        "observedUtc": "2026-10-31T23:23:20.3138931+00:00",
         "requestWatermark": "61",
         "responseWatermark": "62",
         "listenerRoomId": "bb7faaeb-bf11-49c3-8945-0447091215d2",
@@ -31253,7 +31253,7 @@
           "soundCues": [],
           "particleEffectBursts": [
             {
-              "burstId": "7e13d678-0d87-4de5-95b2-871f9861e5d6",
+              "burstId": "16ecef53-7225-4065-96c7-d4bf5726bf96",
               "sourceObjectId": "5156af3d-9903-497d-9451-0d1681045ed8",
               "effectKey": "particle.electrical-sparks",
               "x": 260,
@@ -31280,12 +31280,12 @@
     {
       "sequence": 101,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:08:09.9436106+00:00",
+      "occurredUtc": "2026-10-31T23:23:20.4729873+00:00",
       "command": {
         "sequence": 50,
-        "acceptedUtc": "2026-10-30T11:08:09.9436106+00:00",
-        "deltaMsFromPrevious": 813,
-        "commandCorrelationId": "160199087",
+        "acceptedUtc": "2026-10-31T23:23:20.4729873+00:00",
+        "deltaMsFromPrevious": 714,
+        "commandCorrelationId": "1335490159",
         "rawCommandText": "go south",
         "clarificationAnswers": [],
         "success": true,
@@ -31300,11 +31300,11 @@
     {
       "sequence": 102,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:08:10.5021212+00:00",
+      "occurredUtc": "2026-10-31T23:23:21.0685646+00:00",
       "deltaPoll": {
         "pollSequence": 52,
         "afterCommandSequence": 50,
-        "observedUtc": "2026-10-30T11:08:10.5021212+00:00",
+        "observedUtc": "2026-10-31T23:23:21.0685646+00:00",
         "requestWatermark": "62",
         "responseWatermark": "64",
         "listenerRoomId": "9dde01fb-6df1-49b7-90db-d2652107e951",
@@ -31604,7 +31604,7 @@
                     },
                     "WindSpeedPxPerSecond": {
                       "valueType": "Numeric",
-                      "numericValue": 40
+                      "numericValue": 80
                     },
                     "WindDirectionDegrees": {
                       "valueType": "Numeric",
@@ -32611,12 +32611,12 @@
     {
       "sequence": 103,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:08:11.771255+00:00",
+      "occurredUtc": "2026-10-31T23:23:22.3199577+00:00",
       "command": {
         "sequence": 51,
-        "acceptedUtc": "2026-10-30T11:08:11.771255+00:00",
-        "deltaMsFromPrevious": 1827,
-        "commandCorrelationId": "160199088",
+        "acceptedUtc": "2026-10-31T23:23:22.3199577+00:00",
+        "deltaMsFromPrevious": 1846,
+        "commandCorrelationId": "1335490160",
         "rawCommandText": "go south",
         "clarificationAnswers": [],
         "success": true,
@@ -32631,11 +32631,11 @@
     {
       "sequence": 104,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:08:12.2643788+00:00",
+      "occurredUtc": "2026-10-31T23:23:22.8259625+00:00",
       "deltaPoll": {
         "pollSequence": 53,
         "afterCommandSequence": 51,
-        "observedUtc": "2026-10-30T11:08:12.2643788+00:00",
+        "observedUtc": "2026-10-31T23:23:22.8259625+00:00",
         "requestWatermark": "64",
         "responseWatermark": "66",
         "listenerRoomId": "666be998-ff61-4d00-9b55-e13a0d626932",
@@ -32748,7 +32748,7 @@
                     },
                     "WindSpeedPxPerSecond": {
                       "valueType": "Numeric",
-                      "numericValue": 40
+                      "numericValue": 80
                     },
                     "WindDirectionDegrees": {
                       "valueType": "Numeric",
@@ -33492,12 +33492,12 @@
     {
       "sequence": 105,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:08:13.5022306+00:00",
+      "occurredUtc": "2026-10-31T23:23:24.062052+00:00",
       "command": {
         "sequence": 52,
-        "acceptedUtc": "2026-10-30T11:08:13.5022306+00:00",
-        "deltaMsFromPrevious": 1730,
-        "commandCorrelationId": "160199089",
+        "acceptedUtc": "2026-10-31T23:23:24.062052+00:00",
+        "deltaMsFromPrevious": 1742,
+        "commandCorrelationId": "1335490161",
         "rawCommandText": "go south",
         "clarificationAnswers": [],
         "success": true,
@@ -33512,11 +33512,11 @@
     {
       "sequence": 106,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:08:14.0221434+00:00",
+      "occurredUtc": "2026-10-31T23:23:24.5848277+00:00",
       "deltaPoll": {
         "pollSequence": 54,
         "afterCommandSequence": 52,
-        "observedUtc": "2026-10-30T11:08:14.0221434+00:00",
+        "observedUtc": "2026-10-31T23:23:24.5848277+00:00",
         "requestWatermark": "66",
         "responseWatermark": "68",
         "listenerRoomId": "071449df-14e1-4ac9-96ba-6c002c61b07e",
@@ -33862,7 +33862,7 @@
                     },
                     "WindSpeedPxPerSecond": {
                       "valueType": "Numeric",
-                      "numericValue": 40
+                      "numericValue": 80
                     },
                     "WindDirectionDegrees": {
                       "valueType": "Numeric",
@@ -34676,12 +34676,12 @@
     {
       "sequence": 107,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:08:15.2379924+00:00",
+      "occurredUtc": "2026-10-31T23:23:25.7997707+00:00",
       "command": {
         "sequence": 53,
-        "acceptedUtc": "2026-10-30T11:08:15.2379924+00:00",
-        "deltaMsFromPrevious": 1735,
-        "commandCorrelationId": "160199090",
+        "acceptedUtc": "2026-10-31T23:23:25.7997707+00:00",
+        "deltaMsFromPrevious": 1737,
+        "commandCorrelationId": "1335490162",
         "rawCommandText": "removal_all_off",
         "clarificationAnswers": [],
         "success": true,
@@ -34699,11 +34699,11 @@
     {
       "sequence": 108,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:08:15.7823742+00:00",
+      "occurredUtc": "2026-10-31T23:23:26.3436947+00:00",
       "deltaPoll": {
         "pollSequence": 55,
         "afterCommandSequence": 53,
-        "observedUtc": "2026-10-30T11:08:15.7823742+00:00",
+        "observedUtc": "2026-10-31T23:23:26.3436947+00:00",
         "requestWatermark": "68",
         "responseWatermark": "69",
         "listenerRoomId": "071449df-14e1-4ac9-96ba-6c002c61b07e",
@@ -35148,12 +35148,12 @@
     {
       "sequence": 109,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:08:15.9577909+00:00",
+      "occurredUtc": "2026-10-31T23:23:26.5218423+00:00",
       "command": {
         "sequence": 54,
-        "acceptedUtc": "2026-10-30T11:08:15.9577909+00:00",
-        "deltaMsFromPrevious": 719,
-        "commandCorrelationId": "160199091",
+        "acceptedUtc": "2026-10-31T23:23:26.5218423+00:00",
+        "deltaMsFromPrevious": 722,
+        "commandCorrelationId": "1335490163",
         "rawCommandText": "removal_fade_on",
         "clarificationAnswers": [],
         "success": true,
@@ -35168,11 +35168,11 @@
     {
       "sequence": 110,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:08:16.5387454+00:00",
+      "occurredUtc": "2026-10-31T23:23:27.0997167+00:00",
       "deltaPoll": {
         "pollSequence": 56,
         "afterCommandSequence": 54,
-        "observedUtc": "2026-10-30T11:08:16.5387454+00:00",
+        "observedUtc": "2026-10-31T23:23:27.0997167+00:00",
         "requestWatermark": "69",
         "responseWatermark": "70",
         "listenerRoomId": "071449df-14e1-4ac9-96ba-6c002c61b07e",
@@ -35351,12 +35351,12 @@
     {
       "sequence": 111,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:08:16.6730257+00:00",
+      "occurredUtc": "2026-10-31T23:23:27.240632+00:00",
       "command": {
         "sequence": 55,
-        "acceptedUtc": "2026-10-30T11:08:16.6730257+00:00",
-        "deltaMsFromPrevious": 715,
-        "commandCorrelationId": "160199092",
+        "acceptedUtc": "2026-10-31T23:23:27.240632+00:00",
+        "deltaMsFromPrevious": 718,
+        "commandCorrelationId": "1335490164",
         "rawCommandText": "life_fog_on",
         "clarificationAnswers": [],
         "success": true,
@@ -35371,11 +35371,11 @@
     {
       "sequence": 112,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:08:17.2936959+00:00",
+      "occurredUtc": "2026-10-31T23:23:27.8555684+00:00",
       "deltaPoll": {
         "pollSequence": 57,
         "afterCommandSequence": 55,
-        "observedUtc": "2026-10-30T11:08:17.2936959+00:00",
+        "observedUtc": "2026-10-31T23:23:27.8555684+00:00",
         "requestWatermark": "70",
         "responseWatermark": "71",
         "listenerRoomId": "071449df-14e1-4ac9-96ba-6c002c61b07e",
@@ -35422,7 +35422,7 @@
                     },
                     "WindSpeedPxPerSecond": {
                       "valueType": "Numeric",
-                      "numericValue": 40
+                      "numericValue": 80
                     },
                     "WindDirectionDegrees": {
                       "valueType": "Numeric",
@@ -35867,7 +35867,7 @@
                 },
                 "WindSpeedPxPerSecond": {
                   "valueType": "Numeric",
-                  "numericValue": 40
+                  "numericValue": 80
                 },
                 "WindDirectionDegrees": {
                   "valueType": "Numeric",
@@ -36283,12 +36283,12 @@
     {
       "sequence": 113,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:08:17.4887517+00:00",
+      "occurredUtc": "2026-10-31T23:23:28.0532325+00:00",
       "command": {
         "sequence": 56,
-        "acceptedUtc": "2026-10-30T11:08:17.4887517+00:00",
-        "deltaMsFromPrevious": 815,
-        "commandCorrelationId": "160199093",
+        "acceptedUtc": "2026-10-31T23:23:28.0532325+00:00",
+        "deltaMsFromPrevious": 812,
+        "commandCorrelationId": "1335490165",
         "rawCommandText": "go west",
         "clarificationAnswers": [],
         "success": true,
@@ -36303,11 +36303,11 @@
     {
       "sequence": 114,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:08:18.0506508+00:00",
+      "occurredUtc": "2026-10-31T23:23:28.6120768+00:00",
       "deltaPoll": {
         "pollSequence": 58,
         "afterCommandSequence": 56,
-        "observedUtc": "2026-10-30T11:08:18.0506508+00:00",
+        "observedUtc": "2026-10-31T23:23:28.6120768+00:00",
         "requestWatermark": "71",
         "responseWatermark": "73",
         "listenerRoomId": "2b3ec928-c46b-479f-9134-712c30c9a4db",
@@ -36512,7 +36512,7 @@
                     },
                     "WindSpeedPxPerSecond": {
                       "valueType": "Numeric",
-                      "numericValue": 40
+                      "numericValue": 80
                     },
                     "WindDirectionDegrees": {
                       "valueType": "Numeric",
@@ -37406,12 +37406,12 @@
     {
       "sequence": 115,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:08:19.3188217+00:00",
+      "occurredUtc": "2026-10-31T23:23:29.893446+00:00",
       "command": {
         "sequence": 57,
-        "acceptedUtc": "2026-10-30T11:08:19.3188217+00:00",
-        "deltaMsFromPrevious": 1830,
-        "commandCorrelationId": "160199094",
+        "acceptedUtc": "2026-10-31T23:23:29.893446+00:00",
+        "deltaMsFromPrevious": 1840,
+        "commandCorrelationId": "1335490166",
         "rawCommandText": "clouds_all_on",
         "clarificationAnswers": [],
         "success": true,
@@ -37430,11 +37430,11 @@
     {
       "sequence": 116,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:08:19.8092473+00:00",
+      "occurredUtc": "2026-10-31T23:23:30.3729708+00:00",
       "deltaPoll": {
         "pollSequence": 59,
         "afterCommandSequence": 57,
-        "observedUtc": "2026-10-30T11:08:19.8092473+00:00",
+        "observedUtc": "2026-10-31T23:23:30.3729708+00:00",
         "requestWatermark": "73",
         "responseWatermark": "74",
         "listenerRoomId": "2b3ec928-c46b-479f-9134-712c30c9a4db",
@@ -37513,7 +37513,7 @@
                     },
                     "WindSpeedPxPerSecond": {
                       "valueType": "Numeric",
-                      "numericValue": 40
+                      "numericValue": 80
                     },
                     "WindDirectionDegrees": {
                       "valueType": "Numeric",
@@ -38074,7 +38074,7 @@
                 },
                 "WindSpeedPxPerSecond": {
                   "valueType": "Numeric",
-                  "numericValue": 40
+                  "numericValue": 80
                 },
                 "WindDirectionDegrees": {
                   "valueType": "Numeric",
@@ -38574,12 +38574,12 @@
     {
       "sequence": 117,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:08:19.938343+00:00",
+      "occurredUtc": "2026-10-31T23:23:30.5151707+00:00",
       "command": {
         "sequence": 58,
-        "acceptedUtc": "2026-10-30T11:08:19.938343+00:00",
-        "deltaMsFromPrevious": 619,
-        "commandCorrelationId": "160199095",
+        "acceptedUtc": "2026-10-31T23:23:30.5151707+00:00",
+        "deltaMsFromPrevious": 621,
+        "commandCorrelationId": "1335490167",
         "rawCommandText": "wind_south",
         "clarificationAnswers": [],
         "success": true,
@@ -38594,11 +38594,11 @@
     {
       "sequence": 118,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:08:20.566434+00:00",
+      "occurredUtc": "2026-10-31T23:23:31.1315956+00:00",
       "deltaPoll": {
         "pollSequence": 60,
         "afterCommandSequence": 58,
-        "observedUtc": "2026-10-30T11:08:20.566434+00:00",
+        "observedUtc": "2026-10-31T23:23:31.1315956+00:00",
         "requestWatermark": "74",
         "responseWatermark": "75",
         "listenerRoomId": "2b3ec928-c46b-479f-9134-712c30c9a4db",
@@ -38677,7 +38677,7 @@
                     },
                     "WindSpeedPxPerSecond": {
                       "valueType": "Numeric",
-                      "numericValue": 40
+                      "numericValue": 80
                     },
                     "WindDirectionDegrees": {
                       "valueType": "Numeric",
@@ -39234,7 +39234,7 @@
                 },
                 "WindSpeedPxPerSecond": {
                   "valueType": "Numeric",
-                  "numericValue": 40
+                  "numericValue": 80
                 },
                 "WindDirectionDegrees": {
                   "valueType": "Numeric",
@@ -39730,12 +39730,12 @@
     {
       "sequence": 119,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:08:20.7540165+00:00",
+      "occurredUtc": "2026-10-31T23:23:31.2429408+00:00",
       "command": {
         "sequence": 59,
-        "acceptedUtc": "2026-10-30T11:08:20.7540165+00:00",
-        "deltaMsFromPrevious": 815,
-        "commandCorrelationId": "160199096",
+        "acceptedUtc": "2026-10-31T23:23:31.2429408+00:00",
+        "deltaMsFromPrevious": 727,
+        "commandCorrelationId": "1335490168",
         "rawCommandText": "wind_speed_windy",
         "clarificationAnswers": [],
         "success": true,
@@ -39750,11 +39750,11 @@
     {
       "sequence": 120,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:08:21.3222951+00:00",
+      "occurredUtc": "2026-10-31T23:23:31.8884226+00:00",
       "deltaPoll": {
         "pollSequence": 61,
         "afterCommandSequence": 59,
-        "observedUtc": "2026-10-30T11:08:21.3222951+00:00",
+        "observedUtc": "2026-10-31T23:23:31.8884226+00:00",
         "requestWatermark": "75",
         "responseWatermark": "76",
         "listenerRoomId": "2b3ec928-c46b-479f-9134-712c30c9a4db",
@@ -39833,7 +39833,7 @@
                     },
                     "WindSpeedPxPerSecond": {
                       "valueType": "Numeric",
-                      "numericValue": 100
+                      "numericValue": 200
                     },
                     "WindDirectionDegrees": {
                       "valueType": "Numeric",
@@ -40390,7 +40390,7 @@
                 },
                 "WindSpeedPxPerSecond": {
                   "valueType": "Numeric",
-                  "numericValue": 100
+                  "numericValue": 200
                 },
                 "WindDirectionDegrees": {
                   "valueType": "Numeric",
@@ -40886,12 +40886,12 @@
     {
       "sequence": 121,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:08:21.4705505+00:00",
+      "occurredUtc": "2026-10-31T23:23:32.0588777+00:00",
       "command": {
         "sequence": 60,
-        "acceptedUtc": "2026-10-30T11:08:21.4705505+00:00",
-        "deltaMsFromPrevious": 716,
-        "commandCorrelationId": "160199097",
+        "acceptedUtc": "2026-10-31T23:23:32.0588777+00:00",
+        "deltaMsFromPrevious": 815,
+        "commandCorrelationId": "1335490169",
         "rawCommandText": "go west",
         "clarificationAnswers": [],
         "success": true,
@@ -40906,11 +40906,11 @@
     {
       "sequence": 122,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:08:22.0793284+00:00",
+      "occurredUtc": "2026-10-31T23:23:32.6475559+00:00",
       "deltaPoll": {
         "pollSequence": 62,
         "afterCommandSequence": 60,
-        "observedUtc": "2026-10-30T11:08:22.0793284+00:00",
+        "observedUtc": "2026-10-31T23:23:32.6475559+00:00",
         "requestWatermark": "76",
         "responseWatermark": "78",
         "listenerRoomId": "2d8d45dd-09d6-4123-bccb-cdd52ccae18a",
@@ -41179,7 +41179,7 @@
                     },
                     "WindSpeedPxPerSecond": {
                       "valueType": "Numeric",
-                      "numericValue": 100
+                      "numericValue": 200
                     },
                     "WindDirectionDegrees": {
                       "valueType": "Numeric",
@@ -41780,12 +41780,12 @@
     {
       "sequence": 123,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:08:23.3002138+00:00",
+      "occurredUtc": "2026-10-31T23:23:33.8920469+00:00",
       "command": {
         "sequence": 61,
-        "acceptedUtc": "2026-10-30T11:08:23.3002138+00:00",
-        "deltaMsFromPrevious": 1829,
-        "commandCorrelationId": "160199098",
+        "acceptedUtc": "2026-10-31T23:23:33.8920469+00:00",
+        "deltaMsFromPrevious": 1833,
+        "commandCorrelationId": "1335490170",
         "rawCommandText": "image_leaves_on",
         "clarificationAnswers": [],
         "success": true,
@@ -41800,11 +41800,11 @@
     {
       "sequence": 124,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:08:23.8377769+00:00",
+      "occurredUtc": "2026-10-31T23:23:34.4076414+00:00",
       "deltaPoll": {
         "pollSequence": 63,
         "afterCommandSequence": 61,
-        "observedUtc": "2026-10-30T11:08:23.8377769+00:00",
+        "observedUtc": "2026-10-31T23:23:34.4076414+00:00",
         "requestWatermark": "78",
         "responseWatermark": "79",
         "listenerRoomId": "2d8d45dd-09d6-4123-bccb-cdd52ccae18a",
@@ -41875,7 +41875,7 @@
                     },
                     "WindSpeedPxPerSecond": {
                       "valueType": "Numeric",
-                      "numericValue": 100
+                      "numericValue": 200
                     },
                     "WindDirectionDegrees": {
                       "valueType": "Numeric",
@@ -42328,7 +42328,7 @@
                 },
                 "WindSpeedPxPerSecond": {
                   "valueType": "Numeric",
-                  "numericValue": 100
+                  "numericValue": 200
                 },
                 "WindDirectionDegrees": {
                   "valueType": "Numeric",
@@ -42728,12 +42728,12 @@
     {
       "sequence": 125,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:08:24.0174478+00:00",
+      "occurredUtc": "2026-10-31T23:23:34.606472+00:00",
       "command": {
         "sequence": 62,
-        "acceptedUtc": "2026-10-30T11:08:24.0174478+00:00",
-        "deltaMsFromPrevious": 717,
-        "commandCorrelationId": "160199099",
+        "acceptedUtc": "2026-10-31T23:23:34.606472+00:00",
+        "deltaMsFromPrevious": 714,
+        "commandCorrelationId": "1335490171",
         "rawCommandText": "image_candle_show",
         "clarificationAnswers": [],
         "success": true,
@@ -42748,11 +42748,11 @@
     {
       "sequence": 126,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:08:24.5938717+00:00",
+      "occurredUtc": "2026-10-31T23:23:35.1641999+00:00",
       "deltaPoll": {
         "pollSequence": 64,
         "afterCommandSequence": 62,
-        "observedUtc": "2026-10-30T11:08:24.5938717+00:00",
+        "observedUtc": "2026-10-31T23:23:35.1641999+00:00",
         "requestWatermark": "79",
         "responseWatermark": "80",
         "listenerRoomId": "2d8d45dd-09d6-4123-bccb-cdd52ccae18a",
@@ -42798,12 +42798,12 @@
     {
       "sequence": 127,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:08:24.731319+00:00",
+      "occurredUtc": "2026-10-31T23:23:35.3207488+00:00",
       "command": {
         "sequence": 63,
-        "acceptedUtc": "2026-10-30T11:08:24.731319+00:00",
-        "deltaMsFromPrevious": 713,
-        "commandCorrelationId": "160199100",
+        "acceptedUtc": "2026-10-31T23:23:35.3207488+00:00",
+        "deltaMsFromPrevious": 714,
+        "commandCorrelationId": "1335490172",
         "rawCommandText": "go south",
         "clarificationAnswers": [],
         "success": true,
@@ -42818,11 +42818,11 @@
     {
       "sequence": 128,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:08:25.3502065+00:00",
+      "occurredUtc": "2026-10-31T23:23:35.9184355+00:00",
       "deltaPoll": {
         "pollSequence": 65,
         "afterCommandSequence": 63,
-        "observedUtc": "2026-10-30T11:08:25.3502065+00:00",
+        "observedUtc": "2026-10-31T23:23:35.9184355+00:00",
         "requestWatermark": "80",
         "responseWatermark": "82",
         "listenerRoomId": "9885ef42-1ad7-4da3-8122-23606e228d35",
@@ -43191,7 +43191,7 @@
                     },
                     "WindSpeedPxPerSecond": {
                       "valueType": "Numeric",
-                      "numericValue": 100
+                      "numericValue": 200
                     },
                     "WindDirectionDegrees": {
                       "valueType": "Numeric",
@@ -44006,12 +44006,12 @@
     {
       "sequence": 129,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:08:26.5685493+00:00",
+      "occurredUtc": "2026-10-31T23:23:37.1465804+00:00",
       "command": {
         "sequence": 64,
-        "acceptedUtc": "2026-10-30T11:08:26.5685493+00:00",
-        "deltaMsFromPrevious": 1837,
-        "commandCorrelationId": "160199101",
+        "acceptedUtc": "2026-10-31T23:23:37.1465804+00:00",
+        "deltaMsFromPrevious": 1825,
+        "commandCorrelationId": "1335490173",
         "rawCommandText": "go west",
         "clarificationAnswers": [],
         "success": true,
@@ -44026,11 +44026,11 @@
     {
       "sequence": 130,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:08:27.1082201+00:00",
+      "occurredUtc": "2026-10-31T23:23:37.6773062+00:00",
       "deltaPoll": {
         "pollSequence": 66,
         "afterCommandSequence": 64,
-        "observedUtc": "2026-10-30T11:08:27.1082201+00:00",
+        "observedUtc": "2026-10-31T23:23:37.6773062+00:00",
         "requestWatermark": "82",
         "responseWatermark": "84",
         "listenerRoomId": "b8e0b643-e064-4990-a3e7-ae78233995ab",
@@ -44291,7 +44291,7 @@
                     },
                     "WindSpeedPxPerSecond": {
                       "valueType": "Numeric",
-                      "numericValue": 100
+                      "numericValue": 200
                     },
                     "WindDirectionDegrees": {
                       "valueType": "Numeric",
@@ -45224,12 +45224,12 @@
     {
       "sequence": 131,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:08:28.39044+00:00",
+      "occurredUtc": "2026-10-31T23:23:38.9774893+00:00",
       "command": {
         "sequence": 65,
-        "acceptedUtc": "2026-10-30T11:08:28.39044+00:00",
-        "deltaMsFromPrevious": 1821,
-        "commandCorrelationId": "160199102",
+        "acceptedUtc": "2026-10-31T23:23:38.9774893+00:00",
+        "deltaMsFromPrevious": 1830,
+        "commandCorrelationId": "1335490174",
         "rawCommandText": "stain_splatter_disable",
         "clarificationAnswers": [],
         "success": true,
@@ -45244,11 +45244,11 @@
     {
       "sequence": 132,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:08:28.8666997+00:00",
+      "occurredUtc": "2026-10-31T23:23:39.4357467+00:00",
       "deltaPoll": {
         "pollSequence": 67,
         "afterCommandSequence": 65,
-        "observedUtc": "2026-10-30T11:08:28.8666997+00:00",
+        "observedUtc": "2026-10-31T23:23:39.4357467+00:00",
         "requestWatermark": "84",
         "responseWatermark": "85",
         "listenerRoomId": "b8e0b643-e064-4990-a3e7-ae78233995ab",
@@ -45385,12 +45385,12 @@
     {
       "sequence": 133,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:08:29.0099723+00:00",
+      "occurredUtc": "2026-10-31T23:23:39.5932702+00:00",
       "command": {
         "sequence": 66,
-        "acceptedUtc": "2026-10-30T11:08:29.0099723+00:00",
-        "deltaMsFromPrevious": 619,
-        "commandCorrelationId": "160199103",
+        "acceptedUtc": "2026-10-31T23:23:39.5932702+00:00",
+        "deltaMsFromPrevious": 615,
+        "commandCorrelationId": "1335490175",
         "rawCommandText": "stain_splatter_enable",
         "clarificationAnswers": [],
         "success": true,
@@ -45405,11 +45405,11 @@
     {
       "sequence": 134,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:08:29.623041+00:00",
+      "occurredUtc": "2026-10-31T23:23:40.1908818+00:00",
       "deltaPoll": {
         "pollSequence": 68,
         "afterCommandSequence": 66,
-        "observedUtc": "2026-10-30T11:08:29.623041+00:00",
+        "observedUtc": "2026-10-31T23:23:40.1908818+00:00",
         "requestWatermark": "85",
         "responseWatermark": "86",
         "listenerRoomId": "b8e0b643-e064-4990-a3e7-ae78233995ab",
@@ -45546,12 +45546,12 @@
     {
       "sequence": 135,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:08:29.8215854+00:00",
+      "occurredUtc": "2026-10-31T23:23:40.3054412+00:00",
       "command": {
         "sequence": 67,
-        "acceptedUtc": "2026-10-30T11:08:29.8215854+00:00",
-        "deltaMsFromPrevious": 811,
-        "commandCorrelationId": "160199104",
+        "acceptedUtc": "2026-10-31T23:23:40.3054412+00:00",
+        "deltaMsFromPrevious": 712,
+        "commandCorrelationId": "1335490176",
         "rawCommandText": "go north",
         "clarificationAnswers": [],
         "success": true,
@@ -45566,11 +45566,11 @@
     {
       "sequence": 136,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:08:30.3790722+00:00",
+      "occurredUtc": "2026-10-31T23:23:40.9465051+00:00",
       "deltaPoll": {
         "pollSequence": 69,
         "afterCommandSequence": 67,
-        "observedUtc": "2026-10-30T11:08:30.3790722+00:00",
+        "observedUtc": "2026-10-31T23:23:40.9465051+00:00",
         "requestWatermark": "86",
         "responseWatermark": "88",
         "listenerRoomId": "0147c843-23d4-48cd-9b6b-2065ef48d572",
@@ -45828,7 +45828,7 @@
                     },
                     "WindSpeedPxPerSecond": {
                       "valueType": "Numeric",
-                      "numericValue": 100
+                      "numericValue": 200
                     },
                     "WindDirectionDegrees": {
                       "valueType": "Numeric",
@@ -46654,12 +46654,12 @@
     {
       "sequence": 137,
       "eventType": "command",
-      "occurredUtc": "2026-10-30T11:08:31.6573584+00:00",
+      "occurredUtc": "2026-10-31T23:23:42.2433287+00:00",
       "command": {
         "sequence": 68,
-        "acceptedUtc": "2026-10-30T11:08:31.6573584+00:00",
-        "deltaMsFromPrevious": 1835,
-        "commandCorrelationId": "160199105",
+        "acceptedUtc": "2026-10-31T23:23:42.2433287+00:00",
+        "deltaMsFromPrevious": 1937,
+        "commandCorrelationId": "1335490177",
         "rawCommandText": "weather_status",
         "clarificationAnswers": [],
         "success": true,
@@ -46674,11 +46674,11 @@
     {
       "sequence": 138,
       "eventType": "deltaPoll",
-      "occurredUtc": "2026-10-30T11:08:32.1383463+00:00",
+      "occurredUtc": "2026-10-31T23:23:42.7058072+00:00",
       "deltaPoll": {
         "pollSequence": 70,
         "afterCommandSequence": 68,
-        "observedUtc": "2026-10-30T11:08:32.1383463+00:00",
+        "observedUtc": "2026-10-31T23:23:42.7058072+00:00",
         "requestWatermark": "88",
         "responseWatermark": "89",
         "listenerRoomId": "0147c843-23d4-48cd-9b6b-2065ef48d572",
@@ -46722,7 +46722,7 @@
       }
     }
   ],
-  "runtimeExportFingerprint": "83D4AE8BF618B778A2D1DA8D43D3FC33BE94588D0B426A42E1B9CF486EDF1B3C",
+  "runtimeExportFingerprint": "F9F043549C0421DAE64FA245BCDD7171836A90357AEA667C535B0A223D8D08BD",
   "configurationFingerprints": {
     "Config/presentation-effects.catalog.json": "2CE37D618DE592191E28A796FE827B55ACC7471A0F199CDE69448644B0CA7889",
     "Config/particle-effect-authoring.contract.json": "20CB66A50909EA57FC63F5BBFE60A5985876FF8ECA1E8B058C01F320AD5019F4"

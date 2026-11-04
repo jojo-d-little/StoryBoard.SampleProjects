@@ -409,15 +409,15 @@ stain_splatter_east | 5200
 stain_splatter_south | 5200
 stain_splatter_west | 5200
 stain_splatter_north | 5200
-stain_splatter_hide | 100
+stain_splatter_hide | 1000
 stain_splatter_show | 100
-stain_splatter_disable | 100
+stain_splatter_disable | 1000
 stain_splatter_enable | 100
-stain_patch_hide | 100
+stain_patch_hide | 1000
 stain_patch_show | 100
-stain_streak_disable | 100
+stain_streak_disable | 1000
 stain_streak_enable | 100
-stain_spray_disable | 100
+stain_spray_disable | 1000
 stain_spray_enable | 100
 go north | 1200
 weather_status | 3200
