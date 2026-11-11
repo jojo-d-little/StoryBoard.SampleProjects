@@ -1,10 +1,10 @@
-Validation report generated: 2026-11-02 11:38:56
+Validation report generated: 2026-11-08 12:27:58
 Project: WorkshopTutorial
 ExecutionKind: WholeProject
 RootScopePath: Global
 IncludeDescendants: True
 CandidateNodeCount: 121
-ExecutedRules: 85
+ExecutedRules: 87
 SkippedRules: 0
 StoppedEarly: False
 RemainingIssueCountAtStop: 0
@@ -14,4 +14,4 @@ RemainingRuleCountAtStop: 0
 SkippedRuleId	SkipReason	SkipDetail
 
 RuleId	Severity	Path	Description	Hint
-LIGHT-001	Error	Global / Starter Planet / Starter Country / Starter Area / Supply Closet / Rug / LightOcclusion	light occlusion requires a solid object with a positive height and footprint.	Use a solid object with positive height/footprint values, or remove the light occlusion override.
+ACT-027	Error	Global / Starter Planet / Starter Country / Starter Area / Supply Closet / Sequence:MagicCarpetRide / Step:21e9c9e0-73ac-4134-a449-5c70565cf555 / Action:CaptureRiders	Capture footprint match mode is required.	Choose Any overlap or Fully contained.
