@@ -7125,11 +7125,11 @@
                 "name": "Player",
                 "renderableImage": {
                   "imagePath": "assets/images/_shared/450160b976590401c813950cbf2ffebfd5eabb1b11e1ecb7ca49fea5e173bd0b__SimpletonAdventurer.png",
-                  "anchorX": 400,
+                  "anchorX": 764,
                   "anchorY": 564,
                   "iconOffsetX": 83.00000000000001,
                   "iconOffsetY": 92,
-                  "x": 483,
+                  "x": 847,
                   "y": 656,
                   "rotationDegrees": 180,
                   "scale": 0.14,
@@ -7138,9 +7138,9 @@
                 "renderZOrder": 11001,
                 "imageTransparency": 0,
                 "spatialFootprint": {
-                  "cellX": 10,
+                  "cellX": 19,
                   "cellY": 14,
-                  "footprintCenterXpx": 440,
+                  "footprintCenterXpx": 800,
                   "footprintCenterYpx": 600,
                   "sizeXCells": 2,
                   "sizeYCells": 2,
@@ -7762,11 +7762,11 @@
                 "name": "Player",
                 "renderableImage": {
                   "imagePath": "assets/images/_shared/450160b976590401c813950cbf2ffebfd5eabb1b11e1ecb7ca49fea5e173bd0b__SimpletonAdventurer.png",
-                  "anchorX": 400,
+                  "anchorX": 764,
                   "anchorY": 564,
                   "iconOffsetX": 83.00000000000001,
                   "iconOffsetY": 92,
-                  "x": 483,
+                  "x": 847,
                   "y": 656,
                   "rotationDegrees": 180,
                   "scale": 0.14,
@@ -7775,9 +7775,9 @@
                 "renderZOrder": 11001,
                 "imageTransparency": 0,
                 "spatialFootprint": {
-                  "cellX": 10,
+                  "cellX": 19,
                   "cellY": 14,
-                  "footprintCenterXpx": 440,
+                  "footprintCenterXpx": 800,
                   "footprintCenterYpx": 600,
                   "sizeXCells": 2,
                   "sizeYCells": 2,
@@ -10383,11 +10383,11 @@
                 "renderableImage": {
                   "imagePath": "assets/images/_shared/450160b976590401c813950cbf2ffebfd5eabb1b11e1ecb7ca49fea5e173bd0b__SimpletonAdventurer.png",
                   "anchorX": 36,
-                  "anchorY": 300,
+                  "anchorY": 564,
                   "iconOffsetX": -11.999999999999986,
                   "iconOffsetY": 83.00000000000001,
                   "x": 24.000000000000014,
-                  "y": 383,
+                  "y": 647,
                   "rotationDegrees": 270,
                   "scale": 0.14,
                   "additionalSituationalScale": 1
@@ -10396,9 +10396,9 @@
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 0,
-                  "cellY": 7,
+                  "cellY": 14,
                   "footprintCenterXpx": 40,
-                  "footprintCenterYpx": 320,
+                  "footprintCenterYpx": 600,
                   "sizeXCells": 2,
                   "sizeYCells": 2,
                   "cornerStyle": "rounded",
@@ -11435,11 +11435,11 @@
                 "name": "Player",
                 "renderableImage": {
                   "imagePath": "assets/images/_shared/450160b976590401c813950cbf2ffebfd5eabb1b11e1ecb7ca49fea5e173bd0b__SimpletonAdventurer.png",
-                  "anchorX": 400,
+                  "anchorX": 36,
                   "anchorY": 36,
                   "iconOffsetX": -3,
                   "iconOffsetY": -12,
-                  "x": 397,
+                  "x": 33,
                   "y": 24,
                   "rotationDegrees": 0,
                   "scale": 0.14,
@@ -11448,9 +11448,9 @@
                 "renderZOrder": 11003,
                 "imageTransparency": 0,
                 "spatialFootprint": {
-                  "cellX": 10,
+                  "cellX": 0,
                   "cellY": 0,
-                  "footprintCenterXpx": 440,
+                  "footprintCenterXpx": 40,
                   "footprintCenterYpx": 40,
                   "sizeXCells": 2,
                   "sizeYCells": 2,
@@ -14716,7 +14716,44 @@
                   "fromY": 160,
                   "toX": 280,
                   "toY": 160,
-                  "travelVisualizationMode": "LegByLeg"
+                  "travelVisualizationMode": "LegByLeg",
+                  "stopReason": "",
+                  "movementSegments": [
+                    {
+                      "objectId": "30b619aa-9884-4537-a9b3-9993692d7f44",
+                      "coordinationId": "2e6c3190-cb1f-4660-b89d-7860ef922669",
+                      "segmentIndex": 0,
+                      "kind": "Translation",
+                      "sourceRoomId": "a0361dc6-c6f0-4e14-b9bd-7bd812f7bbb4",
+                      "destinationRoomId": "a0361dc6-c6f0-4e14-b9bd-7bd812f7bbb4",
+                      "startOffsetMs": 0,
+                      "durationMs": 5000,
+                      "fromRenderableImage": {
+                        "imagePath": "assets/images/_shared/4b5972442ccdde319218920f3c46673d9c3b0a0287f6d9c0ed5afa2f601ee843__BrownCrate.png",
+                        "anchorX": 200,
+                        "anchorY": 160,
+                        "iconOffsetX": 0,
+                        "iconOffsetY": 0,
+                        "x": 200,
+                        "y": 160,
+                        "rotationDegrees": 0,
+                        "scale": 0.85,
+                        "additionalSituationalScale": 1
+                      },
+                      "toRenderableImage": {
+                        "imagePath": "assets/images/_shared/4b5972442ccdde319218920f3c46673d9c3b0a0287f6d9c0ed5afa2f601ee843__BrownCrate.png",
+                        "anchorX": 280,
+                        "anchorY": 160,
+                        "iconOffsetX": 0,
+                        "iconOffsetY": 0,
+                        "x": 280,
+                        "y": 160,
+                        "rotationDegrees": 0,
+                        "scale": 0.85,
+                        "additionalSituationalScale": 1
+                      }
+                    }
+                  ]
                 }
               ]
             },
@@ -14840,7 +14877,44 @@
                   "fromY": 280,
                   "toX": 480,
                   "toY": 280,
-                  "travelVisualizationMode": "LegByLeg"
+                  "travelVisualizationMode": "LegByLeg",
+                  "stopReason": "",
+                  "movementSegments": [
+                    {
+                      "objectId": "35f74aee-8152-43cc-a225-0d5aa9782038",
+                      "coordinationId": "2e6c3190-cb1f-4660-b89d-7860ef922669",
+                      "segmentIndex": 0,
+                      "kind": "Translation",
+                      "sourceRoomId": "a0361dc6-c6f0-4e14-b9bd-7bd812f7bbb4",
+                      "destinationRoomId": "a0361dc6-c6f0-4e14-b9bd-7bd812f7bbb4",
+                      "startOffsetMs": 0,
+                      "durationMs": 5000,
+                      "fromRenderableImage": {
+                        "imagePath": "assets/images/_shared/79ab4012207fd41a20085de8d4e3c7df45d87c8d101e76ca9551a737fa8d519d__BlueCrate.png",
+                        "anchorX": 400,
+                        "anchorY": 280,
+                        "iconOffsetX": 0,
+                        "iconOffsetY": 0,
+                        "x": 400,
+                        "y": 280,
+                        "rotationDegrees": 0,
+                        "scale": 0.32,
+                        "additionalSituationalScale": 1
+                      },
+                      "toRenderableImage": {
+                        "imagePath": "assets/images/_shared/79ab4012207fd41a20085de8d4e3c7df45d87c8d101e76ca9551a737fa8d519d__BlueCrate.png",
+                        "anchorX": 480,
+                        "anchorY": 280,
+                        "iconOffsetX": 0,
+                        "iconOffsetY": 0,
+                        "x": 480,
+                        "y": 280,
+                        "rotationDegrees": 0,
+                        "scale": 0.32,
+                        "additionalSituationalScale": 1
+                      }
+                    }
+                  ]
                 }
               ]
             },
@@ -14988,7 +15062,44 @@
                   "fromY": 280,
                   "toX": 200,
                   "toY": 280,
-                  "travelVisualizationMode": "LegByLeg"
+                  "travelVisualizationMode": "LegByLeg",
+                  "stopReason": "",
+                  "movementSegments": [
+                    {
+                      "objectId": "41d361b2-e1a0-444b-a67e-a1238359e98f",
+                      "coordinationId": "2e6c3190-cb1f-4660-b89d-7860ef922669",
+                      "segmentIndex": 0,
+                      "kind": "Translation",
+                      "sourceRoomId": "a0361dc6-c6f0-4e14-b9bd-7bd812f7bbb4",
+                      "destinationRoomId": "a0361dc6-c6f0-4e14-b9bd-7bd812f7bbb4",
+                      "startOffsetMs": 0,
+                      "durationMs": 5000,
+                      "fromRenderableImage": {
+                        "imagePath": "assets/images/_shared/098f06e0eab0ba865149b06bfec512b138185b5d9b93fb91963eb661791e4f65__WhiteCrate.png",
+                        "anchorX": 120,
+                        "anchorY": 280,
+                        "iconOffsetX": 0,
+                        "iconOffsetY": 0,
+                        "x": 120,
+                        "y": 280,
+                        "rotationDegrees": 0,
+                        "scale": 0.28,
+                        "additionalSituationalScale": 1
+                      },
+                      "toRenderableImage": {
+                        "imagePath": "assets/images/_shared/098f06e0eab0ba865149b06bfec512b138185b5d9b93fb91963eb661791e4f65__WhiteCrate.png",
+                        "anchorX": 200,
+                        "anchorY": 280,
+                        "iconOffsetX": 0,
+                        "iconOffsetY": 0,
+                        "x": 200,
+                        "y": 280,
+                        "rotationDegrees": 0,
+                        "scale": 0.28,
+                        "additionalSituationalScale": 1
+                      }
+                    }
+                  ]
                 }
               ]
             },
@@ -15170,7 +15281,48 @@
                   "fromY": 160,
                   "toX": 480,
                   "toY": 160,
-                  "travelVisualizationMode": "LegByLeg"
+                  "travelVisualizationMode": "LegByLeg",
+                  "stopReason": "",
+                  "movementSegments": [
+                    {
+                      "objectId": "82eca341-f806-4980-ae54-02e2e00d9d75",
+                      "coordinationId": "2e6c3190-cb1f-4660-b89d-7860ef922669",
+                      "segmentIndex": 0,
+                      "kind": "Translation",
+                      "sourceRoomId": "a0361dc6-c6f0-4e14-b9bd-7bd812f7bbb4",
+                      "destinationRoomId": "a0361dc6-c6f0-4e14-b9bd-7bd812f7bbb4",
+                      "startOffsetMs": 0,
+                      "durationMs": 5000,
+                      "fromRenderableImage": {
+                        "imagePath": "assets/images/_shared/b4a70f05a6e0161a2524d684fe1a4ec3fc231cf8d1702f4a81fb69f275751621__GreenCrate.png",
+                        "anchorX": 400,
+                        "anchorY": 160,
+                        "iconOffsetX": 0,
+                        "iconOffsetY": 0,
+                        "situationalScalePivotOffsetXPx": -100,
+                        "situationalScalePivotOffsetYPx": 100,
+                        "x": 400,
+                        "y": 160,
+                        "rotationDegrees": 0,
+                        "scale": 0.34,
+                        "additionalSituationalScale": 1
+                      },
+                      "toRenderableImage": {
+                        "imagePath": "assets/images/_shared/b4a70f05a6e0161a2524d684fe1a4ec3fc231cf8d1702f4a81fb69f275751621__GreenCrate.png",
+                        "anchorX": 480,
+                        "anchorY": 160,
+                        "iconOffsetX": 0,
+                        "iconOffsetY": 0,
+                        "situationalScalePivotOffsetXPx": -100,
+                        "situationalScalePivotOffsetYPx": 100,
+                        "x": 480,
+                        "y": 160,
+                        "rotationDegrees": 0,
+                        "scale": 0.34,
+                        "additionalSituationalScale": 1
+                      }
+                    }
+                  ]
                 }
               ]
             },
@@ -15374,7 +15526,48 @@
                   "fromY": 160,
                   "toX": 200,
                   "toY": 160,
-                  "travelVisualizationMode": "LegByLeg"
+                  "travelVisualizationMode": "LegByLeg",
+                  "stopReason": "",
+                  "movementSegments": [
+                    {
+                      "objectId": "e2049287-531a-4531-ade4-46b0912f557b",
+                      "coordinationId": "2e6c3190-cb1f-4660-b89d-7860ef922669",
+                      "segmentIndex": 0,
+                      "kind": "Translation",
+                      "sourceRoomId": "a0361dc6-c6f0-4e14-b9bd-7bd812f7bbb4",
+                      "destinationRoomId": "a0361dc6-c6f0-4e14-b9bd-7bd812f7bbb4",
+                      "startOffsetMs": 0,
+                      "durationMs": 5000,
+                      "fromRenderableImage": {
+                        "imagePath": "assets/images/_shared/65301ec3f7e79a20b431e06d0c548b5a2f3c5aac78d92deeef4fe81cda604746__RedCrate.png",
+                        "anchorX": 120,
+                        "anchorY": 160,
+                        "iconOffsetX": 0,
+                        "iconOffsetY": 0,
+                        "situationalScalePivotOffsetXPx": 180,
+                        "situationalScalePivotOffsetYPx": 100,
+                        "x": 120,
+                        "y": 160,
+                        "rotationDegrees": 0,
+                        "scale": 0.3,
+                        "additionalSituationalScale": 1
+                      },
+                      "toRenderableImage": {
+                        "imagePath": "assets/images/_shared/65301ec3f7e79a20b431e06d0c548b5a2f3c5aac78d92deeef4fe81cda604746__RedCrate.png",
+                        "anchorX": 200,
+                        "anchorY": 160,
+                        "iconOffsetX": 0,
+                        "iconOffsetY": 0,
+                        "situationalScalePivotOffsetXPx": 180,
+                        "situationalScalePivotOffsetYPx": 100,
+                        "x": 200,
+                        "y": 160,
+                        "rotationDegrees": 0,
+                        "scale": 0.3,
+                        "additionalSituationalScale": 1
+                      }
+                    }
+                  ]
                 }
               ]
             }
@@ -18742,11 +18935,11 @@
                 "renderableImage": {
                   "imagePath": "assets/images/_shared/450160b976590401c813950cbf2ffebfd5eabb1b11e1ecb7ca49fea5e173bd0b__SimpletonAdventurer.png",
                   "anchorX": 36,
-                  "anchorY": 300,
+                  "anchorY": 36,
                   "iconOffsetX": -11.999999999999986,
                   "iconOffsetY": 83.00000000000001,
                   "x": 24.000000000000014,
-                  "y": 383,
+                  "y": 119,
                   "rotationDegrees": 270,
                   "scale": 0.14,
                   "additionalSituationalScale": 1
@@ -18755,9 +18948,9 @@
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 0,
-                  "cellY": 7,
+                  "cellY": 0,
                   "footprintCenterXpx": 40,
-                  "footprintCenterYpx": 320,
+                  "footprintCenterYpx": 40,
                   "sizeXCells": 2,
                   "sizeYCells": 2,
                   "cornerStyle": "rounded",
@@ -23714,11 +23907,11 @@
                 "renderableImage": {
                   "imagePath": "assets/images/_shared/450160b976590401c813950cbf2ffebfd5eabb1b11e1ecb7ca49fea5e173bd0b__SimpletonAdventurer.png",
                   "anchorX": 36,
-                  "anchorY": 300,
+                  "anchorY": 36,
                   "iconOffsetX": -11.999999999999986,
                   "iconOffsetY": 83.00000000000001,
                   "x": 24.000000000000014,
-                  "y": 383,
+                  "y": 119,
                   "rotationDegrees": 270,
                   "scale": 0.14,
                   "additionalSituationalScale": 1
@@ -23727,9 +23920,9 @@
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 0,
-                  "cellY": 7,
+                  "cellY": 0,
                   "footprintCenterXpx": 40,
-                  "footprintCenterYpx": 320,
+                  "footprintCenterYpx": 40,
                   "sizeXCells": 2,
                   "sizeYCells": 2,
                   "cornerStyle": "rounded",
@@ -24680,7 +24873,44 @@
                   "fromY": 160,
                   "toX": 640,
                   "toY": 160,
-                  "travelVisualizationMode": "LegByLeg"
+                  "travelVisualizationMode": "LegByLeg",
+                  "stopReason": "",
+                  "movementSegments": [
+                    {
+                      "objectId": "00178e3b-1954-41cb-9a9f-817c7930a98a",
+                      "coordinationId": "70801172-f0f2-4dc1-af3e-3432c52a501b",
+                      "segmentIndex": 0,
+                      "kind": "Translation",
+                      "sourceRoomId": "538b254d-2271-4368-9064-56f327d01dfa",
+                      "destinationRoomId": "538b254d-2271-4368-9064-56f327d01dfa",
+                      "startOffsetMs": 0,
+                      "durationMs": 5000,
+                      "fromRenderableImage": {
+                        "imagePath": "assets/images/_shared/4b5972442ccdde319218920f3c46673d9c3b0a0287f6d9c0ed5afa2f601ee843__BrownCrate.png",
+                        "anchorX": 560,
+                        "anchorY": 160,
+                        "iconOffsetX": 0,
+                        "iconOffsetY": 0,
+                        "x": 560,
+                        "y": 160,
+                        "rotationDegrees": 0,
+                        "scale": 0.17,
+                        "additionalSituationalScale": 1
+                      },
+                      "toRenderableImage": {
+                        "imagePath": "assets/images/_shared/4b5972442ccdde319218920f3c46673d9c3b0a0287f6d9c0ed5afa2f601ee843__BrownCrate.png",
+                        "anchorX": 640,
+                        "anchorY": 160,
+                        "iconOffsetX": 0,
+                        "iconOffsetY": 0,
+                        "x": 640,
+                        "y": 160,
+                        "rotationDegrees": 0,
+                        "scale": 0.17,
+                        "additionalSituationalScale": 1
+                      }
+                    }
+                  ]
                 }
               ]
             },
@@ -24809,7 +25039,48 @@
                   "fromY": 200,
                   "toX": 640,
                   "toY": 200,
-                  "travelVisualizationMode": "LegByLeg"
+                  "travelVisualizationMode": "LegByLeg",
+                  "stopReason": "",
+                  "movementSegments": [
+                    {
+                      "objectId": "2252450b-05d1-43e2-bd75-974086a50eb5",
+                      "coordinationId": "70801172-f0f2-4dc1-af3e-3432c52a501b",
+                      "segmentIndex": 0,
+                      "kind": "Translation",
+                      "sourceRoomId": "538b254d-2271-4368-9064-56f327d01dfa",
+                      "destinationRoomId": "538b254d-2271-4368-9064-56f327d01dfa",
+                      "startOffsetMs": 0,
+                      "durationMs": 5000,
+                      "fromRenderableImage": {
+                        "imagePath": "",
+                        "anchorX": 560,
+                        "anchorY": 200,
+                        "iconOffsetX": 0,
+                        "iconOffsetY": 0,
+                        "situationalScalePivotOffsetXPx": 40,
+                        "situationalScalePivotOffsetYPx": 0,
+                        "x": 560,
+                        "y": 200,
+                        "rotationDegrees": 0,
+                        "scale": 1,
+                        "additionalSituationalScale": 1
+                      },
+                      "toRenderableImage": {
+                        "imagePath": "",
+                        "anchorX": 640,
+                        "anchorY": 200,
+                        "iconOffsetX": 0,
+                        "iconOffsetY": 0,
+                        "situationalScalePivotOffsetXPx": 40,
+                        "situationalScalePivotOffsetYPx": 0,
+                        "x": 640,
+                        "y": 200,
+                        "rotationDegrees": 0,
+                        "scale": 1,
+                        "additionalSituationalScale": 1
+                      }
+                    }
+                  ]
                 }
               ]
             }
@@ -25659,11 +25930,11 @@
                 "renderableImage": {
                   "imagePath": "assets/images/_shared/450160b976590401c813950cbf2ffebfd5eabb1b11e1ecb7ca49fea5e173bd0b__SimpletonAdventurer.png",
                   "anchorX": 36,
-                  "anchorY": 300,
+                  "anchorY": 36,
                   "iconOffsetX": -11.999999999999986,
                   "iconOffsetY": 83.00000000000001,
                   "x": 24.000000000000014,
-                  "y": 383,
+                  "y": 119,
                   "rotationDegrees": 270,
                   "scale": 0.14,
                   "additionalSituationalScale": 1
@@ -25672,9 +25943,9 @@
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 0,
-                  "cellY": 7,
+                  "cellY": 0,
                   "footprintCenterXpx": 40,
-                  "footprintCenterYpx": 320,
+                  "footprintCenterYpx": 40,
                   "sizeXCells": 2,
                   "sizeYCells": 2,
                   "cornerStyle": "rounded",
@@ -28655,11 +28926,11 @@
                 "name": "Player",
                 "renderableImage": {
                   "imagePath": "assets/images/_shared/450160b976590401c813950cbf2ffebfd5eabb1b11e1ecb7ca49fea5e173bd0b__SimpletonAdventurer.png",
-                  "anchorX": 400,
+                  "anchorX": 36,
                   "anchorY": 564,
                   "iconOffsetX": 83.00000000000001,
                   "iconOffsetY": 92,
-                  "x": 483,
+                  "x": 119,
                   "y": 656,
                   "rotationDegrees": 180,
                   "scale": 0.14,
@@ -28668,9 +28939,9 @@
                 "renderZOrder": 11003,
                 "imageTransparency": 0,
                 "spatialFootprint": {
-                  "cellX": 10,
+                  "cellX": 0,
                   "cellY": 14,
-                  "footprintCenterXpx": 440,
+                  "footprintCenterXpx": 40,
                   "footprintCenterYpx": 600,
                   "sizeXCells": 2,
                   "sizeYCells": 2,
@@ -29855,11 +30126,11 @@
                 "name": "Player",
                 "renderableImage": {
                   "imagePath": "assets/images/_shared/450160b976590401c813950cbf2ffebfd5eabb1b11e1ecb7ca49fea5e173bd0b__SimpletonAdventurer.png",
-                  "anchorX": 400,
+                  "anchorX": 36,
                   "anchorY": 564,
                   "iconOffsetX": 83.00000000000001,
                   "iconOffsetY": 92,
-                  "x": 483,
+                  "x": 119,
                   "y": 656,
                   "rotationDegrees": 180,
                   "scale": 0.14,
@@ -29868,9 +30139,9 @@
                 "renderZOrder": 11001,
                 "imageTransparency": 0,
                 "spatialFootprint": {
-                  "cellX": 10,
+                  "cellX": 0,
                   "cellY": 14,
-                  "footprintCenterXpx": 440,
+                  "footprintCenterXpx": 40,
                   "footprintCenterYpx": 600,
                   "sizeXCells": 2,
                   "sizeYCells": 2,
@@ -30867,7 +31138,44 @@
                   "fromY": 160,
                   "toX": 240,
                   "toY": 160,
-                  "travelVisualizationMode": "LegByLeg"
+                  "travelVisualizationMode": "LegByLeg",
+                  "stopReason": "",
+                  "movementSegments": [
+                    {
+                      "objectId": "5156af3d-9903-497d-9451-0d1681045ed8",
+                      "coordinationId": "649be98c-bde0-4035-be22-1bf1fa55c884",
+                      "segmentIndex": 0,
+                      "kind": "Translation",
+                      "sourceRoomId": "bb7faaeb-bf11-49c3-8945-0447091215d2",
+                      "destinationRoomId": "bb7faaeb-bf11-49c3-8945-0447091215d2",
+                      "startOffsetMs": 0,
+                      "durationMs": 5000,
+                      "fromRenderableImage": {
+                        "imagePath": "assets/images/_shared/4b5972442ccdde319218920f3c46673d9c3b0a0287f6d9c0ed5afa2f601ee843__BrownCrate.png",
+                        "anchorX": 160,
+                        "anchorY": 160,
+                        "iconOffsetX": 0,
+                        "iconOffsetY": 0,
+                        "x": 160,
+                        "y": 160,
+                        "rotationDegrees": 0,
+                        "scale": 0.17,
+                        "additionalSituationalScale": 1
+                      },
+                      "toRenderableImage": {
+                        "imagePath": "assets/images/_shared/4b5972442ccdde319218920f3c46673d9c3b0a0287f6d9c0ed5afa2f601ee843__BrownCrate.png",
+                        "anchorX": 240,
+                        "anchorY": 160,
+                        "iconOffsetX": 0,
+                        "iconOffsetY": 0,
+                        "x": 240,
+                        "y": 160,
+                        "rotationDegrees": 0,
+                        "scale": 0.17,
+                        "additionalSituationalScale": 1
+                      }
+                    }
+                  ]
                 }
               ]
             }
@@ -32185,11 +32493,11 @@
                 "name": "Player",
                 "renderableImage": {
                   "imagePath": "assets/images/_shared/450160b976590401c813950cbf2ffebfd5eabb1b11e1ecb7ca49fea5e173bd0b__SimpletonAdventurer.png",
-                  "anchorX": 400,
+                  "anchorX": 36,
                   "anchorY": 36,
                   "iconOffsetX": -3,
                   "iconOffsetY": -12,
-                  "x": 397,
+                  "x": 33,
                   "y": 24,
                   "rotationDegrees": 0,
                   "scale": 0.14,
@@ -32198,9 +32506,9 @@
                 "renderZOrder": 11003,
                 "imageTransparency": 0,
                 "spatialFootprint": {
-                  "cellX": 10,
+                  "cellX": 0,
                   "cellY": 0,
-                  "footprintCenterXpx": 440,
+                  "footprintCenterXpx": 40,
                   "footprintCenterYpx": 40,
                   "sizeXCells": 2,
                   "sizeYCells": 2,
@@ -33195,11 +33503,11 @@
                 "name": "Player",
                 "renderableImage": {
                   "imagePath": "assets/images/_shared/450160b976590401c813950cbf2ffebfd5eabb1b11e1ecb7ca49fea5e173bd0b__SimpletonAdventurer.png",
-                  "anchorX": 400,
+                  "anchorX": 36,
                   "anchorY": 36,
                   "iconOffsetX": -3,
                   "iconOffsetY": -12,
-                  "x": 397,
+                  "x": 33,
                   "y": 24,
                   "rotationDegrees": 0,
                   "scale": 0.14,
@@ -33208,9 +33516,9 @@
                 "renderZOrder": 11001,
                 "imageTransparency": 0,
                 "spatialFootprint": {
-                  "cellX": 10,
+                  "cellX": 0,
                   "cellY": 0,
-                  "footprintCenterXpx": 440,
+                  "footprintCenterXpx": 40,
                   "footprintCenterYpx": 40,
                   "sizeXCells": 2,
                   "sizeYCells": 2,
@@ -34427,11 +34735,11 @@
                 "name": "Player",
                 "renderableImage": {
                   "imagePath": "assets/images/_shared/450160b976590401c813950cbf2ffebfd5eabb1b11e1ecb7ca49fea5e173bd0b__SimpletonAdventurer.png",
-                  "anchorX": 400,
+                  "anchorX": 36,
                   "anchorY": 36,
                   "iconOffsetX": -3,
                   "iconOffsetY": -12,
-                  "x": 397,
+                  "x": 33,
                   "y": 24,
                   "rotationDegrees": 0,
                   "scale": 0.14,
@@ -34440,9 +34748,9 @@
                 "renderZOrder": 11001,
                 "imageTransparency": 0,
                 "spatialFootprint": {
-                  "cellX": 10,
+                  "cellX": 0,
                   "cellY": 0,
-                  "footprintCenterXpx": 440,
+                  "footprintCenterXpx": 40,
                   "footprintCenterYpx": 40,
                   "sizeXCells": 2,
                   "sizeYCells": 2,
@@ -37158,11 +37466,11 @@
                 "renderableImage": {
                   "imagePath": "assets/images/_shared/450160b976590401c813950cbf2ffebfd5eabb1b11e1ecb7ca49fea5e173bd0b__SimpletonAdventurer.png",
                   "anchorX": 764,
-                  "anchorY": 300,
+                  "anchorY": 36,
                   "iconOffsetX": 92,
                   "iconOffsetY": -3.000000000000001,
                   "x": 856,
-                  "y": 297,
+                  "y": 33,
                   "rotationDegrees": 90,
                   "scale": 0.14,
                   "additionalSituationalScale": 1
@@ -37171,9 +37479,9 @@
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 19,
-                  "cellY": 7,
+                  "cellY": 0,
                   "footprintCenterXpx": 800,
-                  "footprintCenterYpx": 320,
+                  "footprintCenterYpx": 40,
                   "sizeXCells": 2,
                   "sizeYCells": 2,
                   "cornerStyle": "rounded",
@@ -41546,11 +41854,11 @@
                 "renderableImage": {
                   "imagePath": "assets/images/_shared/450160b976590401c813950cbf2ffebfd5eabb1b11e1ecb7ca49fea5e173bd0b__SimpletonAdventurer.png",
                   "anchorX": 764,
-                  "anchorY": 300,
+                  "anchorY": 36,
                   "iconOffsetX": 92,
                   "iconOffsetY": -3.000000000000001,
                   "x": 856,
-                  "y": 297,
+                  "y": 33,
                   "rotationDegrees": 90,
                   "scale": 0.14,
                   "additionalSituationalScale": 1
@@ -41559,9 +41867,9 @@
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 19,
-                  "cellY": 7,
+                  "cellY": 0,
                   "footprintCenterXpx": 800,
-                  "footprintCenterYpx": 320,
+                  "footprintCenterYpx": 40,
                   "sizeXCells": 2,
                   "sizeYCells": 2,
                   "cornerStyle": "rounded",
@@ -43598,11 +43906,11 @@
                 "name": "Player",
                 "renderableImage": {
                   "imagePath": "assets/images/_shared/450160b976590401c813950cbf2ffebfd5eabb1b11e1ecb7ca49fea5e173bd0b__SimpletonAdventurer.png",
-                  "anchorX": 400,
+                  "anchorX": 764,
                   "anchorY": 36,
                   "iconOffsetX": -3,
                   "iconOffsetY": -12,
-                  "x": 397,
+                  "x": 761,
                   "y": 24,
                   "rotationDegrees": 0,
                   "scale": 0.14,
@@ -43611,9 +43919,9 @@
                 "renderZOrder": 11001,
                 "imageTransparency": 0,
                 "spatialFootprint": {
-                  "cellX": 10,
+                  "cellX": 19,
                   "cellY": 0,
-                  "footprintCenterXpx": 440,
+                  "footprintCenterXpx": 800,
                   "footprintCenterYpx": 40,
                   "sizeXCells": 2,
                   "sizeYCells": 2,
@@ -44825,11 +45133,11 @@
                 "renderableImage": {
                   "imagePath": "assets/images/_shared/450160b976590401c813950cbf2ffebfd5eabb1b11e1ecb7ca49fea5e173bd0b__SimpletonAdventurer.png",
                   "anchorX": 764,
-                  "anchorY": 300,
+                  "anchorY": 36,
                   "iconOffsetX": 92,
                   "iconOffsetY": -3.000000000000001,
                   "x": 856,
-                  "y": 297,
+                  "y": 33,
                   "rotationDegrees": 90,
                   "scale": 0.14,
                   "additionalSituationalScale": 1
@@ -44838,9 +45146,9 @@
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 19,
-                  "cellY": 7,
+                  "cellY": 0,
                   "footprintCenterXpx": 800,
-                  "footprintCenterYpx": 320,
+                  "footprintCenterYpx": 40,
                   "sizeXCells": 2,
                   "sizeYCells": 2,
                   "cornerStyle": "rounded",
@@ -46367,11 +46675,11 @@
                 "name": "Player",
                 "renderableImage": {
                   "imagePath": "assets/images/_shared/450160b976590401c813950cbf2ffebfd5eabb1b11e1ecb7ca49fea5e173bd0b__SimpletonAdventurer.png",
-                  "anchorX": 400,
+                  "anchorX": 764,
                   "anchorY": 564,
                   "iconOffsetX": 83.00000000000001,
                   "iconOffsetY": 92,
-                  "x": 483,
+                  "x": 847,
                   "y": 656,
                   "rotationDegrees": 180,
                   "scale": 0.14,
@@ -46380,9 +46688,9 @@
                 "renderZOrder": 11003,
                 "imageTransparency": 0,
                 "spatialFootprint": {
-                  "cellX": 10,
+                  "cellX": 19,
                   "cellY": 14,
-                  "footprintCenterXpx": 440,
+                  "footprintCenterXpx": 800,
                   "footprintCenterYpx": 600,
                   "sizeXCells": 2,
                   "sizeYCells": 2,
