@@ -1,9 +1,1 @@
-{
-  "description": "",
-  "roomDisplayMode": "Independent",
-  "Id": "c753728e-7649-460c-9d3a-26a889e1baf6",
-  "name": "Foyer",
-  "nameInGame": "Foyer",
-  "scopeKind": "Room",
-  "availableGameActions": []
-}
+{"description":"","roomImageCanvasWidth":800,"roomImageCanvasHeight":600,"spawnPoints":[],"environmentType":"Indoor","ambientLighting":{"ambient":1,"ambientColor":"#FFFFFF"},"roomDisplayMode":"Independent","Id":"c753728e-7649-460c-9d3a-26a889e1baf6","name":"Foyer","nameInGame":"Foyer","scopeKind":"Room","availableGameActions":[]}

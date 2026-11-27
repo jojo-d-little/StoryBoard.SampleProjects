@@ -1,10 +1,10 @@
-Validation report generated: 2026-10-15 13:28:09
+Validation report generated: 2026-11-27 09:32:16
 Project: Birmingham
 ExecutionKind: WholeProject
 RootScopePath: Global
 IncludeDescendants: True
-CandidateNodeCount: 88
-ExecutedRules: 71
+CandidateNodeCount: 102
+ExecutedRules: 90
 SkippedRules: 0
 StoppedEarly: False
 RemainingIssueCountAtStop: 0
@@ -40,3 +40,12 @@ OBJ-005	Warning	Global / Earth / UK / Birmingham-Hotel / OpeningHallway / Flower
 OBJ-005	Warning	Global / Earth / UK / Birmingham-Hotel / OpeningHallway / Marbles	object 'Marbles' is included in room preview but has no configured default image path.	Assign a default image variant path or uncheck Include In Preview.
 OBJ-005	Warning	Global / Earth / UK / Birmingham-Hotel / OpeningHallway / Marbles	object 'Marbles' is included in room preview but has no configured default image path.	Assign a default image variant path or uncheck Include In Preview.
 OBJ-005	Warning	Global / Earth / UK / Birmingham-Hotel / OpeningHallway / DoorToOpeningRoom	object 'DoorToOpeningRoom' is included in room preview but has no configured default image path.	Assign a default image variant path or uncheck Include In Preview.
+ACT-009	Error	Global / Earth / UK / Birmingham-Hotel / OpeningRoom / Flowers / Action:use_flowers	composite action 'use_flowers' references missing composite target id '790f35ea-8959-a176-5e5a-8e806fb1cf76'.	
+ACT-009	Error	Global / Earth / UK / Birmingham-Hotel / OpeningHallway / Flowers / Action:use_flowers	composite action 'use_flowers' references missing composite target id '790f35ea-8959-a176-5e5a-8e806fb1cf76'.	
+ACT-009	Error	Global / Earth / UK / Base Objects / Flowers / Action:use_flowers	composite action 'use_flowers' references missing composite target id '790f35ea-8959-a176-5e5a-8e806fb1cf76'.	
+ACT-010	Warning	Global / Earth / UK / Birmingham-Hotel / OpeningRoom / Flowers / Action:use_flowers	composite action 'use_flowers' references required part id(s) that do not exist in the project: 27809491a5115eeae5065db363e5e177, 15d839bd61496dd4ec6e3323d2ede224.	
+ACT-010	Warning	Global / Earth / UK / Birmingham-Hotel / OpeningHallway / Flowers / Action:use_flowers	composite action 'use_flowers' references required part id(s) that do not exist in the project: 27809491a5115eeae5065db363e5e177, 15d839bd61496dd4ec6e3323d2ede224.	
+ACT-010	Warning	Global / Earth / UK / Base Objects / Flowers / Action:use_flowers	composite action 'use_flowers' references required part id(s) that do not exist in the project: 27809491a5115eeae5065db363e5e177, 15d839bd61496dd4ec6e3323d2ede224.	
+ACT-011	Warning	Global / Earth / UK / Birmingham-Hotel / OpeningRoom / Flowers / Action:use_flowers	BuildCompositeByParts action 'use_flowers' references composite target object id '790f35ea8959a1765e5a8e806fb1cf76' that does not exist in the project.	
+ACT-011	Warning	Global / Earth / UK / Birmingham-Hotel / OpeningHallway / Flowers / Action:use_flowers	BuildCompositeByParts action 'use_flowers' references composite target object id '790f35ea8959a1765e5a8e806fb1cf76' that does not exist in the project.	
+ACT-011	Warning	Global / Earth / UK / Base Objects / Flowers / Action:use_flowers	BuildCompositeByParts action 'use_flowers' references composite target object id '790f35ea8959a1765e5a8e806fb1cf76' that does not exist in the project.	

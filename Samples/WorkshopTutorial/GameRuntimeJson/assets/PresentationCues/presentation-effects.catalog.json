@@ -32,9 +32,15 @@
       "childCueInheritanceDefault": false
     },
     {
+      "category": "Appearance",
+      "objectCueEligible": true,
+      "childCueInheritanceEligible": true,
+      "childCueInheritanceDefault": false
+    },
+    {
       "category": "Disappearance",
       "objectCueEligible": true,
-      "childCueInheritanceEligible": false,
+      "childCueInheritanceEligible": true,
       "childCueInheritanceDefault": false
     },
     {
@@ -94,6 +100,73 @@
   ],
   "effects": [
     {
+      "category": "Appearance",
+      "effectKey": "appearance.fade.in",
+      "displayName": "Fade In",
+      "opacityStyle": {
+        "initialAlpha": 0,
+        "steps": [
+          { "alpha": 1, "durationMs": 2000, "transition": "linear" }
+        ]
+      }
+    },
+    {
+      "category": "Appearance",
+      "effectKey": "appearance.flicker.in",
+      "displayName": "Flicker In",
+      "opacityStyle": {
+        "initialAlpha": 0,
+        "steps": [
+          { "alpha": 1, "durationMs": 90, "transition": "immediate" },
+          { "alpha": 0, "durationMs": 70, "transition": "immediate" },
+          { "alpha": 0.6, "durationMs": 140, "transition": "linear" },
+          { "alpha": 0.1, "durationMs": 60, "transition": "immediate" },
+          { "alpha": 1, "durationMs": 250, "transition": "linear" }
+        ]
+      }
+    },
+    {
+      "category": "Disappearance",
+      "effectKey": "disappearance.hide.immediate",
+      "displayName": "Hide Immediately",
+      "opacityStyle": {
+        "initialAlpha": 0,
+        "steps": [
+          {
+            "alpha": 0,
+            "durationMs": 0,
+            "transition": "immediate"
+          }
+        ]
+      }
+    },  
+    {
+      "category": "Disappearance",
+      "effectKey": "disappearance.fade.out",
+      "displayName": "Fade Out",
+      "opacityStyle": {
+        "initialAlpha": 1,
+        "steps": [
+          { "alpha": 0, "durationMs": 2000, "transition": "linear" }
+        ]
+      }
+    },
+    {
+      "category": "Disappearance",
+      "effectKey": "disappearance.flicker.out",
+      "displayName": "Flicker Out",
+      "opacityStyle": {
+        "initialAlpha": 1,
+        "steps": [
+          { "alpha": 0, "durationMs": 90, "transition": "immediate" },
+          { "alpha": 1, "durationMs": 70, "transition": "immediate" },
+          { "alpha": 0.4, "durationMs": 140, "transition": "linear" },
+          { "alpha": 0.9, "durationMs": 60, "transition": "immediate" },
+          { "alpha": 0, "durationMs": 250, "transition": "linear" }
+        ]
+      }
+    },
+    {
       "category": "Movement",
       "effectKey": "movement.speed.quantum",
       "displayName": "Quantum",
@@ -119,8 +192,8 @@
       "displayName": "Medium",
       "movementHint": "Medium",
       "movementInterpolation": {
-        "frameCount": 10,
-        "secondsPerFrame": 0.15
+        "frameCount": 3,
+        "secondsPerFrame": 0.05
       }
     },
     {
@@ -298,7 +371,16 @@
       "displayName": "Object Scale Down - Slow and Deep",
       "scaleStyle": {
         "targetScaleMultiplier": 0.5,
-        "transitionDurationMs": 5000
+        "transitionDurationMs": 3000
+      }
+    },
+    {
+      "category": "Scale",
+      "effectKey": "scale.half.immediate",
+      "displayName": "Half size",
+      "scaleStyle": {
+        "targetScaleMultiplier": 0.5,
+        "transitionDurationMs": 0
       }
     },
     {
@@ -306,8 +388,17 @@
       "effectKey": "scale.grow.slow.deep",
       "displayName": "Object Scale Up - Slow and Deep",
       "scaleStyle": {
-        "targetScaleMultiplier": 1.5,
-        "transitionDurationMs": 5000
+        "targetScaleMultiplier": 2.0,
+        "transitionDurationMs": 3000
+      }
+    },
+    {
+      "category": "Scale",
+      "effectKey": "scale.double.immediate",
+      "displayName": "Double size",
+      "scaleStyle": {
+        "targetScaleMultiplier": 2.0,
+        "transitionDurationMs": 0
       }
     },
     {
@@ -1975,6 +2066,190 @@
               "endAlpha": 0,
               "occludeByCells": true,
               "isWindBlown": true,
+              "colorBinding": {
+                "control": "Colors",
+                "mode": "transition"
+              }
+            }
+          ]
+        },
+        "imageSlots": {
+          "fragment": "fragment"
+        }
+      }
+    },
+    {
+      "category": "PointParticleEffect",
+      "effectKey": "particle.water-fountain",
+      "displayName": "water-fountain",
+      "particleEffect": {
+        "recipe": {
+          "renderingMode": "point",
+          "family": "water-fountain",
+          "lifecycle": {
+            "transitionTimeMs": 10000,
+            "removalDurationMs": null
+          },
+          "presentation": {
+            "colorChangeMode": "birth-snapshot"
+          },
+          "streams": [
+            {
+              "id": "fountain-spray",
+              "textureId": "rain-ripple",
+              "layer": "pre-light",
+              "blendMode": "normal",
+              "ratePerSecond": 18,
+              "spawn": {
+                "kind": "point",
+                "radiusPx": 1.5
+              },
+              "lifeMinSeconds": 0.55,
+              "lifeMaxSeconds": 0.9,
+              "startElevationCells": 0,
+              "endElevationCells": 0.5,
+              "velocityXMinPxPerSecond": -14,
+              "velocityXMaxPxPerSecond": 14,
+              "velocityYMinPxPerSecond": -105,
+              "velocityYMaxPxPerSecond": -65,
+              "accelerationYPxPerSecond2": 170,
+              "startWidthPx": 4,
+              "startHeightPx": 4,
+              "endWidthPx": 2,
+              "endHeightPx": 2,
+              "startColor": "#d9f5ff",
+              "endColor": "#8bc9e8",
+              "startAlpha": 0.9,
+              "endAlpha": 0.1,
+              "occludeByCells": true,
+              "colorBinding": {
+                "control": "Colors",
+                "mode": "transition"
+              }
+            },
+            {
+              "id": "fountain-surge",
+              "textureId": "rain-ripple",
+              "layer": "pre-light",
+              "blendMode": "normal",
+              "ratePerSecond": 0,
+              "surgeOnly": true,
+              "burstCount": 12,
+              "spawn": {
+                "kind": "point",
+                "radiusPx": 2
+              },
+              "lifeMinSeconds": 0.55,
+              "lifeMaxSeconds": 0.9,
+              "startElevationCells": 0,
+              "endElevationCells": 0.5,
+              "velocityXMinPxPerSecond": -14,
+              "velocityXMaxPxPerSecond": 14,
+              "velocityYMinPxPerSecond": -105,
+              "velocityYMaxPxPerSecond": -65,
+              "accelerationYPxPerSecond2": 170,
+              "startWidthPx": 4,
+              "startHeightPx": 4,
+              "endWidthPx": 2,
+              "endHeightPx": 2,
+              "startColor": "#d9f5ff",
+              "endColor": "#8bc9e8",
+              "startAlpha": 0.9,
+              "endAlpha": 0.1,
+              "occludeByCells": true,
+              "colorBinding": {
+                "control": "Colors",
+                "mode": "transition"
+              }
+            }
+          ]
+        },
+        "imageSlots": {
+          "rain-ripple": "rain-ripple"
+        }
+      }
+    },
+    {
+      "category": "PointParticleEffect",
+      "effectKey": "particle.electrical-arcing",
+      "displayName": "electrical-arcing",
+      "particleEffect": {
+        "recipe": {
+          "renderingMode": "point",
+          "family": "electrical-arcing",
+          "lifecycle": {
+            "transitionTimeMs": 10000,
+            "removalDurationMs": null
+          },
+          "presentation": {
+            "colorChangeMode": "birth-snapshot"
+          },
+          "streams": [
+            {
+              "id": "arc-pulses",
+              "textureId": "fragment",
+              "layer": "post-light",
+              "blendMode": "add",
+              "ratePerSecond": 24,
+              "spawn": {
+                "kind": "point",
+                "radiusPx": 1
+              },
+              "lifeMinSeconds": 0.12,
+              "lifeMaxSeconds": 0.3,
+              "startElevationCells": 0,
+              "endElevationCells": 0.08,
+              "velocityXMinPxPerSecond": -18,
+              "velocityXMaxPxPerSecond": 18,
+              "velocityYMinPxPerSecond": -140,
+              "velocityYMaxPxPerSecond": -80,
+              "rotationMinRadians": 0,
+              "rotationMaxRadians": 6.2831853,
+              "startWidthPx": 4,
+              "startHeightPx": 2,
+              "endWidthPx": 1,
+              "endHeightPx": 1,
+              "startColor": "#fff7b0",
+              "endColor": "#4feaff",
+              "startAlpha": 1,
+              "endAlpha": 0,
+              "occludeByCells": true,
+              "colorBinding": {
+                "control": "Colors",
+                "mode": "transition"
+              }
+            },
+            {
+              "id": "arc-surge",
+              "textureId": "fragment",
+              "layer": "post-light",
+              "blendMode": "add",
+              "ratePerSecond": 0,
+              "surgeOnly": true,
+              "burstCount": 8,
+              "spawn": {
+                "kind": "point",
+                "radiusPx": 1
+              },
+              "lifeMinSeconds": 0.12,
+              "lifeMaxSeconds": 0.3,
+              "startElevationCells": 0,
+              "endElevationCells": 0.08,
+              "velocityXMinPxPerSecond": -18,
+              "velocityXMaxPxPerSecond": 18,
+              "velocityYMinPxPerSecond": -140,
+              "velocityYMaxPxPerSecond": -80,
+              "rotationMinRadians": 0,
+              "rotationMaxRadians": 6.2831853,
+              "startWidthPx": 4,
+              "startHeightPx": 2,
+              "endWidthPx": 1,
+              "endHeightPx": 1,
+              "startColor": "#fff7b0",
+              "endColor": "#4feaff",
+              "startAlpha": 1,
+              "endAlpha": 0,
+              "occludeByCells": true,
               "colorBinding": {
                 "control": "Colors",
                 "mode": "transition"

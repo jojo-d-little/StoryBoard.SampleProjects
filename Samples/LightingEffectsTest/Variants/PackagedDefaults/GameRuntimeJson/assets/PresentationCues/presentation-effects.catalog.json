@@ -32,9 +32,15 @@
       "childCueInheritanceDefault": false
     },
     {
+      "category": "Appearance",
+      "objectCueEligible": true,
+      "childCueInheritanceEligible": true,
+      "childCueInheritanceDefault": false
+    },
+    {
       "category": "Disappearance",
       "objectCueEligible": true,
-      "childCueInheritanceEligible": false,
+      "childCueInheritanceEligible": true,
       "childCueInheritanceDefault": false
     },
     {
@@ -94,6 +100,73 @@
   ],
   "effects": [
     {
+      "category": "Appearance",
+      "effectKey": "appearance.fade.in",
+      "displayName": "Fade In",
+      "opacityStyle": {
+        "initialAlpha": 0,
+        "steps": [
+          { "alpha": 1, "durationMs": 2000, "transition": "linear" }
+        ]
+      }
+    },
+    {
+      "category": "Appearance",
+      "effectKey": "appearance.flicker.in",
+      "displayName": "Flicker In",
+      "opacityStyle": {
+        "initialAlpha": 0,
+        "steps": [
+          { "alpha": 1, "durationMs": 90, "transition": "immediate" },
+          { "alpha": 0, "durationMs": 70, "transition": "immediate" },
+          { "alpha": 0.6, "durationMs": 140, "transition": "linear" },
+          { "alpha": 0.1, "durationMs": 60, "transition": "immediate" },
+          { "alpha": 1, "durationMs": 250, "transition": "linear" }
+        ]
+      }
+    },
+    {
+      "category": "Disappearance",
+      "effectKey": "disappearance.hide.immediate",
+      "displayName": "Hide Immediately",
+      "opacityStyle": {
+        "initialAlpha": 0,
+        "steps": [
+          {
+            "alpha": 0,
+            "durationMs": 0,
+            "transition": "immediate"
+          }
+        ]
+      }
+    },  
+    {
+      "category": "Disappearance",
+      "effectKey": "disappearance.fade.out",
+      "displayName": "Fade Out",
+      "opacityStyle": {
+        "initialAlpha": 1,
+        "steps": [
+          { "alpha": 0, "durationMs": 2000, "transition": "linear" }
+        ]
+      }
+    },
+    {
+      "category": "Disappearance",
+      "effectKey": "disappearance.flicker.out",
+      "displayName": "Flicker Out",
+      "opacityStyle": {
+        "initialAlpha": 1,
+        "steps": [
+          { "alpha": 0, "durationMs": 90, "transition": "immediate" },
+          { "alpha": 1, "durationMs": 70, "transition": "immediate" },
+          { "alpha": 0.4, "durationMs": 140, "transition": "linear" },
+          { "alpha": 0.9, "durationMs": 60, "transition": "immediate" },
+          { "alpha": 0, "durationMs": 250, "transition": "linear" }
+        ]
+      }
+    },
+    {
       "category": "Movement",
       "effectKey": "movement.speed.quantum",
       "displayName": "Quantum",
@@ -119,8 +192,8 @@
       "displayName": "Medium",
       "movementHint": "Medium",
       "movementInterpolation": {
-        "frameCount": 10,
-        "secondsPerFrame": 0.15
+        "frameCount": 5,
+        "secondsPerFrame": 0.1
       }
     },
     {
@@ -298,7 +371,16 @@
       "displayName": "Object Scale Down - Slow and Deep",
       "scaleStyle": {
         "targetScaleMultiplier": 0.5,
-        "transitionDurationMs": 5000
+        "transitionDurationMs": 3000
+      }
+    },
+    {
+      "category": "Scale",
+      "effectKey": "scale.half.immediate",
+      "displayName": "Half size",
+      "scaleStyle": {
+        "targetScaleMultiplier": 0.5,
+        "transitionDurationMs": 0
       }
     },
     {
@@ -306,8 +388,17 @@
       "effectKey": "scale.grow.slow.deep",
       "displayName": "Object Scale Up - Slow and Deep",
       "scaleStyle": {
-        "targetScaleMultiplier": 1.5,
-        "transitionDurationMs": 5000
+        "targetScaleMultiplier": 2.0,
+        "transitionDurationMs": 3000
+      }
+    },
+    {
+      "category": "Scale",
+      "effectKey": "scale.double.immediate",
+      "displayName": "Double size",
+      "scaleStyle": {
+        "targetScaleMultiplier": 2.0,
+        "transitionDurationMs": 0
       }
     },
     {

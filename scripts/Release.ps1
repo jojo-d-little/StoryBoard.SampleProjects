@@ -1,6 +1,6 @@
 [CmdletBinding()]
 param(
-    [Parameter(Mandatory = $true, Position = 0)]
+    [Parameter(Position = 0)]
     [ValidateSet('SampleProjects', 'SourceAssets')]
     [string]$Package,
     [Parameter(Position = 1)]
@@ -12,6 +12,20 @@ Set-StrictMode -Version Latest
 $ErrorActionPreference = 'Stop'
 $root = (Resolve-Path (Join-Path $PSScriptRoot '..')).Path
 Set-Location $root
+
+if (-not $Package) {
+    $packageChoices = [System.Management.Automation.Host.ChoiceDescription[]]@(
+        [System.Management.Automation.Host.ChoiceDescription]::new('SampleProjects (&P)', 'Release the StoryBoard.SampleProjects package.'),
+        [System.Management.Automation.Host.ChoiceDescription]::new('SourceAssets (&A)', 'Release the StoryBoard.SourceAssets package.')
+    )
+    $selectedPackage = $Host.UI.PromptForChoice(
+        'Select package',
+        'Which package do you want to release?',
+        $packageChoices,
+        0)
+    $Package = @('SampleProjects', 'SourceAssets')[$selectedPackage]
+}
+
 $project = if ($Package -eq 'SampleProjects') { 'StoryBoard.SampleProjects.csproj' } else { 'StoryBoard.SourceAssets.csproj' }
 
 function Invoke-Step([string]$Name, [scriptblock]$Action) {

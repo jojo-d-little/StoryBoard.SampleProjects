@@ -1,10 +1,10 @@
-Validation report generated: 2026-07-15 06:36:34
+Validation report generated: 2026-11-12 16:43:46
 Project: RoomDesigner1
 ExecutionKind: WholeProject
 RootScopePath: Global
 IncludeDescendants: True
-CandidateNodeCount: 49
-ExecutedRules: 33
+CandidateNodeCount: 54
+ExecutedRules: 86
 SkippedRules: 0
 StoppedEarly: False
 RemainingIssueCountAtStop: 0
@@ -14,4 +14,5 @@ RemainingRuleCountAtStop: 0
 SkippedRuleId	SkipReason	SkipDetail
 
 RuleId	Severity	Path	Description	Hint
-IMG-001	Warning	Global / Object Templates / BasicDoor	object image variant 'Open' (full): source image exists but exported fallback image is missing.	Run clean export to materialize current image assets.
+TRV-SPAWN-001	Error	Global / New Planet / New Country / New Area / Room/OpeningRoom[d43dc3ad884f4ec1bc33b95af7f03554] / TraversalConnection[f8b4d05615374d6a9bad5116b1e46713]	room is missing a spawn point for incoming traversal 'f8b4d056-1537-4d6a-9bad-5116b1e46713'.	Add a spawn point associated with this traversal connection.
+TRV-SPAWN-001	Error	Global / New Planet / New Country / New Area / Room/OtherRoom[df4a2dd7dd204bdbae1470e106044f08] / TraversalConnection[f8b4d05615374d6a9bad5116b1e46713]	room is missing a spawn point for incoming traversal 'f8b4d056-1537-4d6a-9bad-5116b1e46713'.	Add a spawn point associated with this traversal connection.
