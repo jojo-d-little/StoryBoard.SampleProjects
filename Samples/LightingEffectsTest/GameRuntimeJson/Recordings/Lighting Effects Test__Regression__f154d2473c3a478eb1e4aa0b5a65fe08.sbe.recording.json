@@ -140,7 +140,7 @@
               "scale": 1,
               "additionalSituationalScale": 1
             },
-            "renderZOrder": 11003,
+            "renderZOrder": 10100,
             "imageTransparency": 0,
             "spatialFootprint": {
               "cellX": 14,
@@ -186,7 +186,7 @@
               "scale": 0.17,
               "additionalSituationalScale": 1
             },
-            "renderZOrder": 11002,
+            "renderZOrder": 10200,
             "imageTransparency": 0,
             "spatialFootprint": {
               "cellX": 13,
@@ -223,7 +223,7 @@
               "scale": 0.14,
               "additionalSituationalScale": 1
             },
-            "renderZOrder": 11001,
+            "renderZOrder": 10300,
             "imageTransparency": 0,
             "spatialFootprint": {
               "cellX": 10,
@@ -826,7 +826,7 @@
                   "scale": 1,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11003,
+                "renderZOrder": 10100,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 14,
@@ -2404,7 +2404,7 @@
                   "scale": 1,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11003,
+                "renderZOrder": 10100,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 14,
@@ -3417,7 +3417,7 @@
                   "scale": 1,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11003,
+                "renderZOrder": 10100,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 14,
@@ -4549,7 +4549,7 @@
                   "scale": 0.14,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11001,
+                "renderZOrder": 10300,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 19,
@@ -7135,7 +7135,7 @@
                   "scale": 0.14,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11001,
+                "renderZOrder": 10300,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 19,
@@ -7772,7 +7772,7 @@
                   "scale": 0.14,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11001,
+                "renderZOrder": 10300,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 19,
@@ -10392,7 +10392,7 @@
                   "scale": 0.14,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11001,
+                "renderZOrder": 10300,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 0,
@@ -11307,7 +11307,7 @@
                   "scale": 0.12,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 10001,
+                "renderZOrder": 10700,
                 "imageTransparency": 0,
                 "pointLight": {
                   "x": 540,
@@ -11373,7 +11373,7 @@
                   "scale": 0.12,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11003,
+                "renderZOrder": 11100,
                 "imageTransparency": 0,
                 "pointLight": {
                   "x": 340,
@@ -11445,7 +11445,7 @@
                   "scale": 0.14,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11003,
+                "renderZOrder": 10300,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 0,
@@ -11518,7 +11518,7 @@
                   "scale": 1,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11005,
+                "renderZOrder": 11200,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 7,
@@ -11565,7 +11565,7 @@
                   "scale": 0.17,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11002,
+                "renderZOrder": 10800,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 6,
@@ -12084,7 +12084,7 @@
                   "scale": 0.24,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11004,
+                "renderZOrder": 10400,
                 "imageTransparency": 0,
                 "pointLight": {
                   "x": 640,
@@ -12152,7 +12152,7 @@
                   "scale": 0.85,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11002,
+                "renderZOrder": 10900,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 5,
@@ -12187,7 +12187,7 @@
                   "scale": 0.32,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11004,
+                "renderZOrder": 11300,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 10,
@@ -12222,7 +12222,7 @@
                   "scale": 0.28,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11007,
+                "renderZOrder": 10600,
                 "imageTransparency": 0,
                 "pointLight": {
                   "x": 160,
@@ -12292,7 +12292,7 @@
                   "scale": 0.34,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11005,
+                "renderZOrder": 11000,
                 "imageTransparency": 0,
                 "pointLight": {
                   "x": 440,
@@ -12366,7 +12366,7 @@
                   "scale": 0.3,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11003,
+                "renderZOrder": 10500,
                 "imageTransparency": 0,
                 "pointLight": {
                   "x": 160,
@@ -12573,7 +12573,7 @@
                   "scale": 0.85,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11002,
+                "renderZOrder": 10900,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 5,
@@ -12646,7 +12646,7 @@
                   "scale": 0.34,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11005,
+                "renderZOrder": 11000,
                 "imageTransparency": 0,
                 "pointLight": {
                   "x": 440,
@@ -12795,7 +12795,7 @@
                   "scale": 0.3,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11003,
+                "renderZOrder": 10500,
                 "imageTransparency": 0,
                 "pointLight": {
                   "x": 160,
@@ -13056,7 +13056,7 @@
                   "scale": 0.85,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11002,
+                "renderZOrder": 10900,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 5,
@@ -13140,7 +13140,7 @@
                   "scale": 0.3,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11003,
+                "renderZOrder": 10500,
                 "imageTransparency": 0,
                 "pointLight": {
                   "x": 160,
@@ -13407,7 +13407,7 @@
                   "scale": 0.85,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11002,
+                "renderZOrder": 10900,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 5,
@@ -13499,7 +13499,7 @@
                   "scale": 0.32,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11004,
+                "renderZOrder": 11300,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 10,
@@ -13572,7 +13572,7 @@
                   "scale": 0.3,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11003,
+                "renderZOrder": 10500,
                 "imageTransparency": 0,
                 "pointLight": {
                   "x": 160,
@@ -13874,7 +13874,7 @@
                   "scale": 0.85,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11002,
+                "renderZOrder": 10900,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 5,
@@ -13976,7 +13976,7 @@
                   "scale": 0.32,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11004,
+                "renderZOrder": 11300,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 10,
@@ -14060,7 +14060,7 @@
                   "scale": 0.3,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11003,
+                "renderZOrder": 10500,
                 "imageTransparency": 0,
                 "pointLight": {
                   "x": 160,
@@ -14387,7 +14387,7 @@
                   "scale": 0.32,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11004,
+                "renderZOrder": 11300,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 10,
@@ -14721,13 +14721,13 @@
                   "movementSegments": [
                     {
                       "objectId": "30b619aa-9884-4537-a9b3-9993692d7f44",
-                      "coordinationId": "2e6c3190-cb1f-4660-b89d-7860ef922669",
+                      "coordinationId": "fe52289a-e9b2-4e60-bd4c-a6b8288f0db7",
                       "segmentIndex": 0,
                       "kind": "Translation",
                       "sourceRoomId": "a0361dc6-c6f0-4e14-b9bd-7bd812f7bbb4",
                       "destinationRoomId": "a0361dc6-c6f0-4e14-b9bd-7bd812f7bbb4",
                       "startOffsetMs": 0,
-                      "durationMs": 5000,
+                      "durationMs": 2500,
                       "fromRenderableImage": {
                         "imagePath": "assets/images/_shared/4b5972442ccdde319218920f3c46673d9c3b0a0287f6d9c0ed5afa2f601ee843__BrownCrate.png",
                         "anchorX": 200,
@@ -14735,6 +14735,41 @@
                         "iconOffsetX": 0,
                         "iconOffsetY": 0,
                         "x": 200,
+                        "y": 160,
+                        "rotationDegrees": 0,
+                        "scale": 0.85,
+                        "additionalSituationalScale": 1
+                      },
+                      "toRenderableImage": {
+                        "imagePath": "assets/images/_shared/4b5972442ccdde319218920f3c46673d9c3b0a0287f6d9c0ed5afa2f601ee843__BrownCrate.png",
+                        "anchorX": 240,
+                        "anchorY": 160,
+                        "iconOffsetX": 0,
+                        "iconOffsetY": 0,
+                        "x": 240,
+                        "y": 160,
+                        "rotationDegrees": 0,
+                        "scale": 0.85,
+                        "additionalSituationalScale": 1
+                      },
+                      "toRenderZOrder": 10900
+                    },
+                    {
+                      "objectId": "30b619aa-9884-4537-a9b3-9993692d7f44",
+                      "coordinationId": "fe52289a-e9b2-4e60-bd4c-a6b8288f0db7",
+                      "segmentIndex": 1,
+                      "kind": "Translation",
+                      "sourceRoomId": "a0361dc6-c6f0-4e14-b9bd-7bd812f7bbb4",
+                      "destinationRoomId": "a0361dc6-c6f0-4e14-b9bd-7bd812f7bbb4",
+                      "startOffsetMs": 2500,
+                      "durationMs": 2500,
+                      "fromRenderableImage": {
+                        "imagePath": "assets/images/_shared/4b5972442ccdde319218920f3c46673d9c3b0a0287f6d9c0ed5afa2f601ee843__BrownCrate.png",
+                        "anchorX": 240,
+                        "anchorY": 160,
+                        "iconOffsetX": 0,
+                        "iconOffsetY": 0,
+                        "x": 240,
                         "y": 160,
                         "rotationDegrees": 0,
                         "scale": 0.85,
@@ -14751,7 +14786,8 @@
                         "rotationDegrees": 0,
                         "scale": 0.85,
                         "additionalSituationalScale": 1
-                      }
+                      },
+                      "toRenderZOrder": 11300
                     }
                   ]
                 }
@@ -14882,13 +14918,13 @@
                   "movementSegments": [
                     {
                       "objectId": "35f74aee-8152-43cc-a225-0d5aa9782038",
-                      "coordinationId": "2e6c3190-cb1f-4660-b89d-7860ef922669",
+                      "coordinationId": "fe52289a-e9b2-4e60-bd4c-a6b8288f0db7",
                       "segmentIndex": 0,
                       "kind": "Translation",
                       "sourceRoomId": "a0361dc6-c6f0-4e14-b9bd-7bd812f7bbb4",
                       "destinationRoomId": "a0361dc6-c6f0-4e14-b9bd-7bd812f7bbb4",
                       "startOffsetMs": 0,
-                      "durationMs": 5000,
+                      "durationMs": 2500,
                       "fromRenderableImage": {
                         "imagePath": "assets/images/_shared/79ab4012207fd41a20085de8d4e3c7df45d87c8d101e76ca9551a737fa8d519d__BlueCrate.png",
                         "anchorX": 400,
@@ -14896,6 +14932,41 @@
                         "iconOffsetX": 0,
                         "iconOffsetY": 0,
                         "x": 400,
+                        "y": 280,
+                        "rotationDegrees": 0,
+                        "scale": 0.32,
+                        "additionalSituationalScale": 1
+                      },
+                      "toRenderableImage": {
+                        "imagePath": "assets/images/_shared/79ab4012207fd41a20085de8d4e3c7df45d87c8d101e76ca9551a737fa8d519d__BlueCrate.png",
+                        "anchorX": 440,
+                        "anchorY": 280,
+                        "iconOffsetX": 0,
+                        "iconOffsetY": 0,
+                        "x": 440,
+                        "y": 280,
+                        "rotationDegrees": 0,
+                        "scale": 0.32,
+                        "additionalSituationalScale": 1
+                      },
+                      "toRenderZOrder": 10833
+                    },
+                    {
+                      "objectId": "35f74aee-8152-43cc-a225-0d5aa9782038",
+                      "coordinationId": "fe52289a-e9b2-4e60-bd4c-a6b8288f0db7",
+                      "segmentIndex": 1,
+                      "kind": "Translation",
+                      "sourceRoomId": "a0361dc6-c6f0-4e14-b9bd-7bd812f7bbb4",
+                      "destinationRoomId": "a0361dc6-c6f0-4e14-b9bd-7bd812f7bbb4",
+                      "startOffsetMs": 2500,
+                      "durationMs": 2500,
+                      "fromRenderableImage": {
+                        "imagePath": "assets/images/_shared/79ab4012207fd41a20085de8d4e3c7df45d87c8d101e76ca9551a737fa8d519d__BlueCrate.png",
+                        "anchorX": 440,
+                        "anchorY": 280,
+                        "iconOffsetX": 0,
+                        "iconOffsetY": 0,
+                        "x": 440,
                         "y": 280,
                         "rotationDegrees": 0,
                         "scale": 0.32,
@@ -14912,7 +14983,8 @@
                         "rotationDegrees": 0,
                         "scale": 0.32,
                         "additionalSituationalScale": 1
-                      }
+                      },
+                      "toRenderZOrder": 10950
                     }
                   ]
                 }
@@ -14937,7 +15009,7 @@
                   "scale": 0.28,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11007,
+                "renderZOrder": 10733,
                 "imageTransparency": 0,
                 "pointLight": {
                   "x": 240,
@@ -15067,13 +15139,13 @@
                   "movementSegments": [
                     {
                       "objectId": "41d361b2-e1a0-444b-a67e-a1238359e98f",
-                      "coordinationId": "2e6c3190-cb1f-4660-b89d-7860ef922669",
+                      "coordinationId": "fe52289a-e9b2-4e60-bd4c-a6b8288f0db7",
                       "segmentIndex": 0,
                       "kind": "Translation",
                       "sourceRoomId": "a0361dc6-c6f0-4e14-b9bd-7bd812f7bbb4",
                       "destinationRoomId": "a0361dc6-c6f0-4e14-b9bd-7bd812f7bbb4",
                       "startOffsetMs": 0,
-                      "durationMs": 5000,
+                      "durationMs": 2500,
                       "fromRenderableImage": {
                         "imagePath": "assets/images/_shared/098f06e0eab0ba865149b06bfec512b138185b5d9b93fb91963eb661791e4f65__WhiteCrate.png",
                         "anchorX": 120,
@@ -15081,6 +15153,41 @@
                         "iconOffsetX": 0,
                         "iconOffsetY": 0,
                         "x": 120,
+                        "y": 280,
+                        "rotationDegrees": 0,
+                        "scale": 0.28,
+                        "additionalSituationalScale": 1
+                      },
+                      "toRenderableImage": {
+                        "imagePath": "assets/images/_shared/098f06e0eab0ba865149b06bfec512b138185b5d9b93fb91963eb661791e4f65__WhiteCrate.png",
+                        "anchorX": 160,
+                        "anchorY": 280,
+                        "iconOffsetX": 0,
+                        "iconOffsetY": 0,
+                        "x": 160,
+                        "y": 280,
+                        "rotationDegrees": 0,
+                        "scale": 0.28,
+                        "additionalSituationalScale": 1
+                      },
+                      "toRenderZOrder": 10733
+                    },
+                    {
+                      "objectId": "41d361b2-e1a0-444b-a67e-a1238359e98f",
+                      "coordinationId": "fe52289a-e9b2-4e60-bd4c-a6b8288f0db7",
+                      "segmentIndex": 1,
+                      "kind": "Translation",
+                      "sourceRoomId": "a0361dc6-c6f0-4e14-b9bd-7bd812f7bbb4",
+                      "destinationRoomId": "a0361dc6-c6f0-4e14-b9bd-7bd812f7bbb4",
+                      "startOffsetMs": 2500,
+                      "durationMs": 2500,
+                      "fromRenderableImage": {
+                        "imagePath": "assets/images/_shared/098f06e0eab0ba865149b06bfec512b138185b5d9b93fb91963eb661791e4f65__WhiteCrate.png",
+                        "anchorX": 160,
+                        "anchorY": 280,
+                        "iconOffsetX": 0,
+                        "iconOffsetY": 0,
+                        "x": 160,
                         "y": 280,
                         "rotationDegrees": 0,
                         "scale": 0.28,
@@ -15097,7 +15204,8 @@
                         "rotationDegrees": 0,
                         "scale": 0.28,
                         "additionalSituationalScale": 1
-                      }
+                      },
+                      "toRenderZOrder": 10733
                     }
                   ]
                 }
@@ -15286,13 +15394,13 @@
                   "movementSegments": [
                     {
                       "objectId": "82eca341-f806-4980-ae54-02e2e00d9d75",
-                      "coordinationId": "2e6c3190-cb1f-4660-b89d-7860ef922669",
+                      "coordinationId": "fe52289a-e9b2-4e60-bd4c-a6b8288f0db7",
                       "segmentIndex": 0,
                       "kind": "Translation",
                       "sourceRoomId": "a0361dc6-c6f0-4e14-b9bd-7bd812f7bbb4",
                       "destinationRoomId": "a0361dc6-c6f0-4e14-b9bd-7bd812f7bbb4",
                       "startOffsetMs": 0,
-                      "durationMs": 5000,
+                      "durationMs": 2500,
                       "fromRenderableImage": {
                         "imagePath": "assets/images/_shared/b4a70f05a6e0161a2524d684fe1a4ec3fc231cf8d1702f4a81fb69f275751621__GreenCrate.png",
                         "anchorX": 400,
@@ -15302,6 +15410,45 @@
                         "situationalScalePivotOffsetXPx": -100,
                         "situationalScalePivotOffsetYPx": 100,
                         "x": 400,
+                        "y": 160,
+                        "rotationDegrees": 0,
+                        "scale": 0.34,
+                        "additionalSituationalScale": 1
+                      },
+                      "toRenderableImage": {
+                        "imagePath": "assets/images/_shared/b4a70f05a6e0161a2524d684fe1a4ec3fc231cf8d1702f4a81fb69f275751621__GreenCrate.png",
+                        "anchorX": 440,
+                        "anchorY": 160,
+                        "iconOffsetX": 0,
+                        "iconOffsetY": 0,
+                        "situationalScalePivotOffsetXPx": -100,
+                        "situationalScalePivotOffsetYPx": 100,
+                        "x": 440,
+                        "y": 160,
+                        "rotationDegrees": 0,
+                        "scale": 0.34,
+                        "additionalSituationalScale": 1
+                      },
+                      "toRenderZOrder": 10766
+                    },
+                    {
+                      "objectId": "82eca341-f806-4980-ae54-02e2e00d9d75",
+                      "coordinationId": "fe52289a-e9b2-4e60-bd4c-a6b8288f0db7",
+                      "segmentIndex": 1,
+                      "kind": "Translation",
+                      "sourceRoomId": "a0361dc6-c6f0-4e14-b9bd-7bd812f7bbb4",
+                      "destinationRoomId": "a0361dc6-c6f0-4e14-b9bd-7bd812f7bbb4",
+                      "startOffsetMs": 2500,
+                      "durationMs": 2500,
+                      "fromRenderableImage": {
+                        "imagePath": "assets/images/_shared/b4a70f05a6e0161a2524d684fe1a4ec3fc231cf8d1702f4a81fb69f275751621__GreenCrate.png",
+                        "anchorX": 440,
+                        "anchorY": 160,
+                        "iconOffsetX": 0,
+                        "iconOffsetY": 0,
+                        "situationalScalePivotOffsetXPx": -100,
+                        "situationalScalePivotOffsetYPx": 100,
+                        "x": 440,
                         "y": 160,
                         "rotationDegrees": 0,
                         "scale": 0.34,
@@ -15320,7 +15467,8 @@
                         "rotationDegrees": 0,
                         "scale": 0.34,
                         "additionalSituationalScale": 1
-                      }
+                      },
+                      "toRenderZOrder": 10766
                     }
                   ]
                 }
@@ -15531,13 +15679,13 @@
                   "movementSegments": [
                     {
                       "objectId": "e2049287-531a-4531-ade4-46b0912f557b",
-                      "coordinationId": "2e6c3190-cb1f-4660-b89d-7860ef922669",
+                      "coordinationId": "fe52289a-e9b2-4e60-bd4c-a6b8288f0db7",
                       "segmentIndex": 0,
                       "kind": "Translation",
                       "sourceRoomId": "a0361dc6-c6f0-4e14-b9bd-7bd812f7bbb4",
                       "destinationRoomId": "a0361dc6-c6f0-4e14-b9bd-7bd812f7bbb4",
                       "startOffsetMs": 0,
-                      "durationMs": 5000,
+                      "durationMs": 2500,
                       "fromRenderableImage": {
                         "imagePath": "assets/images/_shared/65301ec3f7e79a20b431e06d0c548b5a2f3c5aac78d92deeef4fe81cda604746__RedCrate.png",
                         "anchorX": 120,
@@ -15547,6 +15695,45 @@
                         "situationalScalePivotOffsetXPx": 180,
                         "situationalScalePivotOffsetYPx": 100,
                         "x": 120,
+                        "y": 160,
+                        "rotationDegrees": 0,
+                        "scale": 0.3,
+                        "additionalSituationalScale": 1
+                      },
+                      "toRenderableImage": {
+                        "imagePath": "assets/images/_shared/65301ec3f7e79a20b431e06d0c548b5a2f3c5aac78d92deeef4fe81cda604746__RedCrate.png",
+                        "anchorX": 160,
+                        "anchorY": 160,
+                        "iconOffsetX": 0,
+                        "iconOffsetY": 0,
+                        "situationalScalePivotOffsetXPx": 180,
+                        "situationalScalePivotOffsetYPx": 100,
+                        "x": 160,
+                        "y": 160,
+                        "rotationDegrees": 0,
+                        "scale": 0.3,
+                        "additionalSituationalScale": 1
+                      },
+                      "toRenderZOrder": 10500
+                    },
+                    {
+                      "objectId": "e2049287-531a-4531-ade4-46b0912f557b",
+                      "coordinationId": "fe52289a-e9b2-4e60-bd4c-a6b8288f0db7",
+                      "segmentIndex": 1,
+                      "kind": "Translation",
+                      "sourceRoomId": "a0361dc6-c6f0-4e14-b9bd-7bd812f7bbb4",
+                      "destinationRoomId": "a0361dc6-c6f0-4e14-b9bd-7bd812f7bbb4",
+                      "startOffsetMs": 2500,
+                      "durationMs": 2500,
+                      "fromRenderableImage": {
+                        "imagePath": "assets/images/_shared/65301ec3f7e79a20b431e06d0c548b5a2f3c5aac78d92deeef4fe81cda604746__RedCrate.png",
+                        "anchorX": 160,
+                        "anchorY": 160,
+                        "iconOffsetX": 0,
+                        "iconOffsetY": 0,
+                        "situationalScalePivotOffsetXPx": 180,
+                        "situationalScalePivotOffsetYPx": 100,
+                        "x": 160,
                         "y": 160,
                         "rotationDegrees": 0,
                         "scale": 0.3,
@@ -15565,7 +15752,8 @@
                         "rotationDegrees": 0,
                         "scale": 0.3,
                         "additionalSituationalScale": 1
-                      }
+                      },
+                      "toRenderZOrder": 10500
                     }
                   ]
                 }
@@ -15782,7 +15970,7 @@
                   "scale": 0.85,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11002,
+                "renderZOrder": 11300,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 7,
@@ -15899,7 +16087,7 @@
                   "scale": 0.32,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11004,
+                "renderZOrder": 10950,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 12,
@@ -16008,7 +16196,7 @@
                   "scale": 0.34,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11005,
+                "renderZOrder": 10766,
                 "imageTransparency": 0,
                 "pointLight": {
                   "x": 520,
@@ -16173,7 +16361,7 @@
                   "scale": 0.3,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11003,
+                "renderZOrder": 10500,
                 "imageTransparency": 0,
                 "pointLight": {
                   "x": 240,
@@ -16528,7 +16716,7 @@
                   "scale": 0.85,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11002,
+                "renderZOrder": 11300,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 7,
@@ -16630,7 +16818,7 @@
                   "scale": 0.32,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11004,
+                "renderZOrder": 10950,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 12,
@@ -16724,7 +16912,7 @@
                   "scale": 0.3,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11003,
+                "renderZOrder": 10500,
                 "imageTransparency": 0,
                 "pointLight": {
                   "x": 240,
@@ -17041,7 +17229,7 @@
                   "scale": 0.85,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11002,
+                "renderZOrder": 11300,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 7,
@@ -17122,7 +17310,7 @@
                   "scale": 0.32,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11004,
+                "renderZOrder": 10950,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 12,
@@ -17206,7 +17394,7 @@
                   "scale": 0.34,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11005,
+                "renderZOrder": 10766,
                 "imageTransparency": 0,
                 "pointLight": {
                   "x": 520,
@@ -17355,7 +17543,7 @@
                   "scale": 0.3,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11003,
+                "renderZOrder": 10500,
                 "imageTransparency": 0,
                 "pointLight": {
                   "x": 240,
@@ -17623,7 +17811,7 @@
                   "scale": 0.32,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11004,
+                "renderZOrder": 10950,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 12,
@@ -18759,7 +18947,7 @@
                   "scale": 0.12,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11019,
+                "renderZOrder": 10500,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 4,
@@ -18944,7 +19132,7 @@
                   "scale": 0.14,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11001,
+                "renderZOrder": 10300,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 0,
@@ -19089,7 +19277,7 @@
                   "scale": 0.12,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11018,
+                "renderZOrder": 10600,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 15,
@@ -19144,7 +19332,7 @@
                   "scale": 0.12,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11020,
+                "renderZOrder": 10900,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 8,
@@ -19191,7 +19379,7 @@
                   "scale": 0.12,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11014,
+                "renderZOrder": 10400,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 3,
@@ -19233,7 +19421,7 @@
                   "scale": 0.12,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11017,
+                "renderZOrder": 10800,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 12,
@@ -19280,7 +19468,7 @@
                   "scale": 0.12,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11015,
+                "renderZOrder": 10700,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 6,
@@ -19343,7 +19531,7 @@
                   "scale": 0.12,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11016,
+                "renderZOrder": 11000,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 9,
@@ -19684,7 +19872,7 @@
                   "scale": 0.12,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11016,
+                "renderZOrder": 11000,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 9,
@@ -19887,7 +20075,7 @@
                   "scale": 0.12,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11016,
+                "renderZOrder": 11000,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 9,
@@ -20090,7 +20278,7 @@
                   "scale": 0.12,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11017,
+                "renderZOrder": 10800,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 12,
@@ -20261,7 +20449,7 @@
                   "scale": 0.12,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11018,
+                "renderZOrder": 10600,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 15,
@@ -20939,7 +21127,7 @@
                   "scale": 0.12,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11019,
+                "renderZOrder": 10500,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 4,
@@ -22064,7 +22252,7 @@
                   "scale": 0.12,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11019,
+                "renderZOrder": 10500,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 4,
@@ -23622,7 +23810,7 @@
                   "scale": 0.17,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11002,
+                "renderZOrder": 10400,
                 "imageTransparency": 0,
                 "pointLight": {
                   "x": 596,
@@ -23703,7 +23891,7 @@
                   "scale": 1,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11003,
+                "renderZOrder": 10500,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 14,
@@ -23801,7 +23989,7 @@
                   "scale": 0.17,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11002,
+                "renderZOrder": 10800,
                 "imageTransparency": 0,
                 "pointLight": {
                   "x": 407,
@@ -23878,7 +24066,7 @@
                   "scale": 0.12,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11002,
+                "renderZOrder": 11000,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 12,
@@ -23916,7 +24104,7 @@
                   "scale": 0.14,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11004,
+                "renderZOrder": 10300,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 0,
@@ -23989,7 +24177,7 @@
                   "scale": 1,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11003,
+                "renderZOrder": 10600,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 5,
@@ -24357,7 +24545,7 @@
                   "scale": 0.17,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11002,
+                "renderZOrder": 10700,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 5,
@@ -24421,7 +24609,7 @@
                   "scale": 1,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11003,
+                "renderZOrder": 10900,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 10,
@@ -24715,7 +24903,7 @@
                   "scale": 0.17,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11002,
+                "renderZOrder": 10400,
                 "imageTransparency": 0,
                 "pointLight": {
                   "x": 676,
@@ -24908,7 +25096,8 @@
                         "rotationDegrees": 0,
                         "scale": 0.17,
                         "additionalSituationalScale": 1
-                      }
+                      },
+                      "toRenderZOrder": 10400
                     }
                   ]
                 }
@@ -24935,7 +25124,7 @@
                   "scale": 1,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11003,
+                "renderZOrder": 10500,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 16,
@@ -25078,7 +25267,8 @@
                         "rotationDegrees": 0,
                         "scale": 1,
                         "additionalSituationalScale": 1
-                      }
+                      },
+                      "toRenderZOrder": 10500
                     }
                   ]
                 }
@@ -25939,7 +26129,7 @@
                   "scale": 0.14,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11001,
+                "renderZOrder": 10300,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 0,
@@ -28841,7 +29031,7 @@
                   "scale": 0.17,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11002,
+                "renderZOrder": 10600,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 9,
@@ -28885,7 +29075,7 @@
                   "scale": 1,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11003,
+                "renderZOrder": 10700,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 10,
@@ -28936,7 +29126,7 @@
                   "scale": 0.14,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11003,
+                "renderZOrder": 10300,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 0,
@@ -29009,7 +29199,7 @@
                   "scale": 1,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11003,
+                "renderZOrder": 10400,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 13,
@@ -29060,7 +29250,7 @@
                   "scale": 0.17,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11002,
+                "renderZOrder": 10500,
                 "imageTransparency": 0,
                 "pointLight": {
                   "x": 500,
@@ -30010,7 +30200,7 @@
                   "scale": 0.17,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11002,
+                "renderZOrder": 10600,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 12,
@@ -30052,7 +30242,7 @@
                   "scale": 0.17,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11002,
+                "renderZOrder": 10800,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 8,
@@ -30094,7 +30284,7 @@
                   "scale": 0.17,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11002,
+                "renderZOrder": 10400,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 4,
@@ -30136,7 +30326,7 @@
                   "scale": 0.14,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11001,
+                "renderZOrder": 10300,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 0,
@@ -30260,7 +30450,7 @@
                   "scale": 0.17,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11002,
+                "renderZOrder": 10700,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 12,
@@ -30302,7 +30492,7 @@
                   "scale": 0.17,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11002,
+                "renderZOrder": 10500,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 4,
@@ -31173,7 +31363,8 @@
                         "rotationDegrees": 0,
                         "scale": 0.17,
                         "additionalSituationalScale": 1
-                      }
+                      },
+                      "toRenderZOrder": 10550
                     }
                   ]
                 }
@@ -31276,7 +31467,7 @@
                   "scale": 0.17,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11002,
+                "renderZOrder": 10550,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 6,
@@ -32282,7 +32473,7 @@
                   "scale": 0.17,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11002,
+                "renderZOrder": 10600,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 9,
@@ -32326,7 +32517,7 @@
                   "scale": 1,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11003,
+                "renderZOrder": 10700,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 10,
@@ -32503,7 +32694,7 @@
                   "scale": 0.14,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11003,
+                "renderZOrder": 10300,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 0,
@@ -32576,7 +32767,7 @@
                   "scale": 1,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11003,
+                "renderZOrder": 10400,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 13,
@@ -32711,7 +32902,7 @@
                   "scale": 0.17,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11002,
+                "renderZOrder": 10500,
                 "imageTransparency": 0,
                 "pointLight": {
                   "x": 500,
@@ -33513,7 +33704,7 @@
                   "scale": 0.14,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11001,
+                "renderZOrder": 10300,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 0,
@@ -34556,7 +34747,7 @@
                   "scale": 0.17,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11002,
+                "renderZOrder": 10500,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 4,
@@ -34619,7 +34810,7 @@
                   "scale": 0.17,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11002,
+                "renderZOrder": 10700,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 10,
@@ -34682,7 +34873,7 @@
                   "scale": 0.17,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11002,
+                "renderZOrder": 10400,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 16,
@@ -34745,7 +34936,7 @@
                   "scale": 0.14,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11001,
+                "renderZOrder": 10300,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 0,
@@ -34816,7 +35007,7 @@
                   "scale": 0.17,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11002,
+                "renderZOrder": 10600,
                 "imageTransparency": 0,
                 "pointLight": {
                   "x": 500,
@@ -35010,7 +35201,7 @@
                   "scale": 0.17,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11002,
+                "renderZOrder": 10500,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 4,
@@ -35131,7 +35322,7 @@
                   "scale": 0.17,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11002,
+                "renderZOrder": 10700,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 10,
@@ -35252,7 +35443,7 @@
                   "scale": 0.17,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11002,
+                "renderZOrder": 10400,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 16,
@@ -35479,7 +35670,7 @@
                   "scale": 0.17,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11002,
+                "renderZOrder": 10700,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 10,
@@ -37475,7 +37666,7 @@
                   "scale": 0.14,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11001,
+                "renderZOrder": 10300,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 19,
@@ -41863,7 +42054,7 @@
                   "scale": 0.14,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11001,
+                "renderZOrder": 10300,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 19,
@@ -41934,7 +42125,7 @@
                   "scale": 0.17,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11002,
+                "renderZOrder": 10400,
                 "imageTransparency": 0,
                 "pointLight": {
                   "x": 327,
@@ -43869,7 +44060,7 @@
                   "scale": 0.12,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11010,
+                "renderZOrder": 10400,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 4,
@@ -43916,7 +44107,7 @@
                   "scale": 0.14,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11001,
+                "renderZOrder": 10300,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 19,
@@ -43987,7 +44178,7 @@
                   "scale": 0.12,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11011,
+                "renderZOrder": 10500,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 14,
@@ -44111,7 +44302,7 @@
                   "scale": 0.12,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11012,
+                "renderZOrder": 10600,
                 "imageTransparency": 0,
                 "pointLight": {
                   "x": 380,
@@ -44163,7 +44354,7 @@
                   "scale": 0.12,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11013,
+                "renderZOrder": 10700,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 9,
@@ -44969,7 +45160,7 @@
                   "scale": 0.17,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11002,
+                "renderZOrder": 10400,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 4,
@@ -45011,7 +45202,7 @@
                   "scale": 0.17,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11002,
+                "renderZOrder": 10500,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 15,
@@ -45053,7 +45244,7 @@
                   "scale": 0.17,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11002,
+                "renderZOrder": 10600,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 7,
@@ -45142,7 +45333,7 @@
                   "scale": 0.14,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11005,
+                "renderZOrder": 10300,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 19,
@@ -45213,7 +45404,7 @@
                   "scale": 0.17,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11002,
+                "renderZOrder": 10700,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 11,
@@ -45555,7 +45746,7 @@
                   "scale": 0.17,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11002,
+                "renderZOrder": 10400,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 4,
@@ -45716,7 +45907,7 @@
                   "scale": 0.17,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11002,
+                "renderZOrder": 10400,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 4,
@@ -46550,7 +46741,7 @@
                   "scale": 1,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11003,
+                "renderZOrder": 10100,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 14,
@@ -46685,7 +46876,7 @@
                   "scale": 0.14,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11003,
+                "renderZOrder": 10050,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 19,
@@ -46798,7 +46989,7 @@
                   "scale": 0.17,
                   "additionalSituationalScale": 1
                 },
-                "renderZOrder": 11002,
+                "renderZOrder": 10200,
                 "imageTransparency": 0,
                 "spatialFootprint": {
                   "cellX": 13,
